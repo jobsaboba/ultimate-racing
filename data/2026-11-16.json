@@ -1,13 +1,13 @@
 {
   "date": "2026-11-16",
-  "generated": "2026-11-17T08:23:50+00:00",
+  "generated": "2026-11-23T14:15:08+00:00",
   "max": 55,
   "money": {
-    "bank_start": 22.03,
+    "bank_start": 10.56,
     "rung": 1,
-    "staked": 0.88,
+    "staked": 0.44,
     "returned": 0.0,
-    "bank_after": 21.15,
+    "bank_after": 10.12,
     "skipped": 8,
     "bets": [
       {
@@ -18,7 +18,7 @@
         "race_meeting": "Plumpton",
         "res": "PLACE",
         "pos": 3,
-        "stake": 0.22,
+        "stake": 0.11,
         "returned": 0.0
       },
       {
@@ -29,7 +29,7 @@
         "race_meeting": "Plumpton",
         "res": "PLACE",
         "pos": 2,
-        "stake": 0.22,
+        "stake": 0.11,
         "returned": 0.0
       },
       {
@@ -40,7 +40,7 @@
         "race_meeting": "Wolverhampton",
         "res": "PLACE",
         "pos": 2,
-        "stake": 0.22,
+        "stake": 0.11,
         "returned": 0.0
       },
       {
@@ -51,7 +51,7 @@
         "race_meeting": "Wolverhampton",
         "res": "PLACE",
         "pos": 3,
-        "stake": 0.22,
+        "stake": 0.11,
         "returned": 0.0
       }
     ]
@@ -68,7 +68,7 @@
       "class": "5",
       "distance": "2m 4f 116y",
       "going": "Good-good to soft in places",
-      "n": 10,
+      "n": 12,
       "top_horse": "Market House",
       "top_total": 27,
       "runners": [
@@ -96,7 +96,7 @@
           "tct": 5,
           "tcj": 5,
           "profit": 0,
-          "prof": -7.2,
+          "prof": -8.2,
           "total": 27,
           "res": "PLACE",
           "pos": 3
@@ -153,9 +153,9 @@
           ],
           "tct": 0,
           "tcj": 0,
-          "profit": 5,
-          "prof": 1.0,
-          "total": 22,
+          "profit": 0,
+          "prof": 0.0,
+          "total": 17,
           "res": "WIN",
           "pos": 1
         },
@@ -212,10 +212,39 @@
           "tct": 4,
           "tcj": 0,
           "profit": 0,
-          "prof": -0.6,
+          "prof": -2.6,
           "total": 16,
           "res": "LOSE",
           "pos": 10
+        },
+        {
+          "horse": "Girl Of Gold",
+          "cloth": 6,
+          "odds": "6/1",
+          "tf": 3,
+          "rp": 0,
+          "rpr": 98,
+          "fav_rank": 5,
+          "fav": 0,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            0,
+            0
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": -1.0,
+          "total": 3,
+          "res": "LOSE",
+          "pos": 0
         },
         {
           "horse": "Rip Wheeler",
@@ -241,10 +270,39 @@
           "tct": 0,
           "tcj": 0,
           "profit": 0,
-          "prof": -11.0,
+          "prof": -14.0,
           "total": 15,
           "res": "PLACE",
           "pos": 2
+        },
+        {
+          "horse": "No No Fizz",
+          "cloth": 8,
+          "odds": "20/1",
+          "tf": 2,
+          "rp": 4,
+          "rpr": 107,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            0,
+            0
+          ],
+          "tr": 0,
+          "trw": [
+            1,
+            1
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": -5.0,
+          "total": 6,
+          "res": "LOSE",
+          "pos": 0
         },
         {
           "horse": "Cadillac Ranch",
@@ -299,7 +357,7 @@
           "tct": 0,
           "tcj": 0,
           "profit": 0,
-          "prof": -7.0,
+          "prof": -8.0,
           "total": 2,
           "res": "LOSE",
           "pos": 5
@@ -328,7 +386,7 @@
           "tct": 0,
           "tcj": 0,
           "profit": 0,
-          "prof": -11.0,
+          "prof": -14.0,
           "total": 3,
           "res": "LOSE",
           "pos": 9
@@ -371,7 +429,7 @@
       "class": "3",
       "distance": "2m 4f 116y",
       "going": "Good-good to soft in places",
-      "n": 8,
+      "n": 10,
       "top_horse": "Kamille Au Kanada",
       "top_total": 35,
       "runners": [
@@ -399,7 +457,7 @@
           "tct": 4,
           "tcj": 5,
           "profit": 0,
-          "prof": -7.2,
+          "prof": -8.2,
           "total": 18,
           "res": "LOSE",
           "pos": 6
@@ -457,7 +515,7 @@
           "tct": 0,
           "tcj": 0,
           "profit": 5,
-          "prof": 14.0,
+          "prof": 11.0,
           "total": 24,
           "res": "WIN",
           "pos": 1
@@ -486,7 +544,7 @@
           "tct": 3,
           "tcj": 0,
           "profit": 5,
-          "prof": 9.2,
+          "prof": 6.2,
           "total": 35,
           "res": "PLACE",
           "pos": 2
@@ -515,10 +573,39 @@
           "tct": 0,
           "tcj": 3,
           "profit": 5,
-          "prof": 14.0,
+          "prof": 11.0,
           "total": 17,
           "res": "LOSE",
           "pos": 8
+        },
+        {
+          "horse": "Jaramillo",
+          "cloth": 6,
+          "odds": "6/1",
+          "tf": 2,
+          "rp": 0,
+          "rpr": 130,
+          "fav_rank": 4,
+          "fav": 3,
+          "cd": 5,
+          "cd_kind": "dist",
+          "jk": 0,
+          "jkw": [
+            0,
+            0
+          ],
+          "tr": 0,
+          "trw": [
+            1,
+            1
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": -5.1,
+          "total": 10,
+          "res": "LOSE",
+          "pos": 0
         },
         {
           "horse": "Grand Conqueror",
@@ -544,7 +631,7 @@
           "tct": 0,
           "tcj": 0,
           "profit": 5,
-          "prof": 31.0,
+          "prof": 30.0,
           "total": 28,
           "res": "LOSE",
           "pos": 4
@@ -579,6 +666,35 @@
           "pos": 7
         },
         {
+          "horse": "Tonaghneave Well",
+          "cloth": 9,
+          "odds": "50/1",
+          "tf": 1,
+          "rp": 0,
+          "rpr": 125,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            0,
+            0
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": -1.0,
+          "total": 1,
+          "res": "LOSE",
+          "pos": 0
+        },
+        {
           "horse": "Dragons And Demons",
           "cloth": 10,
           "odds": "8/1",
@@ -602,7 +718,7 @@
           "tct": 0,
           "tcj": 0,
           "profit": 0,
-          "prof": 0.0,
+          "prof": -1.0,
           "total": 5,
           "res": "PLACE",
           "pos": 3
@@ -618,7 +734,7 @@
       "going": "Good-good to soft in places",
       "n": 8,
       "top_horse": "Bobbi's Beauty",
-      "top_total": 24,
+      "top_total": 19,
       "runners": [
         {
           "horse": "Bobbi's Beauty",
@@ -643,9 +759,9 @@
           ],
           "tct": 0,
           "tcj": 0,
-          "profit": 5,
-          "prof": 1.0,
-          "total": 24,
+          "profit": 0,
+          "prof": 0.0,
+          "total": 19,
           "res": "LOSE",
           "pos": 8
         },
@@ -673,7 +789,7 @@
           "tct": 5,
           "tcj": 0,
           "profit": 0,
-          "prof": -7.2,
+          "prof": -8.2,
           "total": 18,
           "res": "PLACE",
           "pos": 2
@@ -702,7 +818,7 @@
           "tct": 0,
           "tcj": 0,
           "profit": 0,
-          "prof": -11.0,
+          "prof": -14.0,
           "total": 13,
           "res": "LOSE",
           "pos": 4
@@ -789,7 +905,7 @@
           "tct": 0,
           "tcj": 0,
           "profit": 5,
-          "prof": 31.0,
+          "prof": 30.0,
           "total": 9,
           "res": "LOSE",
           "pos": 7
@@ -847,7 +963,7 @@
           "tct": 0,
           "tcj": 0,
           "profit": 0,
-          "prof": -12.0,
+          "prof": -14.0,
           "total": 5,
           "res": "PLACE",
           "pos": 3
@@ -1063,7 +1179,7 @@
           "tct": 0,
           "tcj": 0,
           "profit": 0,
-          "prof": 0.0,
+          "prof": -2.0,
           "total": 8,
           "res": "LOSE",
           "pos": 6
@@ -1511,7 +1627,7 @@
           "tct": 0,
           "tcj": 0,
           "profit": 5,
-          "prof": 42.0,
+          "prof": 41.0,
           "total": 6,
           "res": "LOSE",
           "pos": 9
@@ -1785,7 +1901,7 @@
           "tct": 0,
           "tcj": 0,
           "profit": 5,
-          "prof": 42.0,
+          "prof": 41.0,
           "total": 7,
           "res": "LOSE",
           "pos": 9
@@ -2217,7 +2333,7 @@
           "tct": 0,
           "tcj": 0,
           "profit": 5,
-          "prof": 42.0,
+          "prof": 41.0,
           "total": 22,
           "res": "LOSE",
           "pos": 8
@@ -2694,7 +2810,7 @@
           "tct": 0,
           "tcj": 0,
           "profit": 5,
-          "prof": 13.7,
+          "prof": 12.7,
           "total": 12,
           "res": "LOSE",
           "pos": 10
@@ -2881,7 +2997,7 @@
           "tct": 0,
           "tcj": 0,
           "profit": 0,
-          "prof": -7.2,
+          "prof": -8.2,
           "total": 6,
           "res": "LOSE",
           "pos": 9
@@ -3155,7 +3271,7 @@
           "tct": 0,
           "tcj": 0,
           "profit": 0,
-          "prof": -3.0,
+          "prof": -5.0,
           "total": 17,
           "res": "LOSE",
           "pos": 7
@@ -3748,7 +3864,7 @@
           "tct": 0,
           "tcj": 0,
           "profit": 0,
-          "prof": -9.0,
+          "prof": -10.0,
           "total": 1,
           "res": "LOSE",
           "pos": 11

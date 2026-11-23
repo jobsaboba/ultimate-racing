@@ -1,13 +1,13 @@
 {
   "date": "2026-08-28",
-  "generated": "2026-11-17T08:23:48+00:00",
+  "generated": "2026-11-23T14:15:07+00:00",
   "max": 55,
   "money": {
-    "bank_start": 21.07,
+    "bank_start": 12.76,
     "rung": 1,
-    "staked": 0.42,
-    "returned": 0.94,
-    "bank_after": 21.59,
+    "staked": 0.26,
+    "returned": 0.58,
+    "bank_after": 13.08,
     "skipped": 1,
     "bets": [
       {
@@ -18,8 +18,8 @@
         "race_meeting": "Ffos Las",
         "res": "WIN",
         "pos": 1,
-        "stake": 0.21,
-        "returned": 0.94
+        "stake": 0.13,
+        "returned": 0.58
       },
       {
         "horse": "Grindleton",
@@ -29,7 +29,7 @@
         "race_meeting": "Ffos Las",
         "res": "LOSE",
         "pos": 4,
-        "stake": 0.21,
+        "stake": 0.13,
         "returned": 0.0
       }
     ]
@@ -103,7 +103,7 @@
           "tct": 0,
           "tcj": 0,
           "profit": 0,
-          "prof": -4.0,
+          "prof": -5.0,
           "total": 18,
           "res": "WIN",
           "pos": 1

@@ -1,13 +1,13 @@
 {
   "date": "2026-07-06",
-  "generated": "2026-11-17T08:23:48+00:00",
+  "generated": "2026-11-23T14:15:06+00:00",
   "max": 55,
   "money": {
-    "bank_start": 18.91,
+    "bank_start": 11.71,
     "rung": 1,
-    "staked": 0.76,
-    "returned": 0.95,
-    "bank_after": 19.1,
+    "staked": 0.48,
+    "returned": 0.6,
+    "bank_after": 11.83,
     "skipped": 3,
     "bets": [
       {
@@ -18,7 +18,7 @@
         "race_meeting": "Ayr",
         "res": "LOSE",
         "pos": 5,
-        "stake": 0.19,
+        "stake": 0.12,
         "returned": 0.0
       },
       {
@@ -29,7 +29,7 @@
         "race_meeting": "Ayr",
         "res": "LOSE",
         "pos": 4,
-        "stake": 0.19,
+        "stake": 0.12,
         "returned": 0.0
       },
       {
@@ -40,7 +40,7 @@
         "race_meeting": "Ayr",
         "res": "PLACE",
         "pos": 3,
-        "stake": 0.19,
+        "stake": 0.12,
         "returned": 0.0
       },
       {
@@ -51,8 +51,8 @@
         "race_meeting": "Ayr",
         "res": "WIN",
         "pos": 1,
-        "stake": 0.19,
-        "returned": 0.95
+        "stake": 0.12,
+        "returned": 0.6
       }
     ]
   },

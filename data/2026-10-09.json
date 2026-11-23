@@ -1,14 +1,14 @@
 {
   "date": "2026-10-09",
-  "generated": "2026-11-17T08:23:48+00:00",
+  "generated": "2026-11-23T14:15:07+00:00",
   "max": 55,
   "money": {
-    "bank_start": 20.49,
+    "bank_start": 13.71,
     "rung": 2,
-    "staked": 0.82,
-    "returned": 1.64,
-    "bank_after": 21.31,
-    "skipped": 4,
+    "staked": 0.54,
+    "returned": 1.08,
+    "bank_after": 14.25,
+    "skipped": 5,
     "bets": [
       {
         "horse": "Pioneer Pete",
@@ -18,8 +18,8 @@
         "race_meeting": "Chepstow",
         "res": "WIN",
         "pos": 1,
-        "stake": 0.41,
-        "returned": 1.64
+        "stake": 0.27,
+        "returned": 1.08
       },
       {
         "horse": "Jaminska",
@@ -29,7 +29,7 @@
         "race_meeting": "Chepstow",
         "res": "PLACE",
         "pos": 2,
-        "stake": 0.41,
+        "stake": 0.27,
         "returned": 0.0
       }
     ]
@@ -349,7 +349,7 @@
       "class": "4",
       "distance": "2m 16y",
       "going": "Good to Soft (Good in places)",
-      "n": 9,
+      "n": 10,
       "top_horse": "Saint Jeannais",
       "top_total": 20,
       "runners": [
@@ -557,6 +557,35 @@
           "pos": 5
         },
         {
+          "horse": "Shirleynightingale",
+          "cloth": 8,
+          "odds": "125/1",
+          "tf": 2,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            0,
+            0
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": 0.0,
+          "total": 2,
+          "res": "LOSE",
+          "pos": 0
+        },
+        {
           "horse": "Look Don't Stare",
           "cloth": 9,
           "odds": "300/1",
@@ -623,7 +652,7 @@
       "class": "2",
       "distance": "2m 16y",
       "going": "Good to Soft (Good in places)",
-      "n": 16,
+      "n": 17,
       "top_horse": "Pioneer Pete",
       "top_total": 18,
       "runners": [
@@ -858,6 +887,35 @@
           "total": 7,
           "res": "LOSE",
           "pos": 14
+        },
+        {
+          "horse": "Doctor Blue",
+          "cloth": 9,
+          "odds": "17/2",
+          "tf": 4,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": 4,
+          "fav": 3,
+          "cd": 5,
+          "cd_kind": "dist",
+          "jk": 0,
+          "jkw": [
+            0,
+            0
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": 0.0,
+          "total": 12,
+          "res": "LOSE",
+          "pos": 0
         },
         {
           "horse": "Kateira",
@@ -1100,7 +1158,7 @@
       "class": "1",
       "distance": "2m 3f 100y",
       "going": "Good to Soft (Good in places)",
-      "n": 10,
+      "n": 11,
       "top_horse": "Cosmic Connection",
       "top_total": 18,
       "runners": [
@@ -1190,6 +1248,35 @@
           "total": 18,
           "res": "LOSE",
           "pos": 9
+        },
+        {
+          "horse": "Handmedownastar",
+          "cloth": 4,
+          "odds": "20/1",
+          "tf": 2,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 5,
+          "cd_kind": "dist",
+          "jk": 0,
+          "jkw": [
+            0,
+            0
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": 0.0,
+          "total": 7,
+          "res": "LOSE",
+          "pos": 0
         },
         {
           "horse": "La Cote Fleurie",
@@ -1403,7 +1490,7 @@
       "class": "4",
       "distance": "2m 16y",
       "going": "Good to Soft (Good in places)",
-      "n": 13,
+      "n": 15,
       "top_horse": "Jaminska",
       "top_total": 23,
       "runners": [
@@ -1435,6 +1522,35 @@
           "total": 5,
           "res": "LOSE",
           "pos": 9
+        },
+        {
+          "horse": "Unjeu Royal",
+          "cloth": 2,
+          "odds": "11/2",
+          "tf": 3,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": 3,
+          "fav": 5,
+          "cd": 5,
+          "cd_kind": "dist",
+          "jk": 0,
+          "jkw": [
+            0,
+            0
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": -1.0,
+          "total": 13,
+          "res": "LOSE",
+          "pos": 0
         },
         {
           "horse": "Jaminska",
@@ -1756,6 +1872,35 @@
           "pos": 10
         },
         {
+          "horse": "Fight My Fire",
+          "cloth": 14,
+          "odds": "16/1",
+          "tf": 2,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            0,
+            0
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": 0.0,
+          "total": 2,
+          "res": "LOSE",
+          "pos": 0
+        },
+        {
           "horse": "Sioux Falls",
           "cloth": 15,
           "odds": "12/1",
@@ -1793,7 +1938,7 @@
       "class": "4",
       "distance": "2m 3f 100y",
       "going": "Good to Soft (Good in places)",
-      "n": 14,
+      "n": 15,
       "top_horse": "Marlacoo",
       "top_total": 20,
       "runners": [
@@ -2117,6 +2262,35 @@
           "pos": 12
         },
         {
+          "horse": "Way Out",
+          "cloth": 12,
+          "odds": "80/1",
+          "tf": 2,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            0,
+            0
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": 0.0,
+          "total": 2,
+          "res": "LOSE",
+          "pos": 0
+        },
+        {
           "horse": "Calme Olympien",
           "cloth": 13,
           "odds": "25/1",
@@ -2202,6 +2376,251 @@
           "total": 2,
           "res": "LOSE",
           "pos": 11
+        }
+      ]
+    },
+    {
+      "time": "16:31",
+      "meeting": "Chepstow",
+      "name": "Alan Bushell Racing Remembers Alan Davies Mares' Handicap Hurdle",
+      "class": "5",
+      "distance": "2m 16y",
+      "going": "Good to Soft (Good in places)",
+      "n": 8,
+      "top_horse": "Getarose",
+      "top_total": 19,
+      "runners": [
+        {
+          "horse": "Sheezer Diva",
+          "cloth": 1,
+          "odds": "10/3",
+          "tf": 5,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": 2,
+          "fav": 7,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            0,
+            0
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": 0.0,
+          "total": 12,
+          "res": "PLACE",
+          "pos": 2
+        },
+        {
+          "horse": "Getarose",
+          "cloth": 2,
+          "odds": "15/8",
+          "tf": 4,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": 1,
+          "fav": 10,
+          "cd": 5,
+          "cd_kind": "dist",
+          "jk": 0,
+          "jkw": [
+            0,
+            0
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": 0.0,
+          "total": 19,
+          "res": "PLACE",
+          "pos": 3
+        },
+        {
+          "horse": "Eremenko",
+          "cloth": 3,
+          "odds": "14/1",
+          "tf": 2,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 5,
+          "cd_kind": "dist",
+          "jk": 0,
+          "jkw": [
+            0,
+            0
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": 0.0,
+          "total": 7,
+          "res": "LOSE",
+          "pos": 5
+        },
+        {
+          "horse": "Reel Orange",
+          "cloth": 4,
+          "odds": "7/2",
+          "tf": 4,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": 3,
+          "fav": 5,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            0,
+            0
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": 0.0,
+          "total": 9,
+          "res": "WIN",
+          "pos": 1
+        },
+        {
+          "horse": "Clear Sky",
+          "cloth": 5,
+          "odds": "33/1",
+          "tf": 2,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            0,
+            0
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": -1.0,
+          "total": 2,
+          "res": "LOSE",
+          "pos": 7
+        },
+        {
+          "horse": "Georgia's Charm",
+          "cloth": 6,
+          "odds": "4/1",
+          "tf": 3,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": 4,
+          "fav": 3,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            0,
+            0
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": 0.0,
+          "total": 6,
+          "res": "LOSE",
+          "pos": 0
+        },
+        {
+          "horse": "Freddiemissmolli",
+          "cloth": 7,
+          "odds": "25/1",
+          "tf": 2,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            0,
+            0
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": 0.0,
+          "total": 2,
+          "res": "LOSE",
+          "pos": 4
+        },
+        {
+          "horse": "Burning Embers",
+          "cloth": 8,
+          "odds": "28/1",
+          "tf": 3,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            0,
+            0
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": 0.0,
+          "total": 3,
+          "res": "LOSE",
+          "pos": 6
         }
       ]
     }

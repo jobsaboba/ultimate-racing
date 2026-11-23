@@ -1,13 +1,13 @@
 {
   "date": "2026-03-31",
-  "generated": "2026-11-17T08:23:47+00:00",
+  "generated": "2026-11-23T14:15:05+00:00",
   "max": 55,
   "money": {
-    "bank_start": 9.23,
+    "bank_start": 7.21,
     "rung": 1,
-    "staked": 0.09,
+    "staked": 0.07,
     "returned": 0.0,
-    "bank_after": 9.14,
+    "bank_after": 7.14,
     "skipped": 2,
     "bets": [
       {
@@ -18,7 +18,7 @@
         "race_meeting": "Bangor-on-Dee",
         "res": "LOSE",
         "pos": 4,
-        "stake": 0.09,
+        "stake": 0.07,
         "returned": 0.0
       }
     ]
@@ -150,7 +150,7 @@
           "tct": 0,
           "tcj": 0,
           "profit": 5,
-          "prof": 12.5,
+          "prof": 11.5,
           "total": 8,
           "res": "LOSE",
           "pos": 5
@@ -280,7 +280,7 @@
       "class": "4",
       "distance": "2m 4f 72y",
       "going": "Good (Good to Soft in Places)",
-      "n": 8,
+      "n": 9,
       "top_horse": "Palamon",
       "top_total": 13,
       "runners": [
@@ -312,6 +312,35 @@
           "total": 13,
           "res": "WIN",
           "pos": 1
+        },
+        {
+          "horse": "Nativehill",
+          "cloth": 2,
+          "odds": "20/1",
+          "tf": 3,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            0,
+            0
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": -2.0,
+          "total": 3,
+          "res": "LOSE",
+          "pos": 0
         },
         {
           "horse": "Busty Boy",
@@ -366,7 +395,7 @@
           "tct": 0,
           "tcj": 0,
           "profit": 0,
-          "prof": -4.8,
+          "prof": -5.8,
           "total": 7,
           "res": "LOSE",
           "pos": 8
@@ -395,7 +424,7 @@
           "tct": 0,
           "tcj": 0,
           "profit": 0,
-          "prof": -7.0,
+          "prof": -9.0,
           "total": 3,
           "res": "LOSE",
           "pos": 6
@@ -453,7 +482,7 @@
           "tct": 0,
           "tcj": 0,
           "profit": 0,
-          "prof": -4.8,
+          "prof": -5.8,
           "total": 9,
           "res": "PLACE",
           "pos": 2
@@ -511,7 +540,7 @@
           "tct": 0,
           "tcj": 0,
           "profit": 0,
-          "prof": 0.0,
+          "prof": -1.0,
           "total": 2,
           "res": "LOSE",
           "pos": 5
@@ -525,7 +554,7 @@
       "class": "5",
       "distance": "3m 30y",
       "going": "Good (Good to Soft in Places)",
-      "n": 9,
+      "n": 10,
       "top_horse": "Good Work",
       "top_total": 15,
       "runners": [
@@ -640,10 +669,39 @@
           "tct": 0,
           "tcj": 0,
           "profit": 5,
-          "prof": 12.5,
+          "prof": 11.5,
           "total": 15,
           "res": "LOSE",
           "pos": 4
+        },
+        {
+          "horse": "Pearl Island",
+          "cloth": 5,
+          "odds": "33/1",
+          "tf": 1,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 5,
+          "cd_kind": "dist",
+          "jk": 0,
+          "jkw": [
+            0,
+            0
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": -3.0,
+          "total": 6,
+          "res": "LOSE",
+          "pos": 0
         },
         {
           "horse": "Felton Bellevue",
@@ -727,7 +785,7 @@
           "tct": 0,
           "tcj": 0,
           "profit": 5,
-          "prof": 12.5,
+          "prof": 11.5,
           "total": 6,
           "res": "LOSE",
           "pos": 9

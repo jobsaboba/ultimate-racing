@@ -1,13 +1,13 @@
 {
   "date": "2026-09-02",
-  "generated": "2026-11-17T08:23:48+00:00",
+  "generated": "2026-11-23T14:15:07+00:00",
   "max": 55,
   "money": {
-    "bank_start": 21.59,
+    "bank_start": 13.08,
     "rung": 1,
-    "staked": 0.66,
+    "staked": 0.39,
     "returned": 0.0,
-    "bank_after": 20.93,
+    "bank_after": 12.69,
     "skipped": 3,
     "bets": [
       {
@@ -18,7 +18,7 @@
         "race_meeting": "Hamilton",
         "res": "LOSE",
         "pos": 9,
-        "stake": 0.22,
+        "stake": 0.13,
         "returned": 0.0
       },
       {
@@ -29,7 +29,7 @@
         "race_meeting": "Hamilton",
         "res": "LOSE",
         "pos": 4,
-        "stake": 0.22,
+        "stake": 0.13,
         "returned": 0.0
       },
       {
@@ -40,7 +40,7 @@
         "race_meeting": "Hamilton",
         "res": "LOSE",
         "pos": 6,
-        "stake": 0.22,
+        "stake": 0.13,
         "returned": 0.0
       }
     ]

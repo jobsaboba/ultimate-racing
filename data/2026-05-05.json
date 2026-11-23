@@ -1,14 +1,14 @@
 {
   "date": "2026-05-05",
-  "generated": "2026-11-17T08:23:47+00:00",
+  "generated": "2026-11-23T14:15:06+00:00",
   "max": 55,
   "money": {
-    "bank_start": 12.45,
+    "bank_start": 7.89,
     "rung": 3,
-    "staked": 1.11,
-    "returned": 3.52,
-    "bank_after": 14.86,
-    "skipped": 1,
+    "staked": 0.72,
+    "returned": 2.28,
+    "bank_after": 9.45,
+    "skipped": 2,
     "bets": [
       {
         "horse": "Uncle Remus",
@@ -18,7 +18,7 @@
         "race_meeting": "Ffos Las",
         "res": "LOSE",
         "pos": 9,
-        "stake": 0.37,
+        "stake": 0.24,
         "returned": 0.0
       },
       {
@@ -29,8 +29,8 @@
         "race_meeting": "Ayr",
         "res": "WIN",
         "pos": 1,
-        "stake": 0.37,
-        "returned": 1.85
+        "stake": 0.24,
+        "returned": 1.2
       },
       {
         "horse": "Lion Of The Desert",
@@ -40,8 +40,8 @@
         "race_meeting": "Ffos Las",
         "res": "WIN",
         "pos": 1,
-        "stake": 0.37,
-        "returned": 1.67
+        "stake": 0.24,
+        "returned": 1.08
       }
     ]
   },
@@ -172,7 +172,7 @@
           "tct": 0,
           "tcj": 0,
           "profit": 0,
-          "prof": -4.0,
+          "prof": -5.0,
           "total": 13,
           "res": "LOSE",
           "pos": 4
@@ -201,7 +201,7 @@
           "tct": 0,
           "tcj": 0,
           "profit": 0,
-          "prof": -4.0,
+          "prof": -5.0,
           "total": 12,
           "res": "LOSE",
           "pos": 7
@@ -331,7 +331,7 @@
       "class": "5",
       "distance": "1m 7f 182y",
       "going": "Good",
-      "n": 9,
+      "n": 12,
       "top_horse": "Berkshire Smudge",
       "top_total": 18,
       "runners": [
@@ -388,7 +388,7 @@
           "tct": 0,
           "tcj": 0,
           "profit": 0,
-          "prof": 0.0,
+          "prof": -1.0,
           "total": 18,
           "res": "LOSE",
           "pos": 9
@@ -539,6 +539,35 @@
           "pos": 7
         },
         {
+          "horse": "Peace Motivator",
+          "cloth": 8,
+          "odds": "80/1",
+          "tf": 2,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 5,
+          "cd_kind": "dist",
+          "jk": 0,
+          "jkw": [
+            0,
+            0
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": -1.0,
+          "total": 7,
+          "res": "LOSE",
+          "pos": 0
+        },
+        {
           "horse": "Prince Rhinegold",
           "cloth": 9,
           "odds": "12/1",
@@ -568,6 +597,64 @@
           "pos": 5
         },
         {
+          "horse": "Kates Choice",
+          "cloth": 10,
+          "odds": "17/2",
+          "tf": 3,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            0,
+            0
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": 0.0,
+          "total": 3,
+          "res": "LOSE",
+          "pos": 0
+        },
+        {
+          "horse": "And She Was",
+          "cloth": 11,
+          "odds": "28/1",
+          "tf": 2,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            0,
+            0
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": 0.0,
+          "total": 2,
+          "res": "LOSE",
+          "pos": 0
+        },
+        {
           "horse": "Bowling Shane",
           "cloth": 12,
           "odds": "40/1",
@@ -591,7 +678,7 @@
           "tct": 0,
           "tcj": 0,
           "profit": 5,
-          "prof": 3.3,
+          "prof": 2.3,
           "total": 7,
           "res": "PLACE",
           "pos": 3
@@ -691,7 +778,7 @@
           "tct": 0,
           "tcj": 0,
           "profit": 0,
-          "prof": -4.0,
+          "prof": -5.0,
           "total": 13,
           "res": "PLACE",
           "pos": 3
@@ -836,7 +923,7 @@
           "tct": 0,
           "tcj": 0,
           "profit": 0,
-          "prof": -4.0,
+          "prof": -5.0,
           "total": 5,
           "res": "LOSE",
           "pos": 9
@@ -931,13 +1018,287 @@
       ]
     },
     {
+      "time": "15:18",
+      "meeting": "Ffos Las",
+      "name": "Sean Bowen Champion Jockey Handicap Chase (GBB Race)",
+      "class": "4",
+      "distance": "2m 7f 177y",
+      "going": "Good (Good to Firm in places)",
+      "n": 9,
+      "top_horse": "The Boola Boss",
+      "top_total": 22,
+      "runners": [
+        {
+          "horse": "The Boola Boss",
+          "cloth": 1,
+          "odds": "5/2",
+          "tf": 4,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": 1,
+          "fav": 10,
+          "cd": 5,
+          "cd_kind": "dist",
+          "jk": 3,
+          "jkw": [
+            0,
+            5
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": -2.0,
+          "total": 22,
+          "res": "PLACE",
+          "pos": 3
+        },
+        {
+          "horse": "Imperial Alex",
+          "cloth": 2,
+          "odds": "9/2",
+          "tf": 2,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": 5,
+          "fav": 0,
+          "cd": 5,
+          "cd_kind": "dist",
+          "jk": 0,
+          "jkw": [
+            0,
+            0
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": 0.0,
+          "total": 7,
+          "res": "PLACE",
+          "pos": 2
+        },
+        {
+          "horse": "Copshill Lad",
+          "cloth": 3,
+          "odds": "10/3",
+          "tf": 3,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": 3,
+          "fav": 5,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            0,
+            0
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": -1.0,
+          "total": 8,
+          "res": "LOSE",
+          "pos": 6
+        },
+        {
+          "horse": "Fairlawn Flyer",
+          "cloth": 4,
+          "odds": "9/1",
+          "tf": 3,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 10,
+          "cd_kind": "cd",
+          "jk": 0,
+          "jkw": [
+            0,
+            0
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            2
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 5,
+          "prof": 7.5,
+          "total": 18,
+          "res": "LOSE",
+          "pos": 4
+        },
+        {
+          "horse": "Buckna",
+          "cloth": 5,
+          "odds": "4/1",
+          "tf": 3,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": 4,
+          "fav": 3,
+          "cd": 5,
+          "cd_kind": "dist",
+          "jk": 0,
+          "jkw": [
+            0,
+            2
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": -1.0,
+          "total": 11,
+          "res": "LOSE",
+          "pos": 7
+        },
+        {
+          "horse": "Balkardy",
+          "cloth": 6,
+          "odds": "28/1",
+          "tf": 2,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 5,
+          "cd_kind": "dist",
+          "jk": 0,
+          "jkw": [
+            0,
+            0
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": -2.0,
+          "total": 7,
+          "res": "LOSE",
+          "pos": 0
+        },
+        {
+          "horse": "Arrycan",
+          "cloth": 7,
+          "odds": "16/1",
+          "tf": 2,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 5,
+          "cd_kind": "dist",
+          "jk": 0,
+          "jkw": [
+            0,
+            0
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": 0.0,
+          "total": 7,
+          "res": "LOSE",
+          "pos": 5
+        },
+        {
+          "horse": "Galop De Chasse",
+          "cloth": 8,
+          "odds": "18/1",
+          "tf": 2,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            0,
+            0
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": -1.0,
+          "total": 2,
+          "res": "WIN",
+          "pos": 1
+        },
+        {
+          "horse": "Karuma Grey",
+          "cloth": 9,
+          "odds": "18/1",
+          "tf": 2,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 3,
+          "cd_kind": "crs",
+          "jk": 0,
+          "jkw": [
+            0,
+            0
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": -1.0,
+          "total": 5,
+          "res": "LOSE",
+          "pos": 0
+        }
+      ]
+    },
+    {
       "time": "15:48",
       "meeting": "Ffos Las",
       "name": "Gwyn Brace Handicap Hurdle",
       "class": "5",
       "distance": "2m 4f",
       "going": "Good (Good to Firm in places)",
-      "n": 9,
+      "n": 10,
       "top_horse": "Lion Of The Desert",
       "top_total": 23,
       "runners": [
@@ -1023,7 +1384,7 @@
           "tct": 0,
           "tcj": 0,
           "profit": 5,
-          "prof": 3.3,
+          "prof": 2.3,
           "total": 10,
           "res": "LOSE",
           "pos": 8
@@ -1139,7 +1500,7 @@
           "tct": 0,
           "tcj": 0,
           "profit": 0,
-          "prof": 0.0,
+          "prof": -1.0,
           "total": 2,
           "res": "LOSE",
           "pos": 5
@@ -1201,6 +1562,35 @@
           "total": 2,
           "res": "LOSE",
           "pos": 7
+        },
+        {
+          "horse": "Albert Park",
+          "cloth": 10,
+          "odds": "20/1",
+          "tf": 2,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            0,
+            0
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": -1.0,
+          "total": 2,
+          "res": "LOSE",
+          "pos": 0
         }
       ]
     }

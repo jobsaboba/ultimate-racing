@@ -1,13 +1,13 @@
 {
   "date": "2026-08-11",
-  "generated": "2026-11-17T08:23:48+00:00",
+  "generated": "2026-11-23T14:15:07+00:00",
   "max": 55,
   "money": {
-    "bank_start": 19.87,
+    "bank_start": 12.27,
     "rung": 2,
-    "staked": 1.2,
-    "returned": 2.0,
-    "bank_after": 20.67,
+    "staked": 0.75,
+    "returned": 1.25,
+    "bank_after": 12.77,
     "skipped": 2,
     "bets": [
       {
@@ -18,8 +18,8 @@
         "race_meeting": "Hamilton",
         "res": "WIN",
         "pos": 1,
-        "stake": 0.4,
-        "returned": 2.0
+        "stake": 0.25,
+        "returned": 1.25
       },
       {
         "horse": "Spoken Truth",
@@ -29,7 +29,7 @@
         "race_meeting": "Hamilton",
         "res": "PLACE",
         "pos": 3,
-        "stake": 0.4,
+        "stake": 0.25,
         "returned": 0.0
       },
       {
@@ -40,7 +40,7 @@
         "race_meeting": "Hamilton",
         "res": "LOSE",
         "pos": 7,
-        "stake": 0.4,
+        "stake": 0.25,
         "returned": 0.0
       }
     ]
@@ -692,7 +692,7 @@
       "class": "5",
       "distance": "1m 68y",
       "going": "Good (Good to Soft in places)",
-      "n": 8,
+      "n": 9,
       "top_horse": "Sanafi Zabeel",
       "top_total": 24,
       "runners": [
@@ -927,6 +927,35 @@
           "total": 2,
           "res": "LOSE",
           "pos": 8
+        },
+        {
+          "horse": "Real Trouper",
+          "cloth": 9,
+          "odds": "18/1",
+          "tf": 2,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            0,
+            0
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": -2.0,
+          "total": 2,
+          "res": "LOSE",
+          "pos": 0
         }
       ]
     },

@@ -1,14 +1,14 @@
 {
   "date": "2026-05-24",
-  "generated": "2026-11-17T08:23:47+00:00",
+  "generated": "2026-11-23T14:15:06+00:00",
   "max": 55,
   "money": {
-    "bank_start": 17.3,
+    "bank_start": 10.73,
     "rung": 1,
-    "staked": 0.17,
-    "returned": 1.28,
-    "bank_after": 18.41,
-    "skipped": 1,
+    "staked": 0.11,
+    "returned": 0.82,
+    "bank_after": 11.44,
+    "skipped": 2,
     "bets": [
       {
         "horse": "Heart Above",
@@ -18,8 +18,8 @@
         "race_meeting": "Kelso",
         "res": "WIN",
         "pos": 1,
-        "stake": 0.17,
-        "returned": 1.28
+        "stake": 0.11,
+        "returned": 0.82
       }
     ]
   },
@@ -35,7 +35,7 @@
       "class": "4",
       "distance": "2m 51y",
       "going": "Good",
-      "n": 8,
+      "n": 9,
       "top_horse": "Chemistry",
       "top_total": 15,
       "runners": [
@@ -92,10 +92,39 @@
           "tct": 0,
           "tcj": 0,
           "profit": 0,
-          "prof": -2.0,
+          "prof": -3.0,
           "total": 15,
           "res": "PLACE",
           "pos": 2
+        },
+        {
+          "horse": "Terino",
+          "cloth": 3,
+          "odds": "66/1",
+          "tf": 2,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            0,
+            1
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": 0.0,
+          "total": 2,
+          "res": "LOSE",
+          "pos": 0
         },
         {
           "horse": "Luna Grace",
@@ -121,7 +150,7 @@
           "tct": 0,
           "tcj": 0,
           "profit": 0,
-          "prof": -7.0,
+          "prof": -8.0,
           "total": 8,
           "res": "PLACE",
           "pos": 3
@@ -280,7 +309,7 @@
       "class": "5",
       "distance": "2m 4f 189y",
       "going": "Good",
-      "n": 11,
+      "n": 12,
       "top_horse": "Heart Above",
       "top_total": 18,
       "runners": [
@@ -424,7 +453,7 @@
           "tct": 0,
           "tcj": 0,
           "profit": 0,
-          "prof": -7.0,
+          "prof": -8.0,
           "total": 3,
           "res": "PLACE",
           "pos": 3
@@ -575,6 +604,35 @@
           "pos": 2
         },
         {
+          "horse": "Gorvennec",
+          "cloth": 11,
+          "odds": "66/1",
+          "tf": 1,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            0,
+            0
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": -7.0,
+          "total": 1,
+          "res": "LOSE",
+          "pos": 0
+        },
+        {
           "horse": "Georgie's Malt",
           "cloth": 12,
           "odds": "11/1",
@@ -602,6 +660,251 @@
           "total": 2,
           "res": "LOSE",
           "pos": 10
+        }
+      ]
+    },
+    {
+      "time": "16:22",
+      "meeting": "Kelso",
+      "name": "Borders Growers & Distillers Handicap Hurdle",
+      "class": "4",
+      "distance": "2m 51y",
+      "going": "Good",
+      "n": 8,
+      "top_horse": "Double Digits",
+      "top_total": 24,
+      "runners": [
+        {
+          "horse": "Double Digits",
+          "cloth": 1,
+          "odds": "7/4",
+          "tf": 4,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": 1,
+          "fav": 10,
+          "cd": 10,
+          "cd_kind": "cd",
+          "jk": 0,
+          "jkw": [
+            0,
+            1
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": 0.0,
+          "total": 24,
+          "res": "PLACE",
+          "pos": 2
+        },
+        {
+          "horse": "Ip Up",
+          "cloth": 2,
+          "odds": "9/2",
+          "tf": 3,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": 3,
+          "fav": 5,
+          "cd": 5,
+          "cd_kind": "dist",
+          "jk": 0,
+          "jkw": [
+            0,
+            0
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": 0.0,
+          "total": 13,
+          "res": "LOSE",
+          "pos": 4
+        },
+        {
+          "horse": "Scots Poet",
+          "cloth": 3,
+          "odds": "3/1",
+          "tf": 5,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": 2,
+          "fav": 7,
+          "cd": 5,
+          "cd_kind": "dist",
+          "jk": 0,
+          "jkw": [
+            0,
+            0
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": -5.0,
+          "total": 17,
+          "res": "WIN",
+          "pos": 1
+        },
+        {
+          "horse": "Simple Star",
+          "cloth": 4,
+          "odds": "9/2",
+          "tf": 3,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": 4,
+          "fav": 3,
+          "cd": 5,
+          "cd_kind": "dist",
+          "jk": 0,
+          "jkw": [
+            0,
+            0
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": -2.0,
+          "total": 11,
+          "res": "LOSE",
+          "pos": 5
+        },
+        {
+          "horse": "Walk On Son",
+          "cloth": 5,
+          "odds": "18/1",
+          "tf": 2,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            0,
+            0
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": -8.0,
+          "total": 2,
+          "res": "LOSE",
+          "pos": 0
+        },
+        {
+          "horse": "My My My Delilah",
+          "cloth": 6,
+          "odds": "11/1",
+          "tf": 3,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            0,
+            0
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": -1.0,
+          "total": 3,
+          "res": "LOSE",
+          "pos": 6
+        },
+        {
+          "horse": "Gozo",
+          "cloth": 7,
+          "odds": "66/1",
+          "tf": 1,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            0,
+            0
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": -2.0,
+          "total": 1,
+          "res": "LOSE",
+          "pos": 0
+        },
+        {
+          "horse": "Miss Friday Lions",
+          "cloth": 8,
+          "odds": "25/1",
+          "tf": 2,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            0,
+            1
+          ],
+          "tr": 0,
+          "trw": [
+            1,
+            1
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 5,
+          "prof": 64.0,
+          "total": 7,
+          "res": "PLACE",
+          "pos": 3
         }
       ]
     }

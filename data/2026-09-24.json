@@ -1,13 +1,13 @@
 {
   "date": "2026-09-24",
-  "generated": "2026-11-17T08:23:48+00:00",
+  "generated": "2026-11-23T14:15:07+00:00",
   "max": 55,
   "money": {
-    "bank_start": 20.05,
+    "bank_start": 12.28,
     "rung": 2,
-    "staked": 1.2,
-    "returned": 2.4,
-    "bank_after": 21.25,
+    "staked": 0.75,
+    "returned": 1.5,
+    "bank_after": 13.03,
     "skipped": 2,
     "bets": [
       {
@@ -18,8 +18,8 @@
         "race_meeting": "Perth",
         "res": "WIN",
         "pos": 1,
-        "stake": 0.4,
-        "returned": 2.4
+        "stake": 0.25,
+        "returned": 1.5
       },
       {
         "horse": "Broken Ice",
@@ -29,7 +29,7 @@
         "race_meeting": "Perth",
         "res": "PLACE",
         "pos": 2,
-        "stake": 0.4,
+        "stake": 0.25,
         "returned": 0.0
       },
       {
@@ -40,7 +40,7 @@
         "race_meeting": "Perth",
         "res": "LOSE",
         "pos": 8,
-        "stake": 0.4,
+        "stake": 0.25,
         "returned": 0.0
       }
     ]
@@ -57,7 +57,7 @@
       "class": "5",
       "distance": "2m 47y",
       "going": "Good (Good to Soft in places)",
-      "n": 8,
+      "n": 9,
       "top_horse": "Elemental Eye",
       "top_total": 18,
       "runners": [
@@ -143,7 +143,7 @@
           "tct": 0,
           "tcj": 0,
           "profit": 0,
-          "prof": -11.0,
+          "prof": -13.0,
           "total": 6,
           "res": "LOSE",
           "pos": 5
@@ -201,10 +201,39 @@
           "tct": 0,
           "tcj": 0,
           "profit": 0,
-          "prof": -1.0,
+          "prof": -2.0,
           "total": 3,
           "res": "LOSE",
           "pos": 8
+        },
+        {
+          "horse": "King Gold Boy",
+          "cloth": 6,
+          "odds": "250/1",
+          "tf": 1,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            0,
+            0
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": -1.0,
+          "total": 1,
+          "res": "LOSE",
+          "pos": 0
         },
         {
           "horse": "Gonnino",
@@ -302,7 +331,7 @@
       "class": "4",
       "distance": "2m 7f 180y",
       "going": "Good (Good to Soft in places)",
-      "n": 8,
+      "n": 9,
       "top_horse": "Sir Carnegie",
       "top_total": 23,
       "runners": [
@@ -330,7 +359,7 @@
           "tct": 0,
           "tcj": 0,
           "profit": 5,
-          "prof": 3.5,
+          "prof": 2.5,
           "total": 19,
           "res": "WIN",
           "pos": 1
@@ -446,7 +475,7 @@
           "tct": 0,
           "tcj": 0,
           "profit": 0,
-          "prof": -11.0,
+          "prof": -13.0,
           "total": 16,
           "res": "LOSE",
           "pos": 4
@@ -475,7 +504,7 @@
           "tct": 0,
           "tcj": 0,
           "profit": 0,
-          "prof": -11.0,
+          "prof": -13.0,
           "total": 10,
           "res": "LOSE",
           "pos": 8
@@ -508,6 +537,35 @@
           "total": 4,
           "res": "PLACE",
           "pos": 2
+        },
+        {
+          "horse": "Judicial Review",
+          "cloth": 8,
+          "odds": "25/1",
+          "tf": 2,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            0,
+            0
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": -4.0,
+          "total": 2,
+          "res": "LOSE",
+          "pos": 0
         },
         {
           "horse": "Midnight Moonshine",
@@ -633,7 +691,7 @@
           "tct": 0,
           "tcj": 0,
           "profit": 5,
-          "prof": 3.5,
+          "prof": 2.5,
           "total": 10,
           "res": "LOSE",
           "pos": 4
@@ -662,7 +720,7 @@
           "tct": 0,
           "tcj": 0,
           "profit": 0,
-          "prof": 0.0,
+          "prof": -1.0,
           "total": 10,
           "res": "LOSE",
           "pos": 9
@@ -691,7 +749,7 @@
           "tct": 0,
           "tcj": 0,
           "profit": 0,
-          "prof": -11.0,
+          "prof": -13.0,
           "total": 12,
           "res": "LOSE",
           "pos": 10
@@ -749,7 +807,7 @@
           "tct": 0,
           "tcj": 0,
           "profit": 0,
-          "prof": -11.0,
+          "prof": -13.0,
           "total": 3,
           "res": "WIN",
           "pos": 1
@@ -807,7 +865,7 @@
           "tct": 0,
           "tcj": 0,
           "profit": 0,
-          "prof": -11.0,
+          "prof": -13.0,
           "total": 7,
           "res": "LOSE",
           "pos": 7
@@ -836,7 +894,7 @@
           "tct": 0,
           "tcj": 0,
           "profit": 0,
-          "prof": -2.0,
+          "prof": -3.0,
           "total": 3,
           "res": "PLACE",
           "pos": 3
@@ -965,7 +1023,7 @@
           "tct": 0,
           "tcj": 0,
           "profit": 0,
-          "prof": -11.0,
+          "prof": -13.0,
           "total": 8,
           "res": "LOSE",
           "pos": 4
@@ -1081,7 +1139,7 @@
           "tct": 0,
           "tcj": 0,
           "profit": 0,
-          "prof": -2.0,
+          "prof": -3.0,
           "total": 13,
           "res": "LOSE",
           "pos": 8
@@ -1153,7 +1211,7 @@
       "class": "5",
       "distance": "2m 4f 35y",
       "going": "Good (Good to Soft in places)",
-      "n": 9,
+      "n": 12,
       "top_horse": "Malangen",
       "top_total": 18,
       "runners": [
@@ -1239,7 +1297,7 @@
           "tct": 0,
           "tcj": 0,
           "profit": 0,
-          "prof": -11.0,
+          "prof": -13.0,
           "total": 12,
           "res": "LOSE",
           "pos": 4
@@ -1268,10 +1326,68 @@
           "tct": 0,
           "tcj": 0,
           "profit": 0,
-          "prof": -2.0,
+          "prof": -3.0,
           "total": 8,
           "res": "PLACE",
           "pos": 3
+        },
+        {
+          "horse": "Prince Nino",
+          "cloth": 5,
+          "odds": "14/1",
+          "tf": 2,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 10,
+          "cd_kind": "cd",
+          "jk": 0,
+          "jkw": [
+            0,
+            0
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": -2.0,
+          "total": 12,
+          "res": "LOSE",
+          "pos": 0
+        },
+        {
+          "horse": "On The Bubble",
+          "cloth": 6,
+          "odds": "18/1",
+          "tf": 2,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            0,
+            0
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": -1.0,
+          "total": 2,
+          "res": "LOSE",
+          "pos": 0
         },
         {
           "horse": "Am Still Here",
@@ -1297,7 +1413,7 @@
           "tct": 0,
           "tcj": 0,
           "profit": 0,
-          "prof": -1.0,
+          "prof": -2.0,
           "total": 3,
           "res": "LOSE",
           "pos": 5
@@ -1417,6 +1533,35 @@
           "total": 3,
           "res": "LOSE",
           "pos": 6
+        },
+        {
+          "horse": "Jet Renegade",
+          "cloth": 12,
+          "odds": "40/1",
+          "tf": 2,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            0,
+            0
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": -1.0,
+          "total": 2,
+          "res": "LOSE",
+          "pos": 0
         }
       ]
     }

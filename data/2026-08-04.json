@@ -1,13 +1,13 @@
 {
   "date": "2026-08-04",
-  "generated": "2026-11-17T08:23:48+00:00",
+  "generated": "2026-11-23T14:15:06+00:00",
   "max": 55,
   "money": {
-    "bank_start": 19.74,
+    "bank_start": 12.2,
     "rung": 1,
-    "staked": 0.2,
-    "returned": 0.8,
-    "bank_after": 20.34,
+    "staked": 0.12,
+    "returned": 0.48,
+    "bank_after": 12.56,
     "skipped": 3,
     "bets": [
       {
@@ -18,8 +18,8 @@
         "race_meeting": "Ffos Las",
         "res": "WIN",
         "pos": 1,
-        "stake": 0.2,
-        "returned": 0.8
+        "stake": 0.12,
+        "returned": 0.48
       }
     ]
   },
@@ -35,7 +35,7 @@
       "class": "6",
       "distance": "7f 80y",
       "going": "Good",
-      "n": 8,
+      "n": 9,
       "top_horse": "Cypriot Diaspora",
       "top_total": 23,
       "runners": [
@@ -96,6 +96,35 @@
           "total": 7,
           "res": "LOSE",
           "pos": 7
+        },
+        {
+          "horse": "Sofian",
+          "cloth": 3,
+          "odds": "6/1",
+          "tf": 4,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": 3,
+          "fav": 5,
+          "cd": 10,
+          "cd_kind": "cd",
+          "jk": 0,
+          "jkw": [
+            0,
+            1
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": -2.0,
+          "total": 19,
+          "res": "LOSE",
+          "pos": 0
         },
         {
           "horse": "Bird Of War",

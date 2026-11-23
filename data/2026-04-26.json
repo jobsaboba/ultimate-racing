@@ -1,14 +1,14 @@
 {
   "date": "2026-04-26",
-  "generated": "2026-11-17T08:23:47+00:00",
+  "generated": "2026-11-23T14:15:06+00:00",
   "max": 55,
   "money": {
-    "bank_start": 13.48,
+    "bank_start": 8.57,
     "rung": 1,
-    "staked": 0.26,
+    "staked": 0.18,
     "returned": 0.0,
-    "bank_after": 13.22,
-    "skipped": 4,
+    "bank_after": 8.39,
+    "skipped": 5,
     "bets": [
       {
         "horse": "Fast Fred",
@@ -18,7 +18,7 @@
         "race_meeting": "Musselburgh",
         "res": "PLACE",
         "pos": 2,
-        "stake": 0.13,
+        "stake": 0.09,
         "returned": 0.0
       },
       {
@@ -29,7 +29,7 @@
         "race_meeting": "Musselburgh",
         "res": "LOSE",
         "pos": 8,
-        "stake": 0.13,
+        "stake": 0.09,
         "returned": 0.0
       }
     ]
@@ -277,7 +277,7 @@
           "tct": 0,
           "tcj": 0,
           "profit": 0,
-          "prof": -4.0,
+          "prof": -5.0,
           "total": 8,
           "res": "LOSE",
           "pos": 9
@@ -522,7 +522,7 @@
           "tct": 0,
           "tcj": 0,
           "profit": 0,
-          "prof": -1.0,
+          "prof": -3.0,
           "total": 3,
           "res": "PLACE",
           "pos": 3
@@ -999,7 +999,7 @@
           "tct": 0,
           "tcj": 0,
           "profit": 0,
-          "prof": -3.0,
+          "prof": -4.0,
           "total": 8,
           "res": "LOSE",
           "pos": 9
@@ -1402,7 +1402,7 @@
           "tct": 0,
           "tcj": 0,
           "profit": 0,
-          "prof": -1.0,
+          "prof": -3.0,
           "total": 8,
           "res": "LOSE",
           "pos": 7
@@ -1638,6 +1638,251 @@
           "total": 3,
           "res": "LOSE",
           "pos": 10
+        }
+      ]
+    },
+    {
+      "time": "17:15",
+      "meeting": "Musselburgh",
+      "name": "Sky Bet Build A Bet Handicap (GBBPlus Race)",
+      "class": "4",
+      "distance": "1m 7f 217y",
+      "going": "Good (Good to Firm in places)",
+      "n": 8,
+      "top_horse": "Trojan Sun",
+      "top_total": 18,
+      "runners": [
+        {
+          "horse": "Alther Walden",
+          "cloth": 1,
+          "odds": "11/10",
+          "tf": 5,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": 1,
+          "fav": 10,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            0,
+            1
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": 0.0,
+          "total": 15,
+          "res": "LOSE",
+          "pos": 0
+        },
+        {
+          "horse": "Senor Cortez",
+          "cloth": 2,
+          "odds": "9/2",
+          "tf": 3,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": 2,
+          "fav": 7,
+          "cd": 5,
+          "cd_kind": "dist",
+          "jk": 0,
+          "jkw": [
+            0,
+            0
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": 0.0,
+          "total": 15,
+          "res": "LOSE",
+          "pos": 5
+        },
+        {
+          "horse": "Talismans Time",
+          "cloth": 3,
+          "odds": "6/1",
+          "tf": 4,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": 4,
+          "fav": 3,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            0,
+            0
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            1
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 5,
+          "prof": 1.5,
+          "total": 12,
+          "res": "LOSE",
+          "pos": 0
+        },
+        {
+          "horse": "Whimsy",
+          "cloth": 4,
+          "odds": "11/2",
+          "tf": 3,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": 3,
+          "fav": 5,
+          "cd": 5,
+          "cd_kind": "dist",
+          "jk": 0,
+          "jkw": [
+            0,
+            0
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": 0.0,
+          "total": 13,
+          "res": "PLACE",
+          "pos": 2
+        },
+        {
+          "horse": "St Faz",
+          "cloth": 5,
+          "odds": "11/1",
+          "tf": 4,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": 5,
+          "fav": 0,
+          "cd": 5,
+          "cd_kind": "dist",
+          "jk": 0,
+          "jkw": [
+            0,
+            0
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": -3.0,
+          "total": 9,
+          "res": "WIN",
+          "pos": 1
+        },
+        {
+          "horse": "Mountain Road",
+          "cloth": 6,
+          "odds": "50/1",
+          "tf": 2,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 5,
+          "cd_kind": "dist",
+          "jk": 0,
+          "jkw": [
+            0,
+            1
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            2
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 5,
+          "prof": 5.5,
+          "total": 12,
+          "res": "LOSE",
+          "pos": 4
+        },
+        {
+          "horse": "Trojan Sun",
+          "cloth": 7,
+          "odds": "16/1",
+          "tf": 3,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 10,
+          "cd_kind": "cd",
+          "jk": 0,
+          "jkw": [
+            0,
+            0
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            2
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 5,
+          "prof": 5.5,
+          "total": 18,
+          "res": "PLACE",
+          "pos": 3
+        },
+        {
+          "horse": "Simple Star",
+          "cloth": 8,
+          "odds": "22/1",
+          "tf": 2,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 5,
+          "cd_kind": "dist",
+          "jk": 0,
+          "jkw": [
+            0,
+            0
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": -5.0,
+          "total": 7,
+          "res": "LOSE",
+          "pos": 6
         }
       ]
     },

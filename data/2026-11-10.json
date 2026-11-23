@@ -1,13 +1,13 @@
 {
   "date": "2026-11-10",
-  "generated": "2026-11-17T08:23:49+00:00",
+  "generated": "2026-11-23T14:15:08+00:00",
   "max": 55,
   "money": {
-    "bank_start": 16.03,
+    "bank_start": 9.75,
     "rung": 1,
-    "staked": 0.32,
+    "staked": 0.2,
     "returned": 0.0,
-    "bank_after": 15.71,
+    "bank_after": 9.55,
     "skipped": 5,
     "bets": [
       {
@@ -18,7 +18,7 @@
         "race_meeting": "Fairyhouse",
         "res": "PLACE",
         "pos": 3,
-        "stake": 0.16,
+        "stake": 0.1,
         "returned": 0.0
       },
       {
@@ -29,7 +29,7 @@
         "race_meeting": "Fairyhouse",
         "res": "LOSE",
         "pos": 5,
-        "stake": 0.16,
+        "stake": 0.1,
         "returned": 0.0
       }
     ]
@@ -46,7 +46,7 @@
       "class": "",
       "distance": "2m 110y",
       "going": "Good to Yielding (Good in places)",
-      "n": 12,
+      "n": 14,
       "top_horse": "Quatre Saison",
       "top_total": 30,
       "runners": [
@@ -103,7 +103,7 @@
           "tct": 0,
           "tcj": 5,
           "profit": 5,
-          "prof": 8.2,
+          "prof": 6.2,
           "total": 30,
           "res": "LOSE",
           "pos": 12
@@ -132,10 +132,68 @@
           "tct": 0,
           "tcj": 0,
           "profit": 0,
-          "prof": 0.0,
+          "prof": -1.0,
           "total": 2,
           "res": "LOSE",
           "pos": 7
+        },
+        {
+          "horse": "Garrison Gold",
+          "cloth": 4,
+          "odds": "3/1",
+          "tf": 3,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": 2,
+          "fav": 7,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            0,
+            0
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": -3.0,
+          "total": 10,
+          "res": "LOSE",
+          "pos": 0
+        },
+        {
+          "horse": "Downings Bay",
+          "cloth": 5,
+          "odds": "150/1",
+          "tf": 1,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            1,
+            1
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": 0.0,
+          "total": 1,
+          "res": "LOSE",
+          "pos": 0
         },
         {
           "horse": "Lakeshore",
@@ -407,7 +465,7 @@
       "class": "",
       "distance": "2m 4f",
       "going": "Good to Yielding (Good in places)",
-      "n": 9,
+      "n": 10,
       "top_horse": "Western Shores",
       "top_total": 26,
       "runners": [
@@ -434,9 +492,9 @@
           ],
           "tct": 5,
           "tcj": 0,
-          "profit": 5,
-          "prof": 0.9,
-          "total": 25,
+          "profit": 0,
+          "prof": -0.1,
+          "total": 20,
           "res": "PLACE",
           "pos": 2
         },
@@ -464,7 +522,7 @@
           "tct": 0,
           "tcj": 5,
           "profit": 5,
-          "prof": 8.2,
+          "prof": 6.2,
           "total": 26,
           "res": "PLACE",
           "pos": 3
@@ -609,7 +667,7 @@
           "tct": 0,
           "tcj": 0,
           "profit": 5,
-          "prof": 8.2,
+          "prof": 6.2,
           "total": 13,
           "res": "LOSE",
           "pos": 7
@@ -667,10 +725,39 @@
           "tct": 0,
           "tcj": 0,
           "profit": 0,
-          "prof": -6.0,
+          "prof": -7.0,
           "total": 1,
           "res": "LOSE",
           "pos": 8
+        },
+        {
+          "horse": "Out West",
+          "cloth": 10,
+          "odds": "150/1",
+          "tf": 1,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            0,
+            0
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": 0.0,
+          "total": 1,
+          "res": "LOSE",
+          "pos": 0
         }
       ]
     },
@@ -912,7 +999,7 @@
           "tct": 0,
           "tcj": 0,
           "profit": 5,
-          "prof": 8.2,
+          "prof": 6.2,
           "total": 18,
           "res": "PLACE",
           "pos": 3
@@ -999,7 +1086,7 @@
           "tct": 0,
           "tcj": 0,
           "profit": 0,
-          "prof": 0.0,
+          "prof": -1.0,
           "total": 2,
           "res": "LOSE",
           "pos": 8
@@ -1014,7 +1101,7 @@
       "distance": "2m 4f",
       "going": "Good to Yielding",
       "n": 9,
-      "top_horse": "Storm Heart",
+      "top_horse": "Ballyfad",
       "top_total": 31,
       "runners": [
         {
@@ -1040,9 +1127,9 @@
           ],
           "tct": 5,
           "tcj": 5,
-          "profit": 5,
-          "prof": 0.9,
-          "total": 31,
+          "profit": 0,
+          "prof": -0.1,
+          "total": 26,
           "res": "WIN",
           "pos": 1
         },
@@ -1069,9 +1156,9 @@
           ],
           "tct": 5,
           "tcj": 3,
-          "profit": 5,
-          "prof": 0.9,
-          "total": 16,
+          "profit": 0,
+          "prof": -0.1,
+          "total": 11,
           "res": "LOSE",
           "pos": 6
         },
@@ -1099,7 +1186,7 @@
           "tct": 0,
           "tcj": 4,
           "profit": 5,
-          "prof": 8.2,
+          "prof": 6.2,
           "total": 31,
           "res": "PLACE",
           "pos": 2
@@ -1127,9 +1214,9 @@
           ],
           "tct": 5,
           "tcj": 0,
-          "profit": 5,
-          "prof": 0.9,
-          "total": 12,
+          "profit": 0,
+          "prof": -0.1,
+          "total": 7,
           "res": "PLACE",
           "pos": 3
         },
@@ -1157,7 +1244,7 @@
           "tct": 0,
           "tcj": 0,
           "profit": 0,
-          "prof": 0.0,
+          "prof": -1.0,
           "total": 15,
           "res": "LOSE",
           "pos": 5
@@ -1215,7 +1302,7 @@
           "tct": 0,
           "tcj": 0,
           "profit": 5,
-          "prof": 8.2,
+          "prof": 6.2,
           "total": 18,
           "res": "LOSE",
           "pos": 4
@@ -1287,7 +1374,7 @@
       "class": "5",
       "distance": "2m",
       "going": "Good",
-      "n": 8,
+      "n": 9,
       "top_horse": "Western Soldier",
       "top_total": 25,
       "runners": [
@@ -1315,7 +1402,7 @@
           "tct": 0,
           "tcj": 5,
           "profit": 0,
-          "prof": -4.0,
+          "prof": -5.0,
           "total": 16,
           "res": "LOSE",
           "pos": 6
@@ -1431,10 +1518,39 @@
           "tct": 0,
           "tcj": 0,
           "profit": 5,
-          "prof": 37.0,
+          "prof": 36.0,
           "total": 13,
           "res": "LOSE",
           "pos": 8
+        },
+        {
+          "horse": "Most Wanted",
+          "cloth": 6,
+          "odds": "25/1",
+          "tf": 3,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 5,
+          "cd_kind": "dist",
+          "jk": 0,
+          "jkw": [
+            0,
+            0
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": 0.0,
+          "total": 8,
+          "res": "LOSE",
+          "pos": 0
         },
         {
           "horse": "Dotties Star",
@@ -1518,7 +1634,7 @@
           "tct": 0,
           "tcj": 0,
           "profit": 0,
-          "prof": -3.0,
+          "prof": -4.0,
           "total": 3,
           "res": "PLACE",
           "pos": 3
@@ -1532,7 +1648,7 @@
       "class": "",
       "distance": "3m 65y",
       "going": "Good to Yielding",
-      "n": 8,
+      "n": 9,
       "top_horse": "My Life Be Like",
       "top_total": 25,
       "runners": [
@@ -1740,6 +1856,35 @@
           "pos": 7
         },
         {
+          "horse": "Gale Force Jet",
+          "cloth": 8,
+          "odds": "18/1",
+          "tf": 1,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 5,
+          "cd_kind": "dist",
+          "jk": 0,
+          "jkw": [
+            0,
+            0
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": 0.0,
+          "total": 6,
+          "res": "LOSE",
+          "pos": 0
+        },
+        {
           "horse": "Bower House Boy",
           "cloth": 9,
           "odds": "100/1",
@@ -1777,7 +1922,7 @@
       "class": "",
       "distance": "2m 4f",
       "going": "Good to Yielding (Good in places)",
-      "n": 10,
+      "n": 11,
       "top_horse": "West Of Carrig",
       "top_total": 16,
       "runners": [
@@ -2014,6 +2159,35 @@
           "pos": 8
         },
         {
+          "horse": "Annie's Belle",
+          "cloth": 9,
+          "odds": "7/1",
+          "tf": 3,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": 4,
+          "fav": 3,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            0,
+            0
+          ],
+          "tr": 0,
+          "trw": [
+            1,
+            1
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 5,
+          "prof": 1.5,
+          "total": 11,
+          "res": "LOSE",
+          "pos": 0
+        },
+        {
           "horse": "The Bosses Order",
           "cloth": 10,
           "odds": "20/1",
@@ -2037,7 +2211,7 @@
           "tct": 0,
           "tcj": 0,
           "profit": 0,
-          "prof": 0.0,
+          "prof": -1.0,
           "total": 2,
           "res": "LOSE",
           "pos": 10
@@ -2066,7 +2240,7 @@
           "tct": 0,
           "tcj": 0,
           "profit": 0,
-          "prof": 0.0,
+          "prof": -1.0,
           "total": 2,
           "res": "PLACE",
           "pos": 2

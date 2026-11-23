@@ -1,13 +1,13 @@
 {
   "date": "2026-10-12",
-  "generated": "2026-11-17T08:23:49+00:00",
+  "generated": "2026-11-23T14:15:07+00:00",
   "max": 55,
   "money": {
-    "bank_start": 20.89,
+    "bank_start": 13.83,
     "rung": 2,
-    "staked": 0.84,
+    "staked": 0.56,
     "returned": 0.0,
-    "bank_after": 20.05,
+    "bank_after": 13.27,
     "skipped": 3,
     "bets": [
       {
@@ -18,7 +18,7 @@
         "race_meeting": "Musselburgh",
         "res": "LOSE",
         "pos": 6,
-        "stake": 0.42,
+        "stake": 0.28,
         "returned": 0.0
       },
       {
@@ -29,7 +29,7 @@
         "race_meeting": "Musselburgh",
         "res": "PLACE",
         "pos": 3,
-        "stake": 0.42,
+        "stake": 0.28,
         "returned": 0.0
       }
     ]

@@ -1,13 +1,13 @@
 {
   "date": "2026-08-08",
-  "generated": "2026-11-17T08:23:48+00:00",
+  "generated": "2026-11-23T14:15:06+00:00",
   "max": 55,
   "money": {
-    "bank_start": 21.01,
+    "bank_start": 12.99,
     "rung": 1,
-    "staked": 1.26,
-    "returned": 0.94,
-    "bank_after": 20.69,
+    "staked": 0.78,
+    "returned": 0.58,
+    "bank_after": 12.79,
     "skipped": 1,
     "bets": [
       {
@@ -18,7 +18,7 @@
         "race_meeting": "Ayr",
         "res": "LOSE",
         "pos": 5,
-        "stake": 0.21,
+        "stake": 0.13,
         "returned": 0.0
       },
       {
@@ -29,7 +29,7 @@
         "race_meeting": "Ayr",
         "res": "LOSE",
         "pos": 7,
-        "stake": 0.21,
+        "stake": 0.13,
         "returned": 0.0
       },
       {
@@ -40,8 +40,8 @@
         "race_meeting": "Ayr",
         "res": "WIN",
         "pos": 1,
-        "stake": 0.21,
-        "returned": 0.94
+        "stake": 0.13,
+        "returned": 0.58
       },
       {
         "horse": "Mr Cool",
@@ -51,7 +51,7 @@
         "race_meeting": "Ayr",
         "res": "PLACE",
         "pos": 3,
-        "stake": 0.21,
+        "stake": 0.13,
         "returned": 0.0
       },
       {
@@ -62,7 +62,7 @@
         "race_meeting": "Ayr",
         "res": "LOSE",
         "pos": 8,
-        "stake": 0.21,
+        "stake": 0.13,
         "returned": 0.0
       },
       {
@@ -73,7 +73,7 @@
         "race_meeting": "Ayr",
         "res": "LOSE",
         "pos": 4,
-        "stake": 0.21,
+        "stake": 0.13,
         "returned": 0.0
       }
     ]

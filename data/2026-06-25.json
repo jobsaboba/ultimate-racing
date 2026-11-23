@@ -1,13 +1,13 @@
 {
   "date": "2026-06-25",
-  "generated": "2026-11-17T08:23:48+00:00",
+  "generated": "2026-11-23T14:15:06+00:00",
   "max": 55,
   "money": {
-    "bank_start": 16.03,
+    "bank_start": 10.02,
     "rung": 1,
-    "staked": 0.16,
+    "staked": 0.1,
     "returned": 0.0,
-    "bank_after": 15.87,
+    "bank_after": 9.92,
     "skipped": 0,
     "bets": [
       {
@@ -18,7 +18,7 @@
         "race_meeting": "Hamilton",
         "res": "LOSE",
         "pos": 6,
-        "stake": 0.16,
+        "stake": 0.1,
         "returned": 0.0
       }
     ]

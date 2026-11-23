@@ -1,14 +1,14 @@
 {
   "date": "2026-07-02",
-  "generated": "2026-11-17T08:23:48+00:00",
+  "generated": "2026-11-23T14:15:06+00:00",
   "max": 55,
   "money": {
-    "bank_start": 16.43,
+    "bank_start": 10.27,
     "rung": 2,
-    "staked": 0.66,
-    "returned": 2.15,
-    "bank_after": 17.92,
-    "skipped": 1,
+    "staked": 0.21,
+    "returned": 0.0,
+    "bank_after": 10.06,
+    "skipped": 2,
     "bets": [
       {
         "horse": "Malangen",
@@ -18,19 +18,8 @@
         "race_meeting": "Perth",
         "res": "LOSE",
         "pos": 8,
-        "stake": 0.33,
+        "stake": 0.21,
         "returned": 0.0
-      },
-      {
-        "horse": "Dalileo",
-        "odds": "11/2",
-        "total": 18,
-        "race_time": "16:00",
-        "race_meeting": "Perth",
-        "res": "WIN",
-        "pos": 1,
-        "stake": 0.33,
-        "returned": 2.15
       }
     ]
   },
@@ -320,7 +309,7 @@
       "class": "5",
       "distance": "2m 4f 35y",
       "going": "Good",
-      "n": 9,
+      "n": 10,
       "top_horse": "Malangen",
       "top_total": 19,
       "runners": [
@@ -352,6 +341,35 @@
           "total": 15,
           "res": "LOSE",
           "pos": 4
+        },
+        {
+          "horse": "Lenko",
+          "cloth": 2,
+          "odds": "12/1",
+          "tf": 3,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            0,
+            0
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": 0.0,
+          "total": 3,
+          "res": "LOSE",
+          "pos": 0
         },
         {
           "horse": "Betteryouthanme",
@@ -594,10 +612,39 @@
       "class": "5",
       "distance": "2m 7f 207y",
       "going": "Good",
-      "n": 8,
-      "top_horse": "Dalileo",
+      "n": 10,
+      "top_horse": "Loro White",
       "top_total": 18,
       "runners": [
+        {
+          "horse": "Loro White",
+          "cloth": 1,
+          "odds": "5/2",
+          "tf": 5,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": 1,
+          "fav": 10,
+          "cd": 3,
+          "cd_kind": "crs",
+          "jk": 0,
+          "jkw": [
+            0,
+            0
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": 0.0,
+          "total": 18,
+          "res": "LOSE",
+          "pos": 0
+        },
         {
           "horse": "The Best Way",
           "cloth": 2,
@@ -829,6 +876,35 @@
           "total": 4,
           "res": "LOSE",
           "pos": 5
+        },
+        {
+          "horse": "King Gold Boy",
+          "cloth": 10,
+          "odds": "200/1",
+          "tf": 1,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            0,
+            0
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": 0.0,
+          "total": 1,
+          "res": "LOSE",
+          "pos": 0
         }
       ]
     }

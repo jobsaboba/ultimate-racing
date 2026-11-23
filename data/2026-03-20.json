@@ -1,13 +1,13 @@
 {
   "date": "2026-03-20",
-  "generated": "2026-11-17T08:23:47+00:00",
+  "generated": "2026-11-23T14:15:05+00:00",
   "max": 55,
   "money": {
-    "bank_start": 8.62,
+    "bank_start": 6.73,
     "rung": 7,
-    "staked": 0.6,
+    "staked": 0.47,
     "returned": 0.0,
-    "bank_after": 8.02,
+    "bank_after": 6.26,
     "skipped": 3,
     "bets": [
       {
@@ -18,7 +18,7 @@
         "race_meeting": "Musselburgh",
         "res": "LOSE",
         "pos": 5,
-        "stake": 0.6,
+        "stake": 0.47,
         "returned": 0.0
       }
     ]
@@ -266,7 +266,7 @@
           "tct": 0,
           "tcj": 0,
           "profit": 0,
-          "prof": -2.0,
+          "prof": -4.0,
           "total": 1,
           "res": "LOSE",
           "pos": 5
@@ -757,10 +757,39 @@
       "class": "2",
       "distance": "2m 3f 171y",
       "going": "Good to Soft",
-      "n": 9,
+      "n": 10,
       "top_horse": "The G Wizard",
       "top_total": 19,
       "runners": [
+        {
+          "horse": "Abbey Scope",
+          "cloth": 1,
+          "odds": "7/2",
+          "tf": 4,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": 2,
+          "fav": 7,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            0,
+            0
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            1
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 5,
+          "prof": 7.5,
+          "total": 16,
+          "res": "LOSE",
+          "pos": 0
+        },
         {
           "horse": "Sanilam",
           "cloth": 2,
@@ -1059,7 +1088,7 @@
           "tct": 0,
           "tcj": 0,
           "profit": 5,
-          "prof": 8.5,
+          "prof": 7.5,
           "total": 15,
           "res": "LOSE",
           "pos": 5
@@ -1349,7 +1378,7 @@
           "tct": 0,
           "tcj": 0,
           "profit": 0,
-          "prof": -2.0,
+          "prof": -4.0,
           "total": 3,
           "res": "LOSE",
           "pos": 9

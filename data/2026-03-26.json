@@ -1,14 +1,14 @@
 {
   "date": "2026-03-26",
-  "generated": "2026-11-17T08:23:47+00:00",
+  "generated": "2026-11-23T14:15:05+00:00",
   "max": 55,
   "money": {
-    "bank_start": 8.87,
+    "bank_start": 6.93,
     "rung": 1,
-    "staked": 0.18,
-    "returned": 0.54,
-    "bank_after": 9.23,
-    "skipped": 2,
+    "staked": 0.14,
+    "returned": 0.42,
+    "bank_after": 7.21,
+    "skipped": 3,
     "bets": [
       {
         "horse": "Tom Taggle",
@@ -18,7 +18,7 @@
         "race_meeting": "Chepstow",
         "res": "LOSE",
         "pos": 4,
-        "stake": 0.09,
+        "stake": 0.07,
         "returned": 0.0
       },
       {
@@ -29,8 +29,8 @@
         "race_meeting": "Chepstow",
         "res": "WIN",
         "pos": 1,
-        "stake": 0.09,
-        "returned": 0.54
+        "stake": 0.07,
+        "returned": 0.42
       }
     ]
   },
@@ -46,7 +46,7 @@
       "class": "5",
       "distance": "2m 7f 136y",
       "going": "Good to Soft (Good in places)",
-      "n": 9,
+      "n": 10,
       "top_horse": "Tom Taggle",
       "top_total": 22,
       "runners": [
@@ -219,10 +219,39 @@
           "tct": 0,
           "tcj": 0,
           "profit": 0,
-          "prof": -1.0,
+          "prof": -2.0,
           "total": 7,
           "res": "PLACE",
           "pos": 2
+        },
+        {
+          "horse": "Badentaggart",
+          "cloth": 7,
+          "odds": "8/1",
+          "tf": 2,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            0,
+            0
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": 0.0,
+          "total": 2,
+          "res": "LOSE",
+          "pos": 0
         },
         {
           "horse": "Montmartin",
@@ -248,7 +277,7 @@
           "tct": 0,
           "tcj": 0,
           "profit": 0,
-          "prof": -8.0,
+          "prof": -9.0,
           "total": 3,
           "res": "LOSE",
           "pos": 8
@@ -314,13 +343,287 @@
       ]
     },
     {
+      "time": "15:50",
+      "meeting": "Chepstow",
+      "name": "Stephens Industries EPDM Flat Roofing Handicap Chase (GBB Race)",
+      "class": "4",
+      "distance": "3m 6f 136y",
+      "going": "Good to Soft (Good in places)",
+      "n": 9,
+      "top_horse": "Lightonthewing",
+      "top_total": 17,
+      "runners": [
+        {
+          "horse": "Esperti",
+          "cloth": 1,
+          "odds": "16/1",
+          "tf": 2,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            0,
+            0
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": 0.0,
+          "total": 2,
+          "res": "PLACE",
+          "pos": 2
+        },
+        {
+          "horse": "Lightonthewing",
+          "cloth": 2,
+          "odds": "9/4",
+          "tf": 4,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": 1,
+          "fav": 10,
+          "cd": 3,
+          "cd_kind": "crs",
+          "jk": 0,
+          "jkw": [
+            0,
+            0
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": 0.0,
+          "total": 17,
+          "res": "LOSE",
+          "pos": 5
+        },
+        {
+          "horse": "River Voyage",
+          "cloth": 3,
+          "odds": "7/2",
+          "tf": 4,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": 2,
+          "fav": 7,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            0,
+            0
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": -2.0,
+          "total": 11,
+          "res": "LOSE",
+          "pos": 4
+        },
+        {
+          "horse": "Stellar Stream",
+          "cloth": 4,
+          "odds": "6/1",
+          "tf": 2,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": 3,
+          "fav": 5,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            0,
+            1
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": 0.0,
+          "total": 7,
+          "res": "LOSE",
+          "pos": 0
+        },
+        {
+          "horse": "Handin Manypockets",
+          "cloth": 5,
+          "odds": "10/1",
+          "tf": 3,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            0,
+            0
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": -1.0,
+          "total": 3,
+          "res": "WIN",
+          "pos": 1
+        },
+        {
+          "horse": "Gingerbred",
+          "cloth": 6,
+          "odds": "17/2",
+          "tf": 2,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": 5,
+          "fav": 0,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            0,
+            0
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": 0.0,
+          "total": 2,
+          "res": "LOSE",
+          "pos": 6
+        },
+        {
+          "horse": "To Be Sure",
+          "cloth": 7,
+          "odds": "13/2",
+          "tf": 2,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": 4,
+          "fav": 3,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            0,
+            0
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": -3.0,
+          "total": 5,
+          "res": "LOSE",
+          "pos": 7
+        },
+        {
+          "horse": "Amateur",
+          "cloth": 8,
+          "odds": "33/1",
+          "tf": 3,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 3,
+          "cd_kind": "crs",
+          "jk": 0,
+          "jkw": [
+            0,
+            0
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": 0.0,
+          "total": 6,
+          "res": "LOSE",
+          "pos": 0
+        },
+        {
+          "horse": "Gold Emery",
+          "cloth": 9,
+          "odds": "11/1",
+          "tf": 5,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            1,
+            1
+          ],
+          "tr": 0,
+          "trw": [
+            1,
+            1
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": -4.8,
+          "total": 5,
+          "res": "PLACE",
+          "pos": 3
+        }
+      ]
+    },
+    {
       "time": "16:20",
       "meeting": "Chepstow",
       "name": "DB Roofing Novices' Handicap Hurdle",
       "class": "5",
       "distance": "2m 3f 100y",
       "going": "Good to Soft (Good in places)",
-      "n": 9,
+      "n": 10,
       "top_horse": "Inion Tiogair",
       "top_total": 21,
       "runners": [
@@ -348,7 +651,7 @@
           "tct": 0,
           "tcj": 0,
           "profit": 0,
-          "prof": -2.0,
+          "prof": -3.0,
           "total": 10,
           "res": "LOSE",
           "pos": 9
@@ -377,7 +680,7 @@
           "tct": 0,
           "tcj": 0,
           "profit": 0,
-          "prof": 0.0,
+          "prof": -1.0,
           "total": 21,
           "res": "WIN",
           "pos": 1
@@ -464,7 +767,7 @@
           "tct": 0,
           "tcj": 0,
           "profit": 0,
-          "prof": 0.0,
+          "prof": -1.0,
           "total": 2,
           "res": "LOSE",
           "pos": 4
@@ -522,7 +825,7 @@
           "tct": 0,
           "tcj": 0,
           "profit": 0,
-          "prof": -1.0,
+          "prof": -2.0,
           "total": 3,
           "res": "LOSE",
           "pos": 7
@@ -555,6 +858,35 @@
           "total": 2,
           "res": "LOSE",
           "pos": 6
+        },
+        {
+          "horse": "Nancefordshore",
+          "cloth": 9,
+          "odds": "8/1",
+          "tf": 2,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            0,
+            0
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": -1.0,
+          "total": 2,
+          "res": "LOSE",
+          "pos": 0
         },
         {
           "horse": "Hidden Target",
@@ -594,7 +926,7 @@
       "class": "5",
       "distance": "2m 7f 131y",
       "going": "Good to Soft (Good in places)",
-      "n": 10,
+      "n": 15,
       "top_horse": "Crystello",
       "top_total": 20,
       "runners": [
@@ -628,6 +960,64 @@
           "pos": 4
         },
         {
+          "horse": "Blue In The West",
+          "cloth": 2,
+          "odds": "6/1",
+          "tf": 4,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": 2,
+          "fav": 7,
+          "cd": 5,
+          "cd_kind": "dist",
+          "jk": 0,
+          "jkw": [
+            0,
+            0
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": 0.0,
+          "total": 16,
+          "res": "LOSE",
+          "pos": 0
+        },
+        {
+          "horse": "Devon Dude",
+          "cloth": 3,
+          "odds": "12/1",
+          "tf": 2,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 3,
+          "cd_kind": "crs",
+          "jk": 0,
+          "jkw": [
+            0,
+            1
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": -3.0,
+          "total": 5,
+          "res": "LOSE",
+          "pos": 0
+        },
+        {
           "horse": "Teorie",
           "cloth": 4,
           "odds": "22/1",
@@ -651,7 +1041,7 @@
           "tct": 0,
           "tcj": 0,
           "profit": 0,
-          "prof": 0.0,
+          "prof": -1.0,
           "total": 3,
           "res": "LOSE",
           "pos": 6
@@ -680,7 +1070,7 @@
           "tct": 0,
           "tcj": 0,
           "profit": 0,
-          "prof": 0.0,
+          "prof": -1.0,
           "total": 2,
           "res": "LOSE",
           "pos": 9
@@ -767,10 +1157,68 @@
           "tct": 0,
           "tcj": 0,
           "profit": 0,
-          "prof": -1.0,
+          "prof": -2.0,
           "total": 5,
           "res": "WIN",
           "pos": 1
+        },
+        {
+          "horse": "Bredon Hill Dart",
+          "cloth": 9,
+          "odds": "17/2",
+          "tf": 3,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": 3,
+          "fav": 5,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            0,
+            0
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": 0.0,
+          "total": 8,
+          "res": "LOSE",
+          "pos": 0
+        },
+        {
+          "horse": "Clondaw Royale",
+          "cloth": 10,
+          "odds": "18/1",
+          "tf": 2,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 5,
+          "cd_kind": "dist",
+          "jk": 0,
+          "jkw": [
+            0,
+            0
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": -9.0,
+          "total": 7,
+          "res": "LOSE",
+          "pos": 0
         },
         {
           "horse": "No Rematch",
@@ -829,6 +1277,35 @@
           "total": 5,
           "res": "PLACE",
           "pos": 2
+        },
+        {
+          "horse": "Colonial Empire",
+          "cloth": 13,
+          "odds": "12/1",
+          "tf": 3,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            0,
+            0
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": -1.0,
+          "total": 3,
+          "res": "LOSE",
+          "pos": 0
         },
         {
           "horse": "Rodney Bay",
@@ -897,7 +1374,7 @@
       "class": "5",
       "distance": "2m 16y",
       "going": "Good to Soft (Good in places)",
-      "n": 9,
+      "n": 10,
       "top_horse": "Stick To The Board",
       "top_total": 15,
       "runners": [
@@ -1041,7 +1518,7 @@
           "tct": 0,
           "tcj": 0,
           "profit": 0,
-          "prof": -1.0,
+          "prof": -2.0,
           "total": 6,
           "res": "LOSE",
           "pos": 4
@@ -1099,7 +1576,7 @@
           "tct": 0,
           "tcj": 0,
           "profit": 0,
-          "prof": -1.0,
+          "prof": -2.0,
           "total": 2,
           "res": "LOSE",
           "pos": 5
@@ -1132,6 +1609,35 @@
           "total": 3,
           "res": "LOSE",
           "pos": 9
+        },
+        {
+          "horse": "Telluswhen",
+          "cloth": 9,
+          "odds": "50/1",
+          "tf": 2,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            0,
+            0
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": 0.0,
+          "total": 2,
+          "res": "LOSE",
+          "pos": 0
         },
         {
           "horse": "Egor Flight",

@@ -1,13 +1,13 @@
 {
   "date": "2026-08-27",
-  "generated": "2026-11-17T08:23:48+00:00",
+  "generated": "2026-11-23T14:15:07+00:00",
   "max": 55,
   "money": {
-    "bank_start": 18.6,
+    "bank_start": 11.26,
     "rung": 4,
-    "staked": 0.74,
-    "returned": 3.21,
-    "bank_after": 21.07,
+    "staked": 0.45,
+    "returned": 1.95,
+    "bank_after": 12.76,
     "skipped": 0,
     "bets": [
       {
@@ -18,8 +18,8 @@
         "race_meeting": "Ffos Las",
         "res": "WIN",
         "pos": 1,
-        "stake": 0.74,
-        "returned": 3.21
+        "stake": 0.45,
+        "returned": 1.95
       }
     ]
   },
@@ -121,7 +121,7 @@
           "tct": 0,
           "tcj": 0,
           "profit": 0,
-          "prof": -3.0,
+          "prof": -4.0,
           "total": 14,
           "res": "LOSE",
           "pos": 5

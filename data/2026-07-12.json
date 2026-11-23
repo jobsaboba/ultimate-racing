@@ -1,13 +1,13 @@
 {
   "date": "2026-07-12",
-  "generated": "2026-11-17T08:23:48+00:00",
+  "generated": "2026-11-23T14:15:06+00:00",
   "max": 55,
   "money": {
-    "bank_start": 18.91,
+    "bank_start": 11.71,
     "rung": 2,
     "staked": 0,
     "returned": 0,
-    "bank_after": 18.91,
+    "bank_after": 11.71,
     "skipped": 1,
     "bets": []
   },
@@ -23,7 +23,7 @@
       "class": "4",
       "distance": "2m 4f 35y",
       "going": "Good",
-      "n": 8,
+      "n": 9,
       "top_horse": "Atlantic City",
       "top_total": 24,
       "runners": [
@@ -80,7 +80,7 @@
           "tct": 0,
           "tcj": 0,
           "profit": 0,
-          "prof": -2.0,
+          "prof": -3.0,
           "total": 24,
           "res": "PLACE",
           "pos": 2
@@ -108,9 +108,9 @@
           ],
           "tct": 0,
           "tcj": 0,
-          "profit": 5,
-          "prof": 0.1,
-          "total": 18,
+          "profit": 0,
+          "prof": -0.9,
+          "total": 13,
           "res": "LOSE",
           "pos": 5
         },
@@ -166,9 +166,9 @@
           ],
           "tct": 0,
           "tcj": 0,
-          "profit": 5,
-          "prof": 0.1,
-          "total": 18,
+          "profit": 0,
+          "prof": -0.9,
+          "total": 13,
           "res": "WIN",
           "pos": 1
         },
@@ -224,9 +224,9 @@
           ],
           "tct": 0,
           "tcj": 0,
-          "profit": 5,
-          "prof": 0.1,
-          "total": 7,
+          "profit": 0,
+          "prof": -0.9,
+          "total": 2,
           "res": "LOSE",
           "pos": 6
         },
@@ -258,6 +258,35 @@
           "total": 3,
           "res": "LOSE",
           "pos": 7
+        },
+        {
+          "horse": "Ceol Draiochta",
+          "cloth": 9,
+          "odds": "16/1",
+          "tf": 4,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            0,
+            0
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": 0.0,
+          "total": 4,
+          "res": "LOSE",
+          "pos": 0
         }
       ]
     }

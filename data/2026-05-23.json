@@ -1,14 +1,14 @@
 {
   "date": "2026-05-23",
-  "generated": "2026-11-17T08:23:47+00:00",
+  "generated": "2026-11-23T14:15:06+00:00",
   "max": 55,
   "money": {
-    "bank_start": 16.73,
+    "bank_start": 10.4,
     "rung": 1,
-    "staked": 0.17,
-    "returned": 0.74,
-    "bank_after": 17.3,
-    "skipped": 2,
+    "staked": 0.1,
+    "returned": 0.43,
+    "bank_after": 10.73,
+    "skipped": 3,
     "bets": [
       {
         "horse": "Camshaft",
@@ -18,8 +18,8 @@
         "race_meeting": "Bangor-on-Dee",
         "res": "WIN",
         "pos": 1,
-        "stake": 0.17,
-        "returned": 0.74
+        "stake": 0.1,
+        "returned": 0.43
       }
     ]
   },
@@ -29,13 +29,258 @@
   },
   "races": [
     {
+      "time": "12:50",
+      "meeting": "Bangor-on-Dee",
+      "name": "Bangor-On-Dee Ladies Day Maiden Hurdle  (GBB Race)",
+      "class": "4",
+      "distance": "2m 145y",
+      "going": "Good",
+      "n": 8,
+      "top_horse": "Ladies Day",
+      "top_total": 15,
+      "runners": [
+        {
+          "horse": "Ladies Day",
+          "cloth": 1,
+          "odds": "4/7",
+          "tf": 5,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": 1,
+          "fav": 10,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            0,
+            0
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": 0.0,
+          "total": 15,
+          "res": "WIN",
+          "pos": 1
+        },
+        {
+          "horse": "Double Indemnity",
+          "cloth": 2,
+          "odds": "4/1",
+          "tf": 3,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": 3,
+          "fav": 5,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            0,
+            0
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": -5.0,
+          "total": 8,
+          "res": "LOSE",
+          "pos": 4
+        },
+        {
+          "horse": "Chambers",
+          "cloth": 3,
+          "odds": "20/1",
+          "tf": 3,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            0,
+            0
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": 0.0,
+          "total": 3,
+          "res": "LOSE",
+          "pos": 6
+        },
+        {
+          "horse": "Mega Etoile",
+          "cloth": 4,
+          "odds": "5/1",
+          "tf": 4,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": 4,
+          "fav": 3,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            0,
+            0
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": -1.0,
+          "total": 7,
+          "res": "PLACE",
+          "pos": 2
+        },
+        {
+          "horse": "Winter Life",
+          "cloth": 5,
+          "odds": "250/1",
+          "tf": 2,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            0,
+            0
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": 0.0,
+          "total": 2,
+          "res": "LOSE",
+          "pos": 0
+        },
+        {
+          "horse": "Earnest Belief",
+          "cloth": 6,
+          "odds": "7/1",
+          "tf": 3,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": 5,
+          "fav": 0,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            0,
+            0
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": -5.0,
+          "total": 3,
+          "res": "PLACE",
+          "pos": 3
+        },
+        {
+          "horse": "Happy Harrison",
+          "cloth": 7,
+          "odds": "40/1",
+          "tf": 2,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            0,
+            0
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": 0.0,
+          "total": 2,
+          "res": "LOSE",
+          "pos": 5
+        },
+        {
+          "horse": "Go Try",
+          "cloth": 8,
+          "odds": "100/1",
+          "tf": 2,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            0,
+            0
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": 0.0,
+          "total": 2,
+          "res": "LOSE",
+          "pos": 7
+        }
+      ]
+    },
+    {
       "time": "14:00",
       "meeting": "Bangor-on-Dee",
       "name": "Cheshire Oaks Designer Outlet Handicap Hurdle",
       "class": "4",
       "distance": "2m 3f 123y",
       "going": "Good",
-      "n": 8,
+      "n": 9,
       "top_horse": "Orange Diamond",
       "top_total": 18,
       "runners": [
@@ -214,6 +459,35 @@
           "pos": 6
         },
         {
+          "horse": "Magic Wave",
+          "cloth": 7,
+          "odds": "18/1",
+          "tf": 3,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            0,
+            0
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": 0.0,
+          "total": 3,
+          "res": "LOSE",
+          "pos": 0
+        },
+        {
           "horse": "Play Pretend",
           "cloth": 8,
           "odds": "11/1",
@@ -280,7 +554,7 @@
       "class": "5",
       "distance": "2m 7f 32y",
       "going": "Good",
-      "n": 8,
+      "n": 9,
       "top_horse": "Camshaft",
       "top_total": 15,
       "runners": [
@@ -428,6 +702,35 @@
           "total": 8,
           "res": "PLACE",
           "pos": 3
+        },
+        {
+          "horse": "Pooley's Promise",
+          "cloth": 6,
+          "odds": "6/1",
+          "tf": 3,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": 5,
+          "fav": 0,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            0,
+            0
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": 0.0,
+          "total": 3,
+          "res": "LOSE",
+          "pos": 0
         },
         {
           "horse": "Jetty May",

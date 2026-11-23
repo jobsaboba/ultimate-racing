@@ -1,13 +1,13 @@
 {
   "date": "2026-01-13",
-  "generated": "2026-11-17T08:23:47+00:00",
+  "generated": "2026-11-23T14:15:05+00:00",
   "max": 55,
   "money": {
-    "bank_start": 11.56,
+    "bank_start": 10.0,
     "rung": 2,
-    "staked": 0.23,
+    "staked": 0.2,
     "returned": 0.0,
-    "bank_after": 11.33,
+    "bank_after": 9.8,
     "skipped": 3,
     "bets": [
       {
@@ -18,7 +18,7 @@
         "race_meeting": "Ayr",
         "res": "PLACE",
         "pos": 3,
-        "stake": 0.23,
+        "stake": 0.2,
         "returned": 0.0
       }
     ]
@@ -35,7 +35,7 @@
       "class": "4",
       "distance": "2m",
       "going": "Heavy (Soft in places)",
-      "n": 8,
+      "n": 10,
       "top_horse": "Next Twist",
       "top_total": 24,
       "runners": [
@@ -121,10 +121,39 @@
           "tct": 0,
           "tcj": 0,
           "profit": 0,
-          "prof": -12.0,
+          "prof": -14.0,
           "total": 11,
           "res": "LOSE",
           "pos": 4
+        },
+        {
+          "horse": "Luckie Devil",
+          "cloth": 4,
+          "odds": "66/1",
+          "tf": 3,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": 5,
+          "fav": 0,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            0,
+            0
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            1
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 5,
+          "prof": 1.0,
+          "total": 8,
+          "res": "LOSE",
+          "pos": 0
         },
         {
           "horse": "Bras D'or",
@@ -179,7 +208,7 @@
           "tct": 0,
           "tcj": 0,
           "profit": 0,
-          "prof": -12.0,
+          "prof": -14.0,
           "total": 1,
           "res": "LOSE",
           "pos": 8
@@ -208,7 +237,7 @@
           "tct": 0,
           "tcj": 0,
           "profit": 0,
-          "prof": -6.0,
+          "prof": -7.0,
           "total": 1,
           "res": "LOSE",
           "pos": 5
@@ -237,7 +266,7 @@
           "tct": 0,
           "tcj": 0,
           "profit": 0,
-          "prof": -7.0,
+          "prof": -9.0,
           "total": 1,
           "res": "LOSE",
           "pos": 7
@@ -266,10 +295,39 @@
           "tct": 0,
           "tcj": 0,
           "profit": 0,
-          "prof": -5.0,
+          "prof": -6.0,
           "total": 1,
           "res": "LOSE",
           "pos": 6
+        },
+        {
+          "horse": "Breaking Ground",
+          "cloth": 10,
+          "odds": "300/1",
+          "tf": 1,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            0,
+            0
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": -7.0,
+          "total": 1,
+          "res": "LOSE",
+          "pos": 0
         }
       ]
     },
@@ -308,7 +366,7 @@
           "tct": 0,
           "tcj": 0,
           "profit": 0,
-          "prof": -12.0,
+          "prof": -14.0,
           "total": 25,
           "res": "PLACE",
           "pos": 3
@@ -366,7 +424,7 @@
           "tct": 0,
           "tcj": 0,
           "profit": 0,
-          "prof": -0.2,
+          "prof": -1.2,
           "total": 6,
           "res": "LOSE",
           "pos": 7
@@ -424,7 +482,7 @@
           "tct": 0,
           "tcj": 0,
           "profit": 0,
-          "prof": -7.0,
+          "prof": -9.0,
           "total": 13,
           "res": "LOSE",
           "pos": 4
@@ -453,7 +511,7 @@
           "tct": 0,
           "tcj": 0,
           "profit": 0,
-          "prof": -5.0,
+          "prof": -6.0,
           "total": 12,
           "res": "PLACE",
           "pos": 2
@@ -482,7 +540,7 @@
           "tct": 0,
           "tcj": 0,
           "profit": 0,
-          "prof": -1.0,
+          "prof": -2.0,
           "total": 12,
           "res": "LOSE",
           "pos": 10
@@ -511,7 +569,7 @@
           "tct": 0,
           "tcj": 0,
           "profit": 0,
-          "prof": -1.0,
+          "prof": -2.0,
           "total": 7,
           "res": "LOSE",
           "pos": 5
@@ -540,7 +598,7 @@
           "tct": 0,
           "tcj": 0,
           "profit": 0,
-          "prof": -7.0,
+          "prof": -9.0,
           "total": 2,
           "res": "LOSE",
           "pos": 6
@@ -583,7 +641,7 @@
       "class": "4",
       "distance": "2m",
       "going": "Heavy (Soft in places)",
-      "n": 8,
+      "n": 9,
       "top_horse": "Tread Softly Now",
       "top_total": 22,
       "runners": [
@@ -640,7 +698,7 @@
           "tct": 0,
           "tcj": 0,
           "profit": 0,
-          "prof": -12.0,
+          "prof": -14.0,
           "total": 11,
           "res": "PLACE",
           "pos": 3
@@ -698,7 +756,7 @@
           "tct": 0,
           "tcj": 0,
           "profit": 0,
-          "prof": -5.0,
+          "prof": -6.0,
           "total": 22,
           "res": "LOSE",
           "pos": 4
@@ -727,7 +785,7 @@
           "tct": 0,
           "tcj": 0,
           "profit": 0,
-          "prof": -12.0,
+          "prof": -14.0,
           "total": 13,
           "res": "LOSE",
           "pos": 5
@@ -756,10 +814,39 @@
           "tct": 0,
           "tcj": 0,
           "profit": 0,
-          "prof": -7.0,
+          "prof": -9.0,
           "total": 9,
           "res": "WIN",
           "pos": 1
+        },
+        {
+          "horse": "Jiair Madrik",
+          "cloth": 7,
+          "odds": "40/1",
+          "tf": 2,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            0,
+            1
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": -5.0,
+          "total": 2,
+          "res": "LOSE",
+          "pos": 0
         },
         {
           "horse": "Sao Carlos",
@@ -814,7 +901,7 @@
           "tct": 0,
           "tcj": 0,
           "profit": 0,
-          "prof": -1.0,
+          "prof": -2.0,
           "total": 7,
           "res": "LOSE",
           "pos": 6
@@ -885,7 +972,7 @@
           "tct": 0,
           "tcj": 0,
           "profit": 0,
-          "prof": -12.0,
+          "prof": -14.0,
           "total": 24,
           "res": "PLACE",
           "pos": 2
@@ -943,7 +1030,7 @@
           "tct": 0,
           "tcj": 0,
           "profit": 0,
-          "prof": -7.0,
+          "prof": -9.0,
           "total": 10,
           "res": "PLACE",
           "pos": 3
@@ -1030,7 +1117,7 @@
           "tct": 0,
           "tcj": 0,
           "profit": 0,
-          "prof": -7.0,
+          "prof": -9.0,
           "total": 3,
           "res": "LOSE",
           "pos": 4
@@ -1059,7 +1146,7 @@
           "tct": 0,
           "tcj": 0,
           "profit": 0,
-          "prof": -6.0,
+          "prof": -7.0,
           "total": 2,
           "res": "LOSE",
           "pos": 8

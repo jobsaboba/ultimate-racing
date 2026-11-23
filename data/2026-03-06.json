@@ -1,15 +1,27 @@
 {
   "date": "2026-03-06",
-  "generated": "2026-11-17T08:23:47+00:00",
+  "generated": "2026-11-23T14:15:05+00:00",
   "max": 55,
   "money": {
-    "bank_start": 9.17,
-    "rung": 6,
-    "staked": 0,
-    "returned": 0,
-    "bank_after": 9.17,
+    "bank_start": 7.54,
+    "rung": 5,
+    "staked": 0.38,
+    "returned": 0.0,
+    "bank_after": 7.16,
     "skipped": 1,
-    "bets": []
+    "bets": [
+      {
+        "horse": "Thank You Blue",
+        "odds": "4/1",
+        "total": 17,
+        "race_time": "16:20",
+        "race_meeting": "Ayr",
+        "res": "LOSE",
+        "pos": 0,
+        "stake": 0.38,
+        "returned": 0.0
+      }
+    ]
   },
   "sources": {
     "timeform": "ok",
@@ -23,7 +35,7 @@
       "class": "4",
       "distance": "2m",
       "going": "Soft",
-      "n": 11,
+      "n": 12,
       "top_horse": "Largy Go",
       "top_total": 15,
       "runners": [
@@ -109,7 +121,7 @@
           "tct": 0,
           "tcj": 0,
           "profit": 0,
-          "prof": -4.0,
+          "prof": -5.0,
           "total": 9,
           "res": "LOSE",
           "pos": 8
@@ -167,7 +179,7 @@
           "tct": 0,
           "tcj": 0,
           "profit": 0,
-          "prof": -4.0,
+          "prof": -5.0,
           "total": 1,
           "res": "LOSE",
           "pos": 5
@@ -196,7 +208,7 @@
           "tct": 0,
           "tcj": 0,
           "profit": 0,
-          "prof": -8.0,
+          "prof": -9.0,
           "total": 2,
           "res": "LOSE",
           "pos": 9
@@ -225,7 +237,7 @@
           "tct": 0,
           "tcj": 0,
           "profit": 0,
-          "prof": -8.0,
+          "prof": -9.0,
           "total": 2,
           "res": "PLACE",
           "pos": 2
@@ -254,7 +266,7 @@
           "tct": 0,
           "tcj": 0,
           "profit": 0,
-          "prof": -8.0,
+          "prof": -9.0,
           "total": 1,
           "res": "LOSE",
           "pos": 6
@@ -318,6 +330,35 @@
           "pos": 11
         },
         {
+          "horse": "Cavalry Call",
+          "cloth": 11,
+          "odds": "150/1",
+          "tf": 1,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            0,
+            0
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": 0.0,
+          "total": 1,
+          "res": "LOSE",
+          "pos": 0
+        },
+        {
           "horse": "Dahab",
           "cloth": 12,
           "odds": "50/1",
@@ -345,6 +386,309 @@
           "total": 1,
           "res": "LOSE",
           "pos": 7
+        }
+      ]
+    },
+    {
+      "time": "16:20",
+      "meeting": "Ayr",
+      "name": "Albert Bartlett Triple Crown Series Handicap Hurdle",
+      "class": "4",
+      "distance": "2m 4f 100y",
+      "going": "Soft",
+      "n": 10,
+      "top_horse": "Thank You Blue",
+      "top_total": 17,
+      "runners": [
+        {
+          "horse": "Gege Ville",
+          "cloth": 1,
+          "odds": "17/2",
+          "tf": 4,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 3,
+          "cd_kind": "crs",
+          "jk": 0,
+          "jkw": [
+            1,
+            1
+          ],
+          "tr": 0,
+          "trw": [
+            1,
+            1
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 5,
+          "prof": 1.0,
+          "total": 12,
+          "res": "LOSE",
+          "pos": 0
+        },
+        {
+          "horse": "Chanceawetmorning",
+          "cloth": 2,
+          "odds": "5/2",
+          "tf": 3,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": 1,
+          "fav": 10,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            0,
+            0
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": 0.0,
+          "total": 13,
+          "res": "LOSE",
+          "pos": 0
+        },
+        {
+          "horse": "Red Cadillac",
+          "cloth": 3,
+          "odds": "17/2",
+          "tf": 3,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": 5,
+          "fav": 0,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            0,
+            0
+          ],
+          "tr": 0,
+          "trw": [
+            1,
+            1
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 5,
+          "prof": 1.0,
+          "total": 8,
+          "res": "WIN",
+          "pos": 1
+        },
+        {
+          "horse": "Kazar Forez",
+          "cloth": 4,
+          "odds": "15/2",
+          "tf": 4,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": 4,
+          "fav": 3,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            0,
+            0
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": -1.0,
+          "total": 7,
+          "res": "PLACE",
+          "pos": 3
+        },
+        {
+          "horse": "Thank You Blue",
+          "cloth": 5,
+          "odds": "4/1",
+          "tf": 5,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": 2,
+          "fav": 7,
+          "cd": 5,
+          "cd_kind": "dist",
+          "jk": 0,
+          "jkw": [
+            0,
+            0
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": -1.0,
+          "total": 17,
+          "res": "LOSE",
+          "pos": 0
+        },
+        {
+          "horse": "Forest Blaze",
+          "cloth": 6,
+          "odds": "13/2",
+          "tf": 3,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": 3,
+          "fav": 5,
+          "cd": 5,
+          "cd_kind": "dist",
+          "jk": 0,
+          "jkw": [
+            0,
+            0
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": 0.0,
+          "total": 13,
+          "res": "LOSE",
+          "pos": 5
+        },
+        {
+          "horse": "Follow Charlie",
+          "cloth": 7,
+          "odds": "28/1",
+          "tf": 3,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 10,
+          "cd_kind": "cd",
+          "jk": 0,
+          "jkw": [
+            0,
+            0
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": 0.0,
+          "total": 13,
+          "res": "LOSE",
+          "pos": 4
+        },
+        {
+          "horse": "Assertive Walk",
+          "cloth": 8,
+          "odds": "10/1",
+          "tf": 3,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            0,
+            0
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": -1.0,
+          "total": 3,
+          "res": "LOSE",
+          "pos": 6
+        },
+        {
+          "horse": "Coconut Splash",
+          "cloth": 9,
+          "odds": "11/1",
+          "tf": 3,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            0,
+            0
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            1
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 5,
+          "prof": 9.0,
+          "total": 8,
+          "res": "PLACE",
+          "pos": 2
+        },
+        {
+          "horse": "Largy Meadow",
+          "cloth": 10,
+          "odds": "28/1",
+          "tf": 3,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            0,
+            0
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": 0.0,
+          "total": 3,
+          "res": "LOSE",
+          "pos": 0
         }
       ]
     }

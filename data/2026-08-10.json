@@ -1,13 +1,13 @@
 {
   "date": "2026-08-10",
-  "generated": "2026-11-17T08:23:48+00:00",
+  "generated": "2026-11-23T14:15:07+00:00",
   "max": 55,
   "money": {
-    "bank_start": 20.69,
+    "bank_start": 12.79,
     "rung": 2,
-    "staked": 2.46,
-    "returned": 1.64,
-    "bank_after": 19.87,
+    "staked": 1.56,
+    "returned": 1.04,
+    "bank_after": 12.27,
     "skipped": 2,
     "bets": [
       {
@@ -18,7 +18,7 @@
         "race_meeting": "Ayr",
         "res": "LOSE",
         "pos": 11,
-        "stake": 0.41,
+        "stake": 0.26,
         "returned": 0.0
       },
       {
@@ -29,7 +29,7 @@
         "race_meeting": "Ayr",
         "res": "LOSE",
         "pos": 6,
-        "stake": 0.41,
+        "stake": 0.26,
         "returned": 0.0
       },
       {
@@ -40,7 +40,7 @@
         "race_meeting": "Ayr",
         "res": "LOSE",
         "pos": 9,
-        "stake": 0.41,
+        "stake": 0.26,
         "returned": 0.0
       },
       {
@@ -51,8 +51,8 @@
         "race_meeting": "Ayr",
         "res": "WIN",
         "pos": 1,
-        "stake": 0.41,
-        "returned": 1.64
+        "stake": 0.26,
+        "returned": 1.04
       },
       {
         "horse": "Royal Blaze",
@@ -62,7 +62,7 @@
         "race_meeting": "Ayr",
         "res": "LOSE",
         "pos": 10,
-        "stake": 0.41,
+        "stake": 0.26,
         "returned": 0.0
       },
       {
@@ -73,7 +73,7 @@
         "race_meeting": "Ayr",
         "res": "PLACE",
         "pos": 2,
-        "stake": 0.41,
+        "stake": 0.26,
         "returned": 0.0
       }
     ]
@@ -1779,7 +1779,7 @@
       "class": "6",
       "distance": "1m 2f",
       "going": "Good to Soft (Good in places)",
-      "n": 11,
+      "n": 12,
       "top_horse": "Naturalia",
       "top_total": 17,
       "runners": [
@@ -1927,6 +1927,35 @@
           "total": 15,
           "res": "LOSE",
           "pos": 7
+        },
+        {
+          "horse": "She's Got Bottle",
+          "cloth": 6,
+          "odds": "125/1",
+          "tf": 2,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 5,
+          "cd_kind": "dist",
+          "jk": 0,
+          "jkw": [
+            0,
+            0
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": -3.0,
+          "total": 7,
+          "res": "LOSE",
+          "pos": 0
         },
         {
           "horse": "Precious Spartan",

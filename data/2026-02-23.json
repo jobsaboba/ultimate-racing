@@ -1,13 +1,13 @@
 {
   "date": "2026-02-23",
-  "generated": "2026-11-17T08:23:47+00:00",
+  "generated": "2026-11-23T14:15:05+00:00",
   "max": 55,
   "money": {
-    "bank_start": 10.05,
-    "rung": 4,
-    "staked": 0.4,
+    "bank_start": 8.52,
+    "rung": 2,
+    "staked": 0.17,
     "returned": 0.0,
-    "bank_after": 9.65,
+    "bank_after": 8.35,
     "skipped": 0,
     "bets": [
       {
@@ -18,7 +18,7 @@
         "race_meeting": "Ayr",
         "res": "PLACE",
         "pos": 2,
-        "stake": 0.4,
+        "stake": 0.17,
         "returned": 0.0
       }
     ]
@@ -35,7 +35,7 @@
       "class": "4",
       "distance": "2m 4f 100y",
       "going": "Soft (Heavy in places)",
-      "n": 10,
+      "n": 11,
       "top_horse": "The Jeweller's Pet",
       "top_total": 25,
       "runners": [
@@ -92,7 +92,7 @@
           "tct": 0,
           "tcj": 0,
           "profit": 5,
-          "prof": 2.0,
+          "prof": 1.0,
           "total": 7,
           "res": "LOSE",
           "pos": 8
@@ -121,7 +121,7 @@
           "tct": 0,
           "tcj": 0,
           "profit": 5,
-          "prof": 7.0,
+          "prof": 5.0,
           "total": 25,
           "res": "PLACE",
           "pos": 2
@@ -150,7 +150,7 @@
           "tct": 0,
           "tcj": 0,
           "profit": 0,
-          "prof": -2.0,
+          "prof": -3.0,
           "total": 3,
           "res": "WIN",
           "pos": 1
@@ -179,7 +179,7 @@
           "tct": 0,
           "tcj": 0,
           "profit": 0,
-          "prof": -4.0,
+          "prof": -5.0,
           "total": 8,
           "res": "LOSE",
           "pos": 5
@@ -208,10 +208,39 @@
           "tct": 0,
           "tcj": 0,
           "profit": 0,
-          "prof": -2.0,
+          "prof": -3.0,
           "total": 6,
           "res": "PLACE",
           "pos": 3
+        },
+        {
+          "horse": "The Navigator",
+          "cloth": 7,
+          "odds": "100/1",
+          "tf": 2,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 5,
+          "cd_kind": "dist",
+          "jk": 0,
+          "jkw": [
+            0,
+            0
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            1
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 5,
+          "prof": 1.0,
+          "total": 12,
+          "res": "LOSE",
+          "pos": 0
         },
         {
           "horse": "El Jefe",
@@ -237,7 +266,7 @@
           "tct": 0,
           "tcj": 0,
           "profit": 0,
-          "prof": -1.0,
+          "prof": -2.0,
           "total": 3,
           "res": "LOSE",
           "pos": 6

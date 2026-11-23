@@ -1,13 +1,13 @@
 {
   "date": "2026-04-21",
-  "generated": "2026-11-17T08:23:47+00:00",
+  "generated": "2026-11-23T14:15:06+00:00",
   "max": 55,
   "money": {
-    "bank_start": 11.32,
+    "bank_start": 7.32,
     "rung": 1,
-    "staked": 0.11,
-    "returned": 0.0,
-    "bank_after": 11.21,
+    "staked": 0.14,
+    "returned": 0.32,
+    "bank_after": 7.5,
     "skipped": 2,
     "bets": [
       {
@@ -18,8 +18,19 @@
         "race_meeting": "Ffos Las",
         "res": "PLACE",
         "pos": 3,
-        "stake": 0.11,
+        "stake": 0.07,
         "returned": 0.0
+      },
+      {
+        "horse": "Esperti",
+        "odds": "7/2",
+        "total": 21,
+        "race_time": "17:42",
+        "race_meeting": "Ffos Las",
+        "res": "WIN",
+        "pos": 1,
+        "stake": 0.07,
+        "returned": 0.32
       }
     ]
   },
@@ -35,7 +46,7 @@
       "class": "4",
       "distance": "2m 4f",
       "going": "Good to Soft",
-      "n": 11,
+      "n": 12,
       "top_horse": "Crystal Island",
       "top_total": 20,
       "runners": [
@@ -63,7 +74,7 @@
           "tct": 0,
           "tcj": 0,
           "profit": 5,
-          "prof": 2.1,
+          "prof": 1.1,
           "total": 20,
           "res": "WIN",
           "pos": 1
@@ -92,7 +103,7 @@
           "tct": 0,
           "tcj": 0,
           "profit": 0,
-          "prof": -2.0,
+          "prof": -4.0,
           "total": 16,
           "res": "PLACE",
           "pos": 3
@@ -150,7 +161,7 @@
           "tct": 0,
           "tcj": 0,
           "profit": 0,
-          "prof": -3.0,
+          "prof": -4.0,
           "total": 12,
           "res": "LOSE",
           "pos": 4
@@ -208,7 +219,7 @@
           "tct": 0,
           "tcj": 0,
           "profit": 0,
-          "prof": -2.0,
+          "prof": -4.0,
           "total": 2,
           "res": "LOSE",
           "pos": 9
@@ -237,7 +248,7 @@
           "tct": 0,
           "tcj": 0,
           "profit": 0,
-          "prof": -2.5,
+          "prof": -3.5,
           "total": 13,
           "res": "LOSE",
           "pos": 5
@@ -295,7 +306,7 @@
           "tct": 0,
           "tcj": 0,
           "profit": 0,
-          "prof": -2.0,
+          "prof": -4.0,
           "total": 1,
           "res": "LOSE",
           "pos": 11
@@ -324,10 +335,39 @@
           "tct": 0,
           "tcj": 0,
           "profit": 0,
-          "prof": -2.0,
+          "prof": -4.0,
           "total": 1,
           "res": "LOSE",
           "pos": 7
+        },
+        {
+          "horse": "Dylans Moon",
+          "cloth": 11,
+          "odds": "33/1",
+          "tf": 3,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            1,
+            1
+          ],
+          "tr": 0,
+          "trw": [
+            1,
+            1
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 5,
+          "prof": 11.0,
+          "total": 8,
+          "res": "LOSE",
+          "pos": 0
         },
         {
           "horse": "Pappariche",
@@ -353,7 +393,7 @@
           "tct": 0,
           "tcj": 0,
           "profit": 0,
-          "prof": -3.0,
+          "prof": -4.0,
           "total": 1,
           "res": "LOSE",
           "pos": 8
@@ -511,7 +551,7 @@
           "tct": 0,
           "tcj": 0,
           "profit": 0,
-          "prof": -1.0,
+          "prof": -2.0,
           "total": 7,
           "res": "LOSE",
           "pos": 7
@@ -627,7 +667,7 @@
           "tct": 0,
           "tcj": 0,
           "profit": 0,
-          "prof": -3.0,
+          "prof": -4.0,
           "total": 2,
           "res": "LOSE",
           "pos": 12
@@ -656,7 +696,7 @@
           "tct": 0,
           "tcj": 0,
           "profit": 0,
-          "prof": -3.0,
+          "prof": -4.0,
           "total": 3,
           "res": "LOSE",
           "pos": 10
@@ -722,13 +762,287 @@
       ]
     },
     {
+      "time": "17:42",
+      "meeting": "Ffos Las",
+      "name": "South West Rail Solutions Ltd Handicap Chase",
+      "class": "5",
+      "distance": "2m 7f 177y",
+      "going": "Good (Good to Soft in places)",
+      "n": 9,
+      "top_horse": "Esperti",
+      "top_total": 21,
+      "runners": [
+        {
+          "horse": "Esperti",
+          "cloth": 1,
+          "odds": "7/2",
+          "tf": 4,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": 2,
+          "fav": 7,
+          "cd": 10,
+          "cd_kind": "cd",
+          "jk": 0,
+          "jkw": [
+            1,
+            2
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": 0.0,
+          "total": 21,
+          "res": "WIN",
+          "pos": 1
+        },
+        {
+          "horse": "Mythe Bridge",
+          "cloth": 2,
+          "odds": "3/1",
+          "tf": 5,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": 1,
+          "fav": 10,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            1,
+            1
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": -2.0,
+          "total": 15,
+          "res": "LOSE",
+          "pos": 0
+        },
+        {
+          "horse": "John W Creasy",
+          "cloth": 3,
+          "odds": "14/1",
+          "tf": 1,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 3,
+          "cd_kind": "crs",
+          "jk": 0,
+          "jkw": [
+            0,
+            1
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": 0.0,
+          "total": 4,
+          "res": "LOSE",
+          "pos": 5
+        },
+        {
+          "horse": "Bataillon",
+          "cloth": 4,
+          "odds": "18/5",
+          "tf": 3,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": 3,
+          "fav": 5,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            1,
+            1
+          ],
+          "tr": 0,
+          "trw": [
+            1,
+            1
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 5,
+          "prof": 18.0,
+          "total": 13,
+          "res": "PLACE",
+          "pos": 3
+        },
+        {
+          "horse": "Henry Box Brown",
+          "cloth": 5,
+          "odds": "15/2",
+          "tf": 3,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": 5,
+          "fav": 0,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            0,
+            0
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": -4.0,
+          "total": 3,
+          "res": "LOSE",
+          "pos": 6
+        },
+        {
+          "horse": "Martalmix'jac",
+          "cloth": 6,
+          "odds": "15/2",
+          "tf": 4,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 5,
+          "cd_kind": "dist",
+          "jk": 0,
+          "jkw": [
+            0,
+            0
+          ],
+          "tr": 0,
+          "trw": [
+            1,
+            1
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 5,
+          "prof": 3.5,
+          "total": 14,
+          "res": "LOSE",
+          "pos": 7
+        },
+        {
+          "horse": "Stadmallen",
+          "cloth": 7,
+          "odds": "12/1",
+          "tf": 2,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 5,
+          "cd_kind": "dist",
+          "jk": 0,
+          "jkw": [
+            0,
+            0
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": 0.0,
+          "total": 7,
+          "res": "LOSE",
+          "pos": 0
+        },
+        {
+          "horse": "Tommys Charm",
+          "cloth": 8,
+          "odds": "11/1",
+          "tf": 2,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            0,
+            0
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": -1.0,
+          "total": 2,
+          "res": "LOSE",
+          "pos": 4
+        },
+        {
+          "horse": "Valirann Gold",
+          "cloth": 9,
+          "odds": "11/1",
+          "tf": 3,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            0,
+            0
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": 0.0,
+          "total": 3,
+          "res": "PLACE",
+          "pos": 2
+        }
+      ]
+    },
+    {
       "time": "18:12",
       "meeting": "Ffos Las",
       "name": "SWRSL - Dan Ward Handicap Hurdle (Div 1)",
       "class": "5",
       "distance": "2m 4f",
       "going": "Good (Good to Soft in places)",
-      "n": 9,
+      "n": 10,
       "top_horse": "Largy Panic",
       "top_total": 19,
       "runners": [
@@ -756,7 +1070,7 @@
           "tct": 0,
           "tcj": 0,
           "profit": 0,
-          "prof": -2.0,
+          "prof": -4.0,
           "total": 12,
           "res": "WIN",
           "pos": 1
@@ -934,6 +1248,35 @@
           "total": 2,
           "res": "LOSE",
           "pos": 6
+        },
+        {
+          "horse": "Ferando",
+          "cloth": 8,
+          "odds": "33/1",
+          "tf": 2,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            0,
+            0
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": -6.0,
+          "total": 2,
+          "res": "LOSE",
+          "pos": 0
         },
         {
           "horse": "Mind Hunter",

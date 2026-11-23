@@ -1,14 +1,14 @@
 {
   "date": "2026-05-14",
-  "generated": "2026-11-17T08:23:47+00:00",
+  "generated": "2026-11-23T14:15:06+00:00",
   "max": 55,
   "money": {
-    "bank_start": 14.86,
-    "rung": 1,
+    "bank_start": 9.36,
+    "rung": 2,
     "staked": 0,
     "returned": 0,
-    "bank_after": 14.86,
-    "skipped": 1,
+    "bank_after": 9.36,
+    "skipped": 2,
     "bets": []
   },
   "sources": {
@@ -23,7 +23,7 @@
       "class": "4",
       "distance": "2m 47y",
       "going": "Good to Soft",
-      "n": 11,
+      "n": 13,
       "top_horse": "Lexington Wood",
       "top_total": 20,
       "runners": [
@@ -51,7 +51,7 @@
           "tct": 0,
           "tcj": 0,
           "profit": 5,
-          "prof": 8.8,
+          "prof": 7.8,
           "total": 20,
           "res": "PLACE",
           "pos": 2
@@ -138,7 +138,7 @@
           "tct": 0,
           "tcj": 0,
           "profit": 5,
-          "prof": 8.8,
+          "prof": 7.8,
           "total": 7,
           "res": "LOSE",
           "pos": 8
@@ -167,7 +167,7 @@
           "tct": 0,
           "tcj": 0,
           "profit": 0,
-          "prof": -4.0,
+          "prof": -5.0,
           "total": 2,
           "res": "LOSE",
           "pos": 6
@@ -225,7 +225,7 @@
           "tct": 0,
           "tcj": 0,
           "profit": 0,
-          "prof": -4.0,
+          "prof": -5.0,
           "total": 9,
           "res": "LOSE",
           "pos": 4
@@ -254,7 +254,7 @@
           "tct": 0,
           "tcj": 0,
           "profit": 0,
-          "prof": -1.0,
+          "prof": -3.0,
           "total": 2,
           "res": "LOSE",
           "pos": 5
@@ -283,7 +283,7 @@
           "tct": 0,
           "tcj": 0,
           "profit": 0,
-          "prof": -8.0,
+          "prof": -10.0,
           "total": 2,
           "res": "LOSE",
           "pos": 10
@@ -312,10 +312,68 @@
           "tct": 0,
           "tcj": 0,
           "profit": 0,
-          "prof": -8.0,
+          "prof": -10.0,
           "total": 2,
           "res": "LOSE",
           "pos": 11
+        },
+        {
+          "horse": "Etretat",
+          "cloth": 11,
+          "odds": "150/1",
+          "tf": 2,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            0,
+            0
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": -1.0,
+          "total": 2,
+          "res": "LOSE",
+          "pos": 0
+        },
+        {
+          "horse": "L'appel Du Large",
+          "cloth": 12,
+          "odds": "150/1",
+          "tf": 2,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            0,
+            0
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            1
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": -3.0,
+          "total": 2,
+          "res": "LOSE",
+          "pos": 0
         },
         {
           "horse": "Brewdog",
@@ -341,10 +399,255 @@
           "tct": 0,
           "tcj": 0,
           "profit": 0,
-          "prof": -8.0,
+          "prof": -10.0,
           "total": 2,
           "res": "LOSE",
           "pos": 9
+        }
+      ]
+    },
+    {
+      "time": "16:28",
+      "meeting": "Perth",
+      "name": "Edinburgh Gin Open NH Flat Race (GBB Race)",
+      "class": "4",
+      "distance": "2m 47y",
+      "going": "Good to Soft (Soft in places)",
+      "n": 8,
+      "top_horse": "Hold The Throw",
+      "top_total": 16,
+      "runners": [
+        {
+          "horse": "Hold The Throw",
+          "cloth": 1,
+          "odds": "11/4",
+          "tf": 4,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": 2,
+          "fav": 7,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            1,
+            1
+          ],
+          "tr": 0,
+          "trw": [
+            2,
+            2
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 5,
+          "prof": 7.8,
+          "total": 16,
+          "res": "WIN",
+          "pos": 1
+        },
+        {
+          "horse": "Sea Tempest",
+          "cloth": 2,
+          "odds": "11/10",
+          "tf": 5,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": 1,
+          "fav": 10,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            0,
+            0
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": -1.0,
+          "total": 15,
+          "res": "LOSE",
+          "pos": 4
+        },
+        {
+          "horse": "Saint Cunning",
+          "cloth": 3,
+          "odds": "5/1",
+          "tf": 4,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": 3,
+          "fav": 5,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            0,
+            0
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": 0.0,
+          "total": 9,
+          "res": "LOSE",
+          "pos": 5
+        },
+        {
+          "horse": "Killygowan",
+          "cloth": 4,
+          "odds": "12/1",
+          "tf": 3,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": 5,
+          "fav": 0,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            0,
+            0
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": 0.0,
+          "total": 3,
+          "res": "PLACE",
+          "pos": 2
+        },
+        {
+          "horse": "Royalty Row'd",
+          "cloth": 5,
+          "odds": "17/2",
+          "tf": 4,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": 4,
+          "fav": 3,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            0,
+            0
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": -3.0,
+          "total": 7,
+          "res": "PLACE",
+          "pos": 3
+        },
+        {
+          "horse": "Busted Springs",
+          "cloth": 6,
+          "odds": "125/1",
+          "tf": 1,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            0,
+            0
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": -10.0,
+          "total": 1,
+          "res": "LOSE",
+          "pos": 7
+        },
+        {
+          "horse": "Clova Chocolate",
+          "cloth": 7,
+          "odds": "80/1",
+          "tf": 2,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            0,
+            0
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": 0.0,
+          "total": 2,
+          "res": "LOSE",
+          "pos": 0
+        },
+        {
+          "horse": "Ballynulto",
+          "cloth": 8,
+          "odds": "22/1",
+          "tf": 2,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            0,
+            0
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": -2.0,
+          "total": 2,
+          "res": "LOSE",
+          "pos": 6
         }
       ]
     }

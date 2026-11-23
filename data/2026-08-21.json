@@ -1,13 +1,13 @@
 {
   "date": "2026-08-21",
-  "generated": "2026-11-17T08:23:48+00:00",
+  "generated": "2026-11-23T14:15:07+00:00",
   "max": 55,
   "money": {
-    "bank_start": 21.27,
+    "bank_start": 12.88,
     "rung": 2,
-    "staked": 2.58,
-    "returned": 1.72,
-    "bank_after": 20.41,
+    "staked": 1.56,
+    "returned": 1.04,
+    "bank_after": 12.36,
     "skipped": 3,
     "bets": [
       {
@@ -18,7 +18,7 @@
         "race_meeting": "Ffos Las",
         "res": "PLACE",
         "pos": 3,
-        "stake": 0.43,
+        "stake": 0.26,
         "returned": 0.0
       },
       {
@@ -29,7 +29,7 @@
         "race_meeting": "Ffos Las",
         "res": "LOSE",
         "pos": 5,
-        "stake": 0.43,
+        "stake": 0.26,
         "returned": 0.0
       },
       {
@@ -40,7 +40,7 @@
         "race_meeting": "Hamilton",
         "res": "LOSE",
         "pos": 5,
-        "stake": 0.43,
+        "stake": 0.26,
         "returned": 0.0
       },
       {
@@ -51,7 +51,7 @@
         "race_meeting": "Hamilton",
         "res": "LOSE",
         "pos": 7,
-        "stake": 0.43,
+        "stake": 0.26,
         "returned": 0.0
       },
       {
@@ -62,7 +62,7 @@
         "race_meeting": "Hamilton",
         "res": "LOSE",
         "pos": 8,
-        "stake": 0.43,
+        "stake": 0.26,
         "returned": 0.0
       },
       {
@@ -73,8 +73,8 @@
         "race_meeting": "Hamilton",
         "res": "WIN",
         "pos": 1,
-        "stake": 0.43,
-        "returned": 1.72
+        "stake": 0.26,
+        "returned": 1.04
       }
     ]
   },
@@ -90,7 +90,7 @@
       "class": "6",
       "distance": "7f 80y",
       "going": "Good",
-      "n": 11,
+      "n": 12,
       "top_horse": "Willowinghurn",
       "top_total": 21,
       "runners": [
@@ -267,6 +267,35 @@
           "total": 1,
           "res": "WIN",
           "pos": 1
+        },
+        {
+          "horse": "Follow My Heart",
+          "cloth": 7,
+          "odds": "5/1",
+          "tf": 3,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": 5,
+          "fav": 0,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            0,
+            0
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": -4.0,
+          "total": 3,
+          "res": "LOSE",
+          "pos": 0
         },
         {
           "horse": "Arvana Belle",
@@ -1649,7 +1678,7 @@
           "tct": 0,
           "tcj": 0,
           "profit": 0,
-          "prof": 0.0,
+          "prof": -1.0,
           "total": 1,
           "res": "LOSE",
           "pos": 13
@@ -2342,7 +2371,7 @@
           "tct": 0,
           "tcj": 0,
           "profit": 0,
-          "prof": -8.5,
+          "prof": -10.5,
           "total": 3,
           "res": "LOSE",
           "pos": 6
@@ -2948,7 +2977,7 @@
           "tct": 0,
           "tcj": 0,
           "profit": 0,
-          "prof": -8.5,
+          "prof": -10.5,
           "total": 3,
           "res": "LOSE",
           "pos": 9

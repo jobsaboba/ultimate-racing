@@ -1,13 +1,13 @@
 {
   "date": "2026-02-01",
-  "generated": "2026-11-17T08:23:47+00:00",
+  "generated": "2026-11-23T14:15:05+00:00",
   "max": 55,
   "money": {
-    "bank_start": 11.35,
+    "bank_start": 9.33,
     "rung": 1,
-    "staked": 0.22,
+    "staked": 0.18,
     "returned": 0.0,
-    "bank_after": 11.13,
+    "bank_after": 9.15,
     "skipped": 1,
     "bets": [
       {
@@ -18,7 +18,7 @@
         "race_meeting": "Musselburgh",
         "res": "LOSE",
         "pos": 8,
-        "stake": 0.11,
+        "stake": 0.09,
         "returned": 0.0
       },
       {
@@ -29,7 +29,7 @@
         "race_meeting": "Musselburgh",
         "res": "LOSE",
         "pos": 5,
-        "stake": 0.11,
+        "stake": 0.09,
         "returned": 0.0
       }
     ]
@@ -46,7 +46,7 @@
       "class": "4",
       "distance": "2m 3f 171y",
       "going": "Good to Soft",
-      "n": 11,
+      "n": 12,
       "top_horse": "Newtown Rambler",
       "top_total": 16,
       "runners": [
@@ -103,7 +103,7 @@
           "tct": 0,
           "tcj": 0,
           "profit": 0,
-          "prof": -5.0,
+          "prof": -7.0,
           "total": 15,
           "res": "PLACE",
           "pos": 2
@@ -167,6 +167,35 @@
           "pos": 1
         },
         {
+          "horse": "How About No",
+          "cloth": 5,
+          "odds": "22/1",
+          "tf": 3,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            1,
+            1
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": 0.0,
+          "total": 3,
+          "res": "LOSE",
+          "pos": 0
+        },
+        {
           "horse": "Rememberthename",
           "cloth": 6,
           "odds": "16/1",
@@ -190,7 +219,7 @@
           "tct": 0,
           "tcj": 0,
           "profit": 0,
-          "prof": -1.0,
+          "prof": -2.0,
           "total": 3,
           "res": "PLACE",
           "pos": 3
@@ -378,7 +407,7 @@
       "class": "2",
       "distance": "2m 7f 180y",
       "going": "Good to Soft",
-      "n": 12,
+      "n": 13,
       "top_horse": "Double Powerful",
       "top_total": 14,
       "runners": [
@@ -638,7 +667,7 @@
           "tct": 0,
           "tcj": 0,
           "profit": 0,
-          "prof": 0.0,
+          "prof": -1.0,
           "total": 14,
           "res": "LOSE",
           "pos": 7
@@ -700,6 +729,35 @@
           "total": 6,
           "res": "LOSE",
           "pos": 9
+        },
+        {
+          "horse": "Bel Amigo",
+          "cloth": 12,
+          "odds": "22/1",
+          "tf": 2,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            0,
+            0
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": -7.0,
+          "total": 2,
+          "res": "LOSE",
+          "pos": 0
         },
         {
           "horse": "Anyway",
@@ -970,7 +1028,7 @@
           "tct": 0,
           "tcj": 0,
           "profit": 0,
-          "prof": -5.0,
+          "prof": -7.0,
           "total": 3,
           "res": "PLACE",
           "pos": 2

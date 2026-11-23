@@ -1,13 +1,13 @@
 {
   "date": "2026-08-01",
-  "generated": "2026-11-17T08:23:48+00:00",
+  "generated": "2026-11-23T14:15:06+00:00",
   "max": 55,
   "money": {
-    "bank_start": 18.48,
+    "bank_start": 11.43,
     "rung": 1,
-    "staked": 0.36,
-    "returned": 1.62,
-    "bank_after": 19.74,
+    "staked": 0.22,
+    "returned": 0.99,
+    "bank_after": 12.2,
     "skipped": 3,
     "bets": [
       {
@@ -18,8 +18,8 @@
         "race_meeting": "Hamilton",
         "res": "WIN",
         "pos": 1,
-        "stake": 0.18,
-        "returned": 0.72
+        "stake": 0.11,
+        "returned": 0.44
       },
       {
         "horse": "Little Mi Mi",
@@ -29,8 +29,8 @@
         "race_meeting": "Hamilton",
         "res": "WIN",
         "pos": 1,
-        "stake": 0.18,
-        "returned": 0.9
+        "stake": 0.11,
+        "returned": 0.55
       }
     ]
   },

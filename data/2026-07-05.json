@@ -1,13 +1,13 @@
 {
   "date": "2026-07-05",
-  "generated": "2026-11-17T08:23:48+00:00",
+  "generated": "2026-11-23T14:15:06+00:00",
   "max": 55,
   "money": {
-    "bank_start": 17.92,
-    "rung": 1,
-    "staked": 0.54,
-    "returned": 1.53,
-    "bank_after": 18.91,
+    "bank_start": 10.06,
+    "rung": 3,
+    "staked": 0.9,
+    "returned": 2.55,
+    "bank_after": 11.71,
     "skipped": 2,
     "bets": [
       {
@@ -18,8 +18,8 @@
         "race_meeting": "Ayr",
         "res": "WIN",
         "pos": 1,
-        "stake": 0.18,
-        "returned": 0.81
+        "stake": 0.3,
+        "returned": 1.35
       },
       {
         "horse": "Dwindling Funds",
@@ -29,7 +29,7 @@
         "race_meeting": "Ayr",
         "res": "PLACE",
         "pos": 2,
-        "stake": 0.18,
+        "stake": 0.3,
         "returned": 0.0
       },
       {
@@ -40,8 +40,8 @@
         "race_meeting": "Ayr",
         "res": "WIN",
         "pos": 1,
-        "stake": 0.18,
-        "returned": 0.72
+        "stake": 0.3,
+        "returned": 1.2
       }
     ]
   },
@@ -1269,7 +1269,7 @@
       "class": "6",
       "distance": "7f 50y",
       "going": "Good",
-      "n": 10,
+      "n": 11,
       "top_horse": "Jkr Cobbler",
       "top_total": 25,
       "runners": [
@@ -1446,6 +1446,35 @@
           "total": 6,
           "res": "LOSE",
           "pos": 8
+        },
+        {
+          "horse": "South Road",
+          "cloth": 7,
+          "odds": "50/1",
+          "tf": 1,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 3,
+          "cd_kind": "crs",
+          "jk": 0,
+          "jkw": [
+            0,
+            0
+          ],
+          "tr": 0,
+          "trw": [
+            1,
+            1
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 5,
+          "prof": 0.1,
+          "total": 9,
+          "res": "LOSE",
+          "pos": 0
         },
         {
           "horse": "Penny Mountain",

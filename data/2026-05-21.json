@@ -1,13 +1,13 @@
 {
   "date": "2026-05-21",
-  "generated": "2026-11-17T08:23:47+00:00",
+  "generated": "2026-11-23T14:15:06+00:00",
   "max": 55,
   "money": {
-    "bank_start": 16.5,
+    "bank_start": 10.27,
     "rung": 1,
-    "staked": 0.51,
-    "returned": 0.74,
-    "bank_after": 16.73,
+    "staked": 0.3,
+    "returned": 0.43,
+    "bank_after": 10.4,
     "skipped": 2,
     "bets": [
       {
@@ -18,7 +18,7 @@
         "race_meeting": "Chepstow",
         "res": "LOSE",
         "pos": 11,
-        "stake": 0.17,
+        "stake": 0.1,
         "returned": 0.0
       },
       {
@@ -29,8 +29,8 @@
         "race_meeting": "Musselburgh",
         "res": "WIN",
         "pos": 1,
-        "stake": 0.17,
-        "returned": 0.74
+        "stake": 0.1,
+        "returned": 0.43
       },
       {
         "horse": "Punchbowl Flyer",
@@ -40,7 +40,7 @@
         "race_meeting": "Chepstow",
         "res": "LOSE",
         "pos": 7,
-        "stake": 0.17,
+        "stake": 0.1,
         "returned": 0.0
       }
     ]
@@ -749,7 +749,7 @@
           "tct": 0,
           "tcj": 0,
           "profit": 0,
-          "prof": -11.0,
+          "prof": -13.0,
           "total": 13,
           "res": "LOSE",
           "pos": 6

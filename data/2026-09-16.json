@@ -1,13 +1,13 @@
 {
   "date": "2026-09-16",
-  "generated": "2026-11-17T08:23:48+00:00",
+  "generated": "2026-11-23T14:15:07+00:00",
   "max": 55,
   "money": {
-    "bank_start": 21.75,
+    "bank_start": 13.3,
     "rung": 1,
-    "staked": 0.22,
+    "staked": 0.13,
     "returned": 0.0,
-    "bank_after": 21.53,
+    "bank_after": 13.17,
     "skipped": 0,
     "bets": [
       {
@@ -18,7 +18,7 @@
         "race_meeting": "Kelso",
         "res": "LOSE",
         "pos": 4,
-        "stake": 0.22,
+        "stake": 0.13,
         "returned": 0.0
       }
     ]
@@ -92,7 +92,7 @@
           "tct": 0,
           "tcj": 0,
           "profit": 0,
-          "prof": -1.0,
+          "prof": -2.0,
           "total": 12,
           "res": "WIN",
           "pos": 1

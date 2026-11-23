@@ -1,13 +1,13 @@
 {
   "date": "2026-06-20",
-  "generated": "2026-11-17T08:23:48+00:00",
+  "generated": "2026-11-23T14:15:06+00:00",
   "max": 55,
   "money": {
-    "bank_start": 14.71,
+    "bank_start": 9.18,
     "rung": 3,
-    "staked": 0.88,
-    "returned": 2.2,
-    "bank_after": 16.03,
+    "staked": 0.56,
+    "returned": 1.4,
+    "bank_after": 10.02,
     "skipped": 4,
     "bets": [
       {
@@ -18,8 +18,8 @@
         "race_meeting": "Ayr",
         "res": "WIN",
         "pos": 1,
-        "stake": 0.44,
-        "returned": 2.2
+        "stake": 0.28,
+        "returned": 1.4
       },
       {
         "horse": "Eternal Sunshine",
@@ -29,7 +29,7 @@
         "race_meeting": "Ayr",
         "res": "LOSE",
         "pos": 4,
-        "stake": 0.44,
+        "stake": 0.28,
         "returned": 0.0
       }
     ]
@@ -897,7 +897,7 @@
       "class": "1",
       "distance": "5f",
       "going": "Soft (Good to Soft in places)",
-      "n": 14,
+      "n": 15,
       "top_horse": "Beautiful Diamond",
       "top_total": 25,
       "runners": [
@@ -1103,6 +1103,35 @@
           "total": 8,
           "res": "WIN",
           "pos": 1
+        },
+        {
+          "horse": "Rhyme Dust",
+          "cloth": 8,
+          "odds": "11/2",
+          "tf": 4,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": 2,
+          "fav": 7,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            0,
+            0
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": 0.0,
+          "total": 11,
+          "res": "LOSE",
+          "pos": 0
         },
         {
           "horse": "Shes Got A Brother",

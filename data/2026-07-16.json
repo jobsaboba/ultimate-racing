@@ -1,13 +1,13 @@
 {
   "date": "2026-07-16",
-  "generated": "2026-11-17T08:23:48+00:00",
+  "generated": "2026-11-23T14:15:06+00:00",
   "max": 55,
   "money": {
-    "bank_start": 18.53,
+    "bank_start": 11.48,
     "rung": 2,
-    "staked": 0.37,
+    "staked": 0.23,
     "returned": 0.0,
-    "bank_after": 18.16,
+    "bank_after": 11.25,
     "skipped": 2,
     "bets": [
       {
@@ -18,7 +18,7 @@
         "race_meeting": "Chepstow",
         "res": "PLACE",
         "pos": 3,
-        "stake": 0.37,
+        "stake": 0.23,
         "returned": 0.0
       }
     ]
@@ -554,7 +554,7 @@
       "class": "6",
       "distance": "7f 16y",
       "going": "Good to Firm",
-      "n": 10,
+      "n": 12,
       "top_horse": "Ajrad",
       "top_total": 19,
       "runners": [
@@ -673,6 +673,64 @@
           "total": 13,
           "res": "LOSE",
           "pos": 10
+        },
+        {
+          "horse": "King of The Dance",
+          "cloth": 5,
+          "odds": "13/2",
+          "tf": 3,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": 5,
+          "fav": 0,
+          "cd": 10,
+          "cd_kind": "cd",
+          "jk": 0,
+          "jkw": [
+            0,
+            0
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": -1.0,
+          "total": 13,
+          "res": "LOSE",
+          "pos": 0
+        },
+        {
+          "horse": "Ten Club",
+          "cloth": 6,
+          "odds": "28/1",
+          "tf": 2,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 5,
+          "cd_kind": "dist",
+          "jk": 0,
+          "jkw": [
+            0,
+            0
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": 0.0,
+          "total": 7,
+          "res": "LOSE",
+          "pos": 0
         },
         {
           "horse": "Tomarlo",
