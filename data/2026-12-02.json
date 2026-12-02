@@ -1,13 +1,13 @@
 {
   "date": "2026-12-02",
-  "generated": "2026-12-02T18:31:31+00:00",
+  "generated": "2026-12-02T19:01:38+00:00",
   "max": 55,
   "money": {
     "bank_start": 7.72,
     "rung": 2,
     "staked": 1.8,
-    "returned": 0.97,
-    "bank_after": 6.89,
+    "returned": 1.62,
+    "bank_after": 7.54,
     "skipped": 17,
     "bets": [
       {
@@ -115,8 +115,8 @@
         "total": 30,
         "race_time": "18:45",
         "race_meeting": "Dundalk",
-        "res": "PENDING",
-        "pos": 0,
+        "res": "LOSE",
+        "pos": 9,
         "stake": 0.15,
         "returned": 0.0
       },
@@ -126,10 +126,10 @@
         "total": 35,
         "race_time": "18:50",
         "race_meeting": "Newcastle",
-        "res": "PENDING",
-        "pos": 0,
+        "res": "WIN",
+        "pos": 1,
         "stake": 0.15,
-        "returned": 0.0
+        "returned": 0.65
       },
       {
         "horse": "Lord Abama",
@@ -8470,8 +8470,8 @@
           "profit": 0,
           "prof": -2.0,
           "total": 17,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 2
         },
         {
           "horse": "Anvika",
@@ -8499,8 +8499,8 @@
           "profit": 0,
           "prof": -3.0,
           "total": 13,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 7
         },
         {
           "horse": "Ohailbhic",
@@ -8528,8 +8528,8 @@
           "profit": 0,
           "prof": -2.0,
           "total": 16,
-          "res": null,
-          "pos": 0
+          "res": "WIN",
+          "pos": 1
         },
         {
           "horse": "Drummond Hill",
@@ -8557,8 +8557,8 @@
           "profit": 0,
           "prof": -7.0,
           "total": 30,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 9
         },
         {
           "horse": "Sinbad My Dad",
@@ -8586,8 +8586,8 @@
           "profit": 0,
           "prof": -1.0,
           "total": 5,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 3
         },
         {
           "horse": "Honouramongthieves",
@@ -8615,8 +8615,8 @@
           "profit": 0,
           "prof": -1.0,
           "total": 17,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 4
         },
         {
           "horse": "Spodo Komodo",
@@ -8644,8 +8644,8 @@
           "profit": 0,
           "prof": -2.0,
           "total": 3,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 6
         },
         {
           "horse": "Selenic",
@@ -8673,8 +8673,8 @@
           "profit": 5,
           "prof": 6.0,
           "total": 11,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 5
         },
         {
           "horse": "New Radical",
@@ -8702,8 +8702,8 @@
           "profit": 0,
           "prof": -2.0,
           "total": 2,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 8
         }
       ]
     },
@@ -8744,8 +8744,8 @@
           "profit": 0,
           "prof": -7.0,
           "total": 14,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 4
         },
         {
           "horse": "Methgal",
@@ -8773,8 +8773,8 @@
           "profit": 5,
           "prof": 11.5,
           "total": 35,
-          "res": null,
-          "pos": 0
+          "res": "WIN",
+          "pos": 1
         },
         {
           "horse": "Harry's Halo",
@@ -8802,8 +8802,8 @@
           "profit": 0,
           "prof": -12.0,
           "total": 10,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 5
         },
         {
           "horse": "Judgment Call",
@@ -8831,8 +8831,8 @@
           "profit": 5,
           "prof": 5.0,
           "total": 21,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 11
         },
         {
           "horse": "Lumenbourg",
@@ -8860,8 +8860,8 @@
           "profit": 0,
           "prof": -7.0,
           "total": 22,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 3
         },
         {
           "horse": "Pit Boss",
@@ -8889,8 +8889,8 @@
           "profit": 0,
           "prof": -3.0,
           "total": 20,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 9
         },
         {
           "horse": "Prosperitas",
@@ -8918,8 +8918,8 @@
           "profit": 0,
           "prof": -7.0,
           "total": 13,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 2
         },
         {
           "horse": "Brave Traveller",
@@ -8947,8 +8947,8 @@
           "profit": 0,
           "prof": -7.0,
           "total": 25,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 8
         },
         {
           "horse": "Tactical Blitz",
@@ -8976,8 +8976,8 @@
           "profit": 0,
           "prof": -3.0,
           "total": 14,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 6
         },
         {
           "horse": "Veydari",
@@ -9005,8 +9005,8 @@
           "profit": 0,
           "prof": -9.0,
           "total": 10,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 7
         },
         {
           "horse": "Pal Joey",
@@ -9034,8 +9034,8 @@
           "profit": 0,
           "prof": -13.0,
           "total": 10,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 10
         }
       ]
     },
