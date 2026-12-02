@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "generated": "2026-12-02T15:01:27+00:00",
+  "generated": "2026-12-02T15:31:35+00:00",
   "max": 55,
   "money": {
     "bank_start": 7.72,
@@ -2349,8 +2349,8 @@
           "profit": 0,
           "prof": 0.0,
           "total": 30,
-          "res": null,
-          "pos": 0
+          "res": "WIN",
+          "pos": 1
         },
         {
           "horse": "Tolstoy",
@@ -2378,8 +2378,8 @@
           "profit": 0,
           "prof": -11.0,
           "total": 15,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 7
         },
         {
           "horse": "Benacre",
@@ -2407,8 +2407,8 @@
           "profit": 0,
           "prof": -13.0,
           "total": 25,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 6
         },
         {
           "horse": "Hale End",
@@ -2436,8 +2436,8 @@
           "profit": 5,
           "prof": 10.0,
           "total": 22,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 3
         },
         {
           "horse": "Kitaro Kich",
@@ -2465,8 +2465,8 @@
           "profit": 0,
           "prof": -6.0,
           "total": 11,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 8
         },
         {
           "horse": "Mwafaq",
@@ -2494,8 +2494,8 @@
           "profit": 0,
           "prof": -11.0,
           "total": 14,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 2
         },
         {
           "horse": "Studious",
@@ -2523,8 +2523,8 @@
           "profit": 0,
           "prof": 0.0,
           "total": 16,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 4
         },
         {
           "horse": "Oratorical",
@@ -2552,8 +2552,8 @@
           "profit": 5,
           "prof": 42.0,
           "total": 19,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 9
         },
         {
           "horse": "Cogitate",
@@ -2581,8 +2581,8 @@
           "profit": 0,
           "prof": -1.8,
           "total": 13,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 5
         },
         {
           "horse": "Foothold",
@@ -2610,8 +2610,8 @@
           "profit": 5,
           "prof": 11.0,
           "total": 19,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 10
         }
       ]
     },
@@ -3361,8 +3361,8 @@
           "profit": 0,
           "prof": -6.6,
           "total": 21,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 4
         },
         {
           "horse": "Ned Tanner",
@@ -3390,8 +3390,8 @@
           "profit": 0,
           "prof": -7.0,
           "total": 20,
-          "res": null,
-          "pos": 0
+          "res": "WIN",
+          "pos": 1
         },
         {
           "horse": "Count Adhemar",
@@ -3419,8 +3419,8 @@
           "profit": 0,
           "prof": -14.0,
           "total": 18,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 3
         },
         {
           "horse": "Lasko Des Obeaux",
@@ -3448,8 +3448,8 @@
           "profit": 0,
           "prof": -20.0,
           "total": 5,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 2
         },
         {
           "horse": "Windsurfer",
@@ -3477,7 +3477,7 @@
           "profit": 0,
           "prof": -5.0,
           "total": 11,
-          "res": null,
+          "res": "LOSE",
           "pos": 0
         },
         {
@@ -3506,8 +3506,8 @@
           "profit": 0,
           "prof": -2.0,
           "total": 12,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 6
         },
         {
           "horse": "Krak",
@@ -3535,7 +3535,7 @@
           "profit": 0,
           "prof": -1.0,
           "total": 4,
-          "res": null,
+          "res": "LOSE",
           "pos": 0
         },
         {
@@ -3564,7 +3564,7 @@
           "profit": 0,
           "prof": -10.5,
           "total": 3,
-          "res": null,
+          "res": "LOSE",
           "pos": 0
         },
         {
@@ -3593,8 +3593,8 @@
           "profit": 5,
           "prof": 0.5,
           "total": 8,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 5
         }
       ]
     },
@@ -3635,8 +3635,8 @@
           "profit": 5,
           "prof": 18.5,
           "total": 27,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 2
         },
         {
           "horse": "Don't Hurry Love",
@@ -3664,8 +3664,8 @@
           "profit": 0,
           "prof": -14.0,
           "total": 26,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 3
         },
         {
           "horse": "The Resdev Tyke",
@@ -3693,8 +3693,8 @@
           "profit": 5,
           "prof": 4.0,
           "total": 19,
-          "res": null,
-          "pos": 0
+          "res": "WIN",
+          "pos": 1
         },
         {
           "horse": "Last Man Standing",
@@ -3722,8 +3722,8 @@
           "profit": 0,
           "prof": -1.0,
           "total": 1,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 4
         },
         {
           "horse": "Fridaysman",
@@ -3751,8 +3751,8 @@
           "profit": 0,
           "prof": -1.0,
           "total": 1,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 5
         },
         {
           "horse": "Rocky River",
@@ -3780,8 +3780,8 @@
           "profit": 0,
           "prof": -3.0,
           "total": 1,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 6
         },
         {
           "horse": "Lilac Dandy",
@@ -3809,8 +3809,8 @@
           "profit": 0,
           "prof": -5.0,
           "total": 3,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 7
         },
         {
           "horse": "Little Mayhem",
@@ -3838,8 +3838,8 @@
           "profit": 0,
           "prof": -5.0,
           "total": 2,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 8
         }
       ]
     },
