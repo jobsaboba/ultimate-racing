@@ -1,14 +1,14 @@
 {
   "date": "2026-12-02",
-  "generated": "2026-12-02T19:31:37+00:00",
+  "generated": "2026-12-02T20:01:17+00:00",
   "max": 55,
   "money": {
     "bank_start": 7.72,
     "rung": 2,
-    "staked": 1.8,
+    "staked": 1.65,
     "returned": 1.62,
-    "bank_after": 7.54,
-    "skipped": 17,
+    "bank_after": 7.69,
+    "skipped": 18,
     "bets": [
       {
         "horse": "Sycamore Gap",
@@ -18,17 +18,6 @@
         "race_meeting": "Southwell",
         "res": "LOSE",
         "pos": 4,
-        "stake": 0.15,
-        "returned": 0.0
-      },
-      {
-        "horse": "Top Of The Bill",
-        "odds": "6/1",
-        "total": 23,
-        "race_time": "14:05",
-        "race_meeting": "Haydock",
-        "res": "PLACE",
-        "pos": 3,
         "stake": 0.15,
         "returned": 0.0
       },
@@ -77,13 +66,13 @@
         "returned": 0.97
       },
       {
-        "horse": "Jazzit",
-        "odds": "4/1",
-        "total": 26,
+        "horse": "Go Out",
+        "odds": "3/1",
+        "total": 28,
         "race_time": "17:10",
         "race_meeting": "Dundalk",
-        "res": "LOSE",
-        "pos": 8,
+        "res": "PLACE",
+        "pos": 2,
         "stake": 0.15,
         "returned": 0.0
       },
