@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "generated": "2026-12-02T13:31:29+00:00",
+  "generated": "2026-12-02T14:01:24+00:00",
   "max": 55,
   "money": {
     "bank_start": 7.72,
@@ -16,8 +16,8 @@
         "total": 25,
         "race_time": "13:55",
         "race_meeting": "Southwell",
-        "res": "PENDING",
-        "pos": 0,
+        "res": "LOSE",
+        "pos": 4,
         "stake": 0.15,
         "returned": 0.0
       },
@@ -676,8 +676,8 @@
           "profit": 5,
           "prof": 19.8,
           "total": 23,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 2
         },
         {
           "horse": "Poets Whisper",
@@ -705,8 +705,8 @@
           "profit": 5,
           "prof": 20.0,
           "total": 26,
-          "res": null,
-          "pos": 0
+          "res": "WIN",
+          "pos": 1
         },
         {
           "horse": "Venezuelan",
@@ -734,8 +734,8 @@
           "profit": 5,
           "prof": 0.5,
           "total": 15,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 4
         },
         {
           "horse": "Intense Appeal",
@@ -763,8 +763,8 @@
           "profit": 0,
           "prof": -2.0,
           "total": 2,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 6
         },
         {
           "horse": "Heaven Can Wait",
@@ -792,8 +792,8 @@
           "profit": 0,
           "prof": -15.0,
           "total": 3,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 3
         },
         {
           "horse": "Ameilya",
@@ -821,7 +821,7 @@
           "profit": 0,
           "prof": -2.0,
           "total": 1,
-          "res": null,
+          "res": "LOSE",
           "pos": 0
         },
         {
@@ -850,8 +850,8 @@
           "profit": 0,
           "prof": -4.8,
           "total": 6,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 5
         },
         {
           "horse": "Some Good Men Gone",
@@ -879,8 +879,8 @@
           "profit": 0,
           "prof": -8.0,
           "total": 6,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 7
         }
       ]
     },
@@ -921,8 +921,8 @@
           "profit": 5,
           "prof": 7.8,
           "total": 19,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 3
         },
         {
           "horse": "Sycamore Gap",
@@ -950,8 +950,8 @@
           "profit": 0,
           "prof": -7.0,
           "total": 25,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 4
         },
         {
           "horse": "Off Spin",
@@ -979,7 +979,7 @@
           "profit": 0,
           "prof": -5.0,
           "total": 16,
-          "res": null,
+          "res": "LOSE",
           "pos": 0
         },
         {
@@ -1008,7 +1008,7 @@
           "profit": 0,
           "prof": -5.0,
           "total": 21,
-          "res": null,
+          "res": "LOSE",
           "pos": 0
         },
         {
@@ -1037,7 +1037,7 @@
           "profit": 0,
           "prof": -17.0,
           "total": 12,
-          "res": null,
+          "res": "LOSE",
           "pos": 0
         },
         {
@@ -1066,8 +1066,8 @@
           "profit": 0,
           "prof": -4.0,
           "total": 16,
-          "res": null,
-          "pos": 0
+          "res": "WIN",
+          "pos": 1
         },
         {
           "horse": "King Kernow",
@@ -1095,8 +1095,8 @@
           "profit": 0,
           "prof": -17.0,
           "total": 3,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 2
         },
         {
           "horse": "Cameclose",
@@ -1124,7 +1124,7 @@
           "profit": 0,
           "prof": -32.2,
           "total": 11,
-          "res": null,
+          "res": "LOSE",
           "pos": 0
         },
         {
@@ -1153,7 +1153,7 @@
           "profit": 0,
           "prof": -10.0,
           "total": 4,
-          "res": null,
+          "res": "LOSE",
           "pos": 0
         }
       ]
@@ -8469,7 +8469,7 @@
       "class": "",
       "distance": "1m 2f 150y",
       "going": "Standard",
-      "n": 11,
+      "n": 10,
       "top_horse": "Drummond Hill",
       "top_total": 30,
       "runners": [
@@ -8536,7 +8536,7 @@
           "cloth": 3,
           "odds": "5/1",
           "tf": 3,
-          "rp": 0,
+          "rp": 1,
           "rpr": 83,
           "fav_rank": 3,
           "fav": 5,
@@ -8556,7 +8556,7 @@
           "tcj": 0,
           "profit": 0,
           "prof": -3.0,
-          "total": 11,
+          "total": 12,
           "res": null,
           "pos": 0
         },
@@ -8623,7 +8623,7 @@
           "cloth": 6,
           "odds": "12/1",
           "tf": 3,
-          "rp": 0,
+          "rp": 1,
           "rpr": 83,
           "fav_rank": null,
           "fav": 0,
@@ -8643,7 +8643,7 @@
           "tcj": 0,
           "profit": 0,
           "prof": -1.0,
-          "total": 3,
+          "total": 4,
           "res": null,
           "pos": 0
         },
@@ -8731,35 +8731,6 @@
           "profit": 5,
           "prof": 6.0,
           "total": 11,
-          "res": null,
-          "pos": 0
-        },
-        {
-          "horse": "Calm The Jets",
-          "cloth": 10,
-          "odds": "10/1",
-          "tf": 2,
-          "rp": 1,
-          "rpr": 84,
-          "fav_rank": null,
-          "fav": 0,
-          "cd": 3,
-          "cd_kind": "crs",
-          "jk": 0,
-          "jkw": [
-            1,
-            1
-          ],
-          "tr": 0,
-          "trw": [
-            0,
-            0
-          ],
-          "tct": 0,
-          "tcj": 0,
-          "profit": 0,
-          "prof": -1.0,
-          "total": 6,
           "res": null,
           "pos": 0
         },
