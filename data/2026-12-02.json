@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "generated": "2026-12-02T18:01:34+00:00",
+  "generated": "2026-12-02T18:31:31+00:00",
   "max": 55,
   "money": {
     "bank_start": 7.72,
@@ -104,8 +104,8 @@
         "total": 29,
         "race_time": "18:20",
         "race_meeting": "Newcastle",
-        "res": "PENDING",
-        "pos": 0,
+        "res": "PLACE",
+        "pos": 3,
         "stake": 0.15,
         "returned": 0.0
       },
@@ -7951,8 +7951,8 @@
           "profit": 5,
           "prof": 5.0,
           "total": 23,
-          "res": null,
-          "pos": 0
+          "res": "WIN",
+          "pos": 1
         },
         {
           "horse": "Fire Thunder",
@@ -7980,8 +7980,8 @@
           "profit": 5,
           "prof": 6.0,
           "total": 18,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 3
         },
         {
           "horse": "Mutamarid Lsk",
@@ -8009,8 +8009,8 @@
           "profit": 5,
           "prof": 4.0,
           "total": 20,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 6
         },
         {
           "horse": "Angel Invincible",
@@ -8038,8 +8038,8 @@
           "profit": 5,
           "prof": 6.0,
           "total": 13,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 8
         },
         {
           "horse": "Sevengrandchildren",
@@ -8067,8 +8067,8 @@
           "profit": 5,
           "prof": 8.0,
           "total": 6,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 9
         },
         {
           "horse": "Maxims Of Equity",
@@ -8096,8 +8096,8 @@
           "profit": 0,
           "prof": -1.0,
           "total": 4,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 2
         },
         {
           "horse": "Pennsylvania Ave",
@@ -8125,8 +8125,8 @@
           "profit": 0,
           "prof": -22.2,
           "total": 6,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 4
         },
         {
           "horse": "Gus Mccrae",
@@ -8154,8 +8154,8 @@
           "profit": 5,
           "prof": 2.0,
           "total": 12,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 7
         },
         {
           "horse": "Elzante",
@@ -8183,8 +8183,8 @@
           "profit": 0,
           "prof": -10.0,
           "total": 2,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 5
         }
       ]
     },
@@ -8225,8 +8225,8 @@
           "profit": 5,
           "prof": 25.3,
           "total": 16,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 8
         },
         {
           "horse": "Jamaican Storm",
@@ -8254,8 +8254,8 @@
           "profit": 0,
           "prof": -7.0,
           "total": 27,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 2
         },
         {
           "horse": "Tough Enough",
@@ -8283,8 +8283,8 @@
           "profit": 5,
           "prof": 1.0,
           "total": 29,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 3
         },
         {
           "horse": "Cavallo Pazzo",
@@ -8312,8 +8312,8 @@
           "profit": 0,
           "prof": -3.0,
           "total": 22,
-          "res": null,
-          "pos": 0
+          "res": "WIN",
+          "pos": 1
         },
         {
           "horse": "Criminal Shore",
@@ -8341,8 +8341,8 @@
           "profit": 0,
           "prof": -7.0,
           "total": 17,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 6
         },
         {
           "horse": "Boubyan",
@@ -8370,8 +8370,8 @@
           "profit": 0,
           "prof": -2.0,
           "total": 7,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 4
         },
         {
           "horse": "Lady Vega",
@@ -8399,8 +8399,8 @@
           "profit": 5,
           "prof": 16.8,
           "total": 16,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 5
         },
         {
           "horse": "Hassaniya",
@@ -8428,8 +8428,8 @@
           "profit": 0,
           "prof": -11.0,
           "total": 3,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 7
         }
       ]
     },
