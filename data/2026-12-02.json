@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "generated": "2026-12-02T19:01:38+00:00",
+  "generated": "2026-12-02T19:31:37+00:00",
   "max": 55,
   "money": {
     "bank_start": 7.72,
@@ -137,8 +137,8 @@
         "total": 33,
         "race_time": "19:20",
         "race_meeting": "Newcastle",
-        "res": "PENDING",
-        "pos": 0,
+        "res": "LOSE",
+        "pos": 5,
         "stake": 0.15,
         "returned": 0.0
       }
@@ -9076,8 +9076,8 @@
           "profit": 5,
           "prof": 10.0,
           "total": 33,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 5
         },
         {
           "horse": "Tickets",
@@ -9105,8 +9105,8 @@
           "profit": 0,
           "prof": -2.0,
           "total": 17,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 7
         },
         {
           "horse": "Uncle Sam",
@@ -9134,8 +9134,8 @@
           "profit": 5,
           "prof": 6.0,
           "total": 32,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 2
         },
         {
           "horse": "Spun To Gold",
@@ -9163,8 +9163,8 @@
           "profit": 0,
           "prof": -13.0,
           "total": 22,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 9
         },
         {
           "horse": "Teardrops",
@@ -9192,8 +9192,8 @@
           "profit": 0,
           "prof": -32.2,
           "total": 18,
-          "res": null,
-          "pos": 0
+          "res": "WIN",
+          "pos": 1
         },
         {
           "horse": "Beach Partee",
@@ -9221,8 +9221,8 @@
           "profit": 0,
           "prof": -22.0,
           "total": 8,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 13
         },
         {
           "horse": "Sedgemoor",
@@ -9250,8 +9250,8 @@
           "profit": 0,
           "prof": -1.0,
           "total": 12,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 14
         },
         {
           "horse": "Pivotal Terms",
@@ -9279,8 +9279,8 @@
           "profit": 0,
           "prof": -11.0,
           "total": 16,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 10
         },
         {
           "horse": "Ottawa",
@@ -9308,8 +9308,8 @@
           "profit": 0,
           "prof": -3.0,
           "total": 7,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 3
         },
         {
           "horse": "Penny Mountain",
@@ -9337,8 +9337,8 @@
           "profit": 0,
           "prof": -3.0,
           "total": 12,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 6
         },
         {
           "horse": "Stock Market",
@@ -9366,8 +9366,8 @@
           "profit": 0,
           "prof": -32.2,
           "total": 12,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 4
         },
         {
           "horse": "Queensmaite",
@@ -9395,8 +9395,8 @@
           "profit": 0,
           "prof": -3.0,
           "total": 13,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 11
         },
         {
           "horse": "Reenie's Dream",
@@ -9424,8 +9424,8 @@
           "profit": 0,
           "prof": -7.0,
           "total": 15,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 12
         },
         {
           "horse": "April Diamond",
@@ -9453,8 +9453,8 @@
           "profit": 0,
           "prof": -5.0,
           "total": 7,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 8
         }
       ]
     }
