@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "generated": "2026-12-03T15:01:25+00:00",
+  "generated": "2026-12-03T15:31:27+00:00",
   "max": 55,
   "money": {
     "bank_start": 7.69,
@@ -3727,8 +3727,8 @@
           "profit": 0,
           "prof": -7.0,
           "total": 26,
-          "res": null,
-          "pos": 0
+          "res": "WIN",
+          "pos": 1
         },
         {
           "horse": "Line Speed",
@@ -3756,8 +3756,8 @@
           "profit": 0,
           "prof": -1.0,
           "total": 2,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 7
         },
         {
           "horse": "Minella Maverick",
@@ -3785,8 +3785,8 @@
           "profit": 0,
           "prof": -11.0,
           "total": 12,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 10
         },
         {
           "horse": "George's Order",
@@ -3814,8 +3814,8 @@
           "profit": 0,
           "prof": 0.0,
           "total": 5,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 5
         },
         {
           "horse": "Sea Swirl",
@@ -3843,8 +3843,8 @@
           "profit": 0,
           "prof": -1.0,
           "total": 13,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 14
         },
         {
           "horse": "Pinndar",
@@ -3872,7 +3872,7 @@
           "profit": 0,
           "prof": -2.0,
           "total": 7,
-          "res": null,
+          "res": "LOSE",
           "pos": 0
         },
         {
@@ -3901,8 +3901,8 @@
           "profit": 5,
           "prof": 5.0,
           "total": 8,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 8
         },
         {
           "horse": "Barrow Side Boy",
@@ -3930,8 +3930,8 @@
           "profit": 5,
           "prof": 9.0,
           "total": 7,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 12
         },
         {
           "horse": "Bog Cross",
@@ -3959,8 +3959,8 @@
           "profit": 0,
           "prof": 0.0,
           "total": 4,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 2
         },
         {
           "horse": "Churchroad Harry",
@@ -3988,8 +3988,8 @@
           "profit": 5,
           "prof": 10.0,
           "total": 7,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 9
         },
         {
           "horse": "Sacramental",
@@ -4017,8 +4017,8 @@
           "profit": 0,
           "prof": -1.0,
           "total": 2,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 4
         },
         {
           "horse": "Ilen's Dream",
@@ -4046,8 +4046,8 @@
           "profit": 0,
           "prof": -1.0,
           "total": 2,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 6
         },
         {
           "horse": "Pearl Of Shirocco",
@@ -4075,7 +4075,7 @@
           "profit": 0,
           "prof": -1.0,
           "total": 2,
-          "res": null,
+          "res": "LOSE",
           "pos": 0
         },
         {
@@ -4104,8 +4104,8 @@
           "profit": 0,
           "prof": -2.0,
           "total": 3,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 3
         },
         {
           "horse": "Park On The Green",
@@ -4133,8 +4133,8 @@
           "profit": 0,
           "prof": -3.0,
           "total": 2,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 11
         },
         {
           "horse": "Eagle River",
@@ -4162,8 +4162,8 @@
           "profit": 0,
           "prof": -4.0,
           "total": 2,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 13
         }
       ]
     },
