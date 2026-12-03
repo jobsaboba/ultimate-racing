@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "generated": "2026-12-03T20:01:23+00:00",
+  "generated": "2026-12-03T20:31:29+00:00",
   "max": 55,
   "money": {
     "bank_start": 7.69,
@@ -7426,8 +7426,8 @@
           "profit": 5,
           "prof": 2.0,
           "total": 18,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 10
         },
         {
           "horse": "Orange Emperor",
@@ -7455,8 +7455,8 @@
           "profit": 5,
           "prof": 4.0,
           "total": 32,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 12
         },
         {
           "horse": "Sprinting Speed",
@@ -7484,8 +7484,8 @@
           "profit": 5,
           "prof": 26.5,
           "total": 20,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 5
         },
         {
           "horse": "Head For Freedom",
@@ -7513,8 +7513,8 @@
           "profit": 0,
           "prof": -0.5,
           "total": 18,
-          "res": null,
-          "pos": 0
+          "res": "WIN",
+          "pos": 1
         },
         {
           "horse": "March Of Time",
@@ -7542,8 +7542,8 @@
           "profit": 5,
           "prof": 1.0,
           "total": 15,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 4
         },
         {
           "horse": "Sunday River",
@@ -7571,8 +7571,8 @@
           "profit": 0,
           "prof": -13.0,
           "total": 8,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 11
         },
         {
           "horse": "Jenny Jerome",
@@ -7600,8 +7600,8 @@
           "profit": 5,
           "prof": 7.0,
           "total": 11,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 9
         },
         {
           "horse": "Cosmic Clarets",
@@ -7629,8 +7629,8 @@
           "profit": 0,
           "prof": -25.0,
           "total": 7,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 3
         },
         {
           "horse": "Triple P",
@@ -7658,8 +7658,8 @@
           "profit": 0,
           "prof": -6.2,
           "total": 2,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 2
         },
         {
           "horse": "Cool Doc Boy",
@@ -7687,8 +7687,8 @@
           "profit": 0,
           "prof": -8.0,
           "total": 3,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 7
         },
         {
           "horse": "Lavender Bloom",
@@ -7716,8 +7716,8 @@
           "profit": 0,
           "prof": -5.0,
           "total": 3,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 8
         },
         {
           "horse": "Arc La Shari",
@@ -7745,8 +7745,8 @@
           "profit": 0,
           "prof": -16.0,
           "total": 4,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 6
         },
         {
           "horse": "Navona Grey",
@@ -7774,8 +7774,8 @@
           "profit": 0,
           "prof": -6.0,
           "total": 2,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 13
         }
       ]
     },
