@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "generated": "2026-12-03T13:01:30+00:00",
+  "generated": "2026-12-03T13:31:29+00:00",
   "max": 55,
   "money": {
     "bank_start": 7.69,
@@ -38,8 +38,8 @@
         "total": 33,
         "race_time": "12:58",
         "race_meeting": "Market Rasen",
-        "res": "PENDING",
-        "pos": 0,
+        "res": "LOSE",
+        "pos": 7,
         "stake": 0.23,
         "returned": 0.0
       },
@@ -1287,8 +1287,8 @@
           "profit": 5,
           "prof": 17.8,
           "total": 33,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 7
         },
         {
           "horse": "Fireball Frenzy",
@@ -1316,8 +1316,8 @@
           "profit": 5,
           "prof": 9.0,
           "total": 30,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 4
         },
         {
           "horse": "It's Maisy",
@@ -1345,8 +1345,8 @@
           "profit": 0,
           "prof": -4.8,
           "total": 17,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 2
         },
         {
           "horse": "Briery Butterfly",
@@ -1374,8 +1374,8 @@
           "profit": 5,
           "prof": 5.5,
           "total": 25,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 6
         },
         {
           "horse": "Apieceovfortune",
@@ -1403,8 +1403,8 @@
           "profit": 0,
           "prof": -4.0,
           "total": 14,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 5
         },
         {
           "horse": "Diamond Grace",
@@ -1432,8 +1432,8 @@
           "profit": 5,
           "prof": 5.5,
           "total": 34,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 3
         },
         {
           "horse": "Mild Magic",
@@ -1461,8 +1461,8 @@
           "profit": 0,
           "prof": -15.0,
           "total": 17,
-          "res": null,
-          "pos": 0
+          "res": "WIN",
+          "pos": 1
         },
         {
           "horse": "Innisfree Lass",
@@ -1490,7 +1490,7 @@
           "profit": 0,
           "prof": -8.0,
           "total": 5,
-          "res": null,
+          "res": "LOSE",
           "pos": 0
         },
         {
@@ -1519,7 +1519,7 @@
           "profit": 0,
           "prof": -10.0,
           "total": 8,
-          "res": null,
+          "res": "LOSE",
           "pos": 0
         },
         {
@@ -1548,7 +1548,7 @@
           "profit": 0,
           "prof": -12.0,
           "total": 5,
-          "res": null,
+          "res": "LOSE",
           "pos": 0
         },
         {
@@ -1577,7 +1577,7 @@
           "profit": 5,
           "prof": 2.0,
           "total": 12,
-          "res": null,
+          "res": "LOSE",
           "pos": 0
         },
         {
@@ -1606,7 +1606,7 @@
           "profit": 0,
           "prof": 0.0,
           "total": 6,
-          "res": null,
+          "res": "LOSE",
           "pos": 0
         }
       ]
@@ -1648,8 +1648,8 @@
           "profit": 0,
           "prof": -6.0,
           "total": 14,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 3
         },
         {
           "horse": "Vlhova",
@@ -1677,8 +1677,8 @@
           "profit": 0,
           "prof": -9.0,
           "total": 7,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 8
         },
         {
           "horse": "Cerulean Summer",
@@ -1706,8 +1706,8 @@
           "profit": 0,
           "prof": -1.0,
           "total": 1,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 13
         },
         {
           "horse": "Whisky Lads",
@@ -1735,8 +1735,8 @@
           "profit": 0,
           "prof": -22.2,
           "total": 26,
-          "res": null,
-          "pos": 0
+          "res": "WIN",
+          "pos": 1
         },
         {
           "horse": "Alfalfa",
@@ -1764,8 +1764,8 @@
           "profit": 0,
           "prof": -3.0,
           "total": 5,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 5
         },
         {
           "horse": "Khormor Syd",
@@ -1793,8 +1793,8 @@
           "profit": 0,
           "prof": -2.0,
           "total": 4,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 4
         },
         {
           "horse": "Mister Adam",
@@ -1822,8 +1822,8 @@
           "profit": 0,
           "prof": -9.0,
           "total": 3,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 2
         },
         {
           "horse": "Earthsong",
@@ -1851,8 +1851,8 @@
           "profit": 5,
           "prof": 3.0,
           "total": 6,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 11
         },
         {
           "horse": "Sanctity Of Space",
@@ -1880,8 +1880,8 @@
           "profit": 0,
           "prof": -16.0,
           "total": 9,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 9
         },
         {
           "horse": "Attack Or Defend",
@@ -1909,8 +1909,8 @@
           "profit": 0,
           "prof": 0.0,
           "total": 1,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 12
         },
         {
           "horse": "Oyster Cottage",
@@ -1938,8 +1938,8 @@
           "profit": 0,
           "prof": -16.0,
           "total": 2,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 10
         },
         {
           "horse": "Nothingtodowithyou",
@@ -1967,8 +1967,8 @@
           "profit": 0,
           "prof": -3.0,
           "total": 5,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 6
         },
         {
           "horse": "Eagle Doll",
@@ -1996,8 +1996,8 @@
           "profit": 0,
           "prof": -7.0,
           "total": 1,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 7
         },
         {
           "horse": "Kaspar Des Bordes",
@@ -2025,8 +2025,8 @@
           "profit": 0,
           "prof": -7.0,
           "total": 2,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 15
         },
         {
           "horse": "Eddie The Legend",
@@ -2054,8 +2054,8 @@
           "profit": 0,
           "prof": -1.0,
           "total": 1,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 14
         }
       ]
     },
