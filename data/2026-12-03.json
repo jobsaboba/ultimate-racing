@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "generated": "2026-12-03T20:31:29+00:00",
+  "generated": "2026-12-03T21:01:31+00:00",
   "max": 55,
   "money": {
     "bank_start": 7.69,
@@ -7816,8 +7816,8 @@
           "profit": 0,
           "prof": -10.0,
           "total": 14,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 2
         },
         {
           "horse": "Jesse Luc",
@@ -7845,8 +7845,8 @@
           "profit": 0,
           "prof": -5.0,
           "total": 19,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 3
         },
         {
           "horse": "Our Planet",
@@ -7874,8 +7874,8 @@
           "profit": 5,
           "prof": 9.6,
           "total": 38,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 7
         },
         {
           "horse": "Hk Fourteen",
@@ -7903,8 +7903,8 @@
           "profit": 0,
           "prof": -31.2,
           "total": 10,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 5
         },
         {
           "horse": "Willolarupi",
@@ -7932,8 +7932,8 @@
           "profit": 0,
           "prof": -7.0,
           "total": 18,
-          "res": null,
-          "pos": 0
+          "res": "WIN",
+          "pos": 1
         },
         {
           "horse": "Blue Force",
@@ -7961,8 +7961,8 @@
           "profit": 0,
           "prof": -1.0,
           "total": 12,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 6
         },
         {
           "horse": "Fantasy Obsessor",
@@ -7990,8 +7990,8 @@
           "profit": 0,
           "prof": -0.5,
           "total": 27,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 8
         },
         {
           "horse": "Harry Whodeanie",
@@ -8019,8 +8019,8 @@
           "profit": 0,
           "prof": -12.0,
           "total": 1,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 4
         }
       ]
     }
