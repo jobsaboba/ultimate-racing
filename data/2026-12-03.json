@@ -1,14 +1,14 @@
 {
   "date": "2026-12-03",
-  "generated": "2026-12-03T19:31:25+00:00",
+  "generated": "2026-12-03T20:01:23+00:00",
   "max": 55,
   "money": {
     "bank_start": 7.69,
     "rung": 3,
-    "staked": 2.53,
+    "staked": 2.3,
     "returned": 0.0,
-    "bank_after": 5.16,
-    "skipped": 12,
+    "bank_after": 5.39,
+    "skipped": 13,
     "bets": [
       {
         "horse": "Onefortheditch",
@@ -33,24 +33,13 @@
         "returned": 0.0
       },
       {
-        "horse": "Stylia",
-        "odds": "6/1",
-        "total": 33,
+        "horse": "Diamond Grace",
+        "odds": "9/2",
+        "total": 34,
         "race_time": "12:58",
         "race_meeting": "Market Rasen",
-        "res": "LOSE",
-        "pos": 7,
-        "stake": 0.23,
-        "returned": 0.0
-      },
-      {
-        "horse": "Mr Maximillian",
-        "odds": "9/2",
-        "total": 33,
-        "race_time": "13:33",
-        "race_meeting": "Market Rasen",
-        "res": "LOSE",
-        "pos": 0,
+        "res": "PLACE",
+        "pos": 3,
         "stake": 0.23,
         "returned": 0.0
       },
@@ -110,13 +99,13 @@
         "returned": 0.0
       },
       {
-        "horse": "Popular Dream",
-        "odds": "13/2",
+        "horse": "Castan",
+        "odds": "7/2",
         "total": 30,
         "race_time": "16:30",
         "race_meeting": "Southwell",
         "res": "LOSE",
-        "pos": 7,
+        "pos": 6,
         "stake": 0.23,
         "returned": 0.0
       },
