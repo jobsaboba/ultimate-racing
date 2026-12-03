@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "generated": "2026-12-03T17:01:35+00:00",
+  "generated": "2026-12-03T17:31:31+00:00",
   "max": 55,
   "money": {
     "bank_start": 7.69,
@@ -5042,8 +5042,8 @@
           "profit": 5,
           "prof": 21.0,
           "total": 27,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 7
         },
         {
           "horse": "Hell Of An Angel",
@@ -5071,8 +5071,8 @@
           "profit": 0,
           "prof": -7.0,
           "total": 17,
-          "res": null,
-          "pos": 0
+          "res": "WIN",
+          "pos": 1
         },
         {
           "horse": "Langdale Lass",
@@ -5100,8 +5100,8 @@
           "profit": 5,
           "prof": 4.6,
           "total": 17,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 3
         },
         {
           "horse": "Annie Hall",
@@ -5129,8 +5129,8 @@
           "profit": 0,
           "prof": -6.0,
           "total": 7,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 5
         },
         {
           "horse": "Moulton Queen",
@@ -5158,8 +5158,8 @@
           "profit": 0,
           "prof": -6.0,
           "total": 6,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 4
         },
         {
           "horse": "Candy Is Dandy",
@@ -5187,8 +5187,8 @@
           "profit": 5,
           "prof": 45.0,
           "total": 8,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 8
         },
         {
           "horse": "Ruby Punch",
@@ -5216,8 +5216,8 @@
           "profit": 5,
           "prof": 5.8,
           "total": 11,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 6
         },
         {
           "horse": "Mehara",
@@ -5245,8 +5245,8 @@
           "profit": 0,
           "prof": -4.0,
           "total": 2,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 2
         },
         {
           "horse": "Pull And Prey",
@@ -5274,8 +5274,8 @@
           "profit": 5,
           "prof": 45.0,
           "total": 8,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 9
         }
       ]
     },
