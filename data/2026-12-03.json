@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "generated": "2026-12-03T13:31:29+00:00",
+  "generated": "2026-12-03T14:01:30+00:00",
   "max": 55,
   "money": {
     "bank_start": 7.69,
@@ -49,7 +49,7 @@
         "total": 33,
         "race_time": "13:33",
         "race_meeting": "Market Rasen",
-        "res": "PENDING",
+        "res": "LOSE",
         "pos": 0,
         "stake": 0.23,
         "returned": 0.0
@@ -60,8 +60,8 @@
         "total": 24,
         "race_time": "13:50",
         "race_meeting": "Thurles",
-        "res": "PENDING",
-        "pos": 0,
+        "res": "LOSE",
+        "pos": 4,
         "stake": 0.23,
         "returned": 0.0
       },
@@ -2096,8 +2096,8 @@
           "profit": 5,
           "prof": 9.0,
           "total": 34,
-          "res": null,
-          "pos": 0
+          "res": "WIN",
+          "pos": 1
         },
         {
           "horse": "Chief Sunday",
@@ -2125,8 +2125,8 @@
           "profit": 0,
           "prof": -10.2,
           "total": 25,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 2
         },
         {
           "horse": "Mr Maximillian",
@@ -2154,7 +2154,7 @@
           "profit": 5,
           "prof": 17.8,
           "total": 33,
-          "res": null,
+          "res": "LOSE",
           "pos": 0
         },
         {
@@ -2183,7 +2183,7 @@
           "profit": 5,
           "prof": 5.5,
           "total": 29,
-          "res": null,
+          "res": "LOSE",
           "pos": 0
         },
         {
@@ -2212,7 +2212,7 @@
           "profit": 0,
           "prof": -3.0,
           "total": 5,
-          "res": null,
+          "res": "LOSE",
           "pos": 0
         },
         {
@@ -2241,8 +2241,8 @@
           "profit": 0,
           "prof": -5.0,
           "total": 2,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 3
         },
         {
           "horse": "Lynxman",
@@ -2270,7 +2270,7 @@
           "profit": 0,
           "prof": -7.0,
           "total": 2,
-          "res": null,
+          "res": "LOSE",
           "pos": 0
         },
         {
@@ -2299,8 +2299,8 @@
           "profit": 0,
           "prof": -2.0,
           "total": 6,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 4
         }
       ]
     },
@@ -2341,8 +2341,8 @@
           "profit": 0,
           "prof": -18.2,
           "total": 24,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 4
         },
         {
           "horse": "Rokanako",
@@ -2370,8 +2370,8 @@
           "profit": 0,
           "prof": -1.0,
           "total": 23,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 3
         },
         {
           "horse": "Louiescall",
@@ -2399,7 +2399,7 @@
           "profit": 0,
           "prof": -3.0,
           "total": 6,
-          "res": null,
+          "res": "LOSE",
           "pos": 0
         },
         {
@@ -2428,7 +2428,7 @@
           "profit": 0,
           "prof": -3.0,
           "total": 12,
-          "res": null,
+          "res": "LOSE",
           "pos": 0
         },
         {
@@ -2457,7 +2457,7 @@
           "profit": 0,
           "prof": -6.0,
           "total": 3,
-          "res": null,
+          "res": "LOSE",
           "pos": 0
         },
         {
@@ -2486,8 +2486,8 @@
           "profit": 0,
           "prof": -3.0,
           "total": 14,
-          "res": null,
-          "pos": 0
+          "res": "WIN",
+          "pos": 1
         },
         {
           "horse": "Tonightsagoodnight",
@@ -2515,8 +2515,8 @@
           "profit": 0,
           "prof": -4.0,
           "total": 10,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 5
         },
         {
           "horse": "Eben Zaabeel",
@@ -2544,8 +2544,8 @@
           "profit": 0,
           "prof": -6.0,
           "total": 6,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 2
         },
         {
           "horse": "The Besty Woman",
@@ -2573,7 +2573,7 @@
           "profit": 0,
           "prof": -22.2,
           "total": 16,
-          "res": null,
+          "res": "LOSE",
           "pos": 0
         },
         {
@@ -2602,7 +2602,7 @@
           "profit": 5,
           "prof": 4.0,
           "total": 11,
-          "res": null,
+          "res": "LOSE",
           "pos": 0
         }
       ]
