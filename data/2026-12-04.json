@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "generated": "2026-12-04T16:01:17+00:00",
+  "generated": "2026-12-04T17:01:18+00:00",
   "max": 55,
   "money": {
     "bank_start": 5.39,
@@ -104,8 +104,8 @@
         "total": 25,
         "race_time": "16:55",
         "race_meeting": "Dundalk",
-        "res": "PENDING",
-        "pos": 0,
+        "res": "LOSE",
+        "pos": 4,
         "stake": 0.22,
         "returned": 0.0
       },
@@ -4927,8 +4927,8 @@
           "profit": 0,
           "prof": -3.0,
           "total": 25,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 4
         },
         {
           "horse": "Our Absent Friends",
@@ -4956,8 +4956,8 @@
           "profit": 0,
           "prof": 0.0,
           "total": 23,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 10
         },
         {
           "horse": "Oriental Prince",
@@ -4985,8 +4985,8 @@
           "profit": 0,
           "prof": -15.0,
           "total": 28,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 6
         },
         {
           "horse": "Beaumadier",
@@ -5014,8 +5014,8 @@
           "profit": 0,
           "prof": 0.0,
           "total": 20,
-          "res": null,
-          "pos": 0
+          "res": "WIN",
+          "pos": 1
         },
         {
           "horse": "Dark Kestrel",
@@ -5043,8 +5043,8 @@
           "profit": 5,
           "prof": 1.0,
           "total": 18,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 8
         },
         {
           "horse": "Curious Rover",
@@ -5072,8 +5072,8 @@
           "profit": 0,
           "prof": -7.0,
           "total": 12,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 7
         },
         {
           "horse": "Master Of My Fate",
@@ -5101,8 +5101,8 @@
           "profit": 0,
           "prof": -8.0,
           "total": 8,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 9
         },
         {
           "horse": "Changeofmind",
@@ -5130,8 +5130,8 @@
           "profit": 5,
           "prof": 2.0,
           "total": 21,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 2
         },
         {
           "horse": "Sea Cookie",
@@ -5159,8 +5159,8 @@
           "profit": 5,
           "prof": 25.5,
           "total": 12,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 3
         },
         {
           "horse": "Big Fun",
@@ -5188,8 +5188,8 @@
           "profit": 0,
           "prof": -5.0,
           "total": 10,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 5
         }
       ]
     },
@@ -5230,8 +5230,8 @@
           "profit": 0,
           "prof": -2.0,
           "total": 21,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 3
         },
         {
           "horse": "Cuban Grey",
@@ -5259,7 +5259,7 @@
           "profit": 0,
           "prof": -1.0,
           "total": 13,
-          "res": null,
+          "res": "LOSE",
           "pos": 0
         },
         {
@@ -5288,7 +5288,7 @@
           "profit": 0,
           "prof": -5.0,
           "total": 14,
-          "res": null,
+          "res": "LOSE",
           "pos": 0
         },
         {
@@ -5317,8 +5317,8 @@
           "profit": 5,
           "prof": 8.5,
           "total": 25,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 4
         },
         {
           "horse": "Gerrit's Gem",
@@ -5346,7 +5346,7 @@
           "profit": 0,
           "prof": -2.0,
           "total": 11,
-          "res": null,
+          "res": "LOSE",
           "pos": 0
         },
         {
@@ -5375,8 +5375,8 @@
           "profit": 0,
           "prof": -4.0,
           "total": 15,
-          "res": null,
-          "pos": 0
+          "res": "WIN",
+          "pos": 1
         },
         {
           "horse": "Prairie Girl",
@@ -5404,8 +5404,8 @@
           "profit": 5,
           "prof": 4.0,
           "total": 20,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 2
         },
         {
           "horse": "Shadow Of The Moon",
@@ -5433,7 +5433,7 @@
           "profit": 5,
           "prof": 3.5,
           "total": 15,
-          "res": null,
+          "res": "LOSE",
           "pos": 0
         },
         {
@@ -5462,7 +5462,7 @@
           "profit": 5,
           "prof": 2.0,
           "total": 12,
-          "res": null,
+          "res": "LOSE",
           "pos": 0
         },
         {
@@ -5491,7 +5491,7 @@
           "profit": 5,
           "prof": 4.0,
           "total": 11,
-          "res": null,
+          "res": "LOSE",
           "pos": 0
         },
         {
@@ -5520,7 +5520,7 @@
           "profit": 0,
           "prof": -7.0,
           "total": 5,
-          "res": null,
+          "res": "LOSE",
           "pos": 0
         }
       ]
@@ -5532,9 +5532,9 @@
       "class": "6",
       "distance": "1m 5y",
       "going": "Standard",
-      "n": 13,
-      "top_horse": "Victory Sound",
-      "top_total": 29,
+      "n": 12,
+      "top_horse": "Concert Boy",
+      "top_total": 27,
       "runners": [
         {
           "horse": "Concert Boy",
@@ -5591,35 +5591,6 @@
           "profit": 0,
           "prof": -1.0,
           "total": 22,
-          "res": null,
-          "pos": 0
-        },
-        {
-          "horse": "Victory Sound",
-          "cloth": 3,
-          "odds": "5/2",
-          "tf": 3,
-          "rp": 5,
-          "rpr": 71,
-          "fav_rank": 1,
-          "fav": 10,
-          "cd": 3,
-          "cd_kind": "crs",
-          "jk": 3,
-          "jkw": [
-            1,
-            5
-          ],
-          "tr": 0,
-          "trw": [
-            0,
-            2
-          ],
-          "tct": 5,
-          "tcj": 0,
-          "profit": 0,
-          "prof": 0.0,
-          "total": 29,
           "res": null,
           "pos": 0
         },
