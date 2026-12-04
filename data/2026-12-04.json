@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "generated": "2026-12-04T18:01:20+00:00",
+  "generated": "2026-12-04T18:31:14+00:00",
   "max": 55,
   "money": {
     "bank_start": 5.39,
@@ -126,8 +126,8 @@
         "total": 30,
         "race_time": "18:00",
         "race_meeting": "Dundalk",
-        "res": "PENDING",
-        "pos": 0,
+        "res": "LOSE",
+        "pos": 4,
         "stake": 0.22,
         "returned": 0.0
       },
@@ -137,8 +137,8 @@
         "total": 29,
         "race_time": "18:15",
         "race_meeting": "Newcastle",
-        "res": "PENDING",
-        "pos": 0,
+        "res": "PLACE",
+        "pos": 3,
         "stake": 0.22,
         "returned": 0.0
       },
@@ -6732,8 +6732,8 @@
           "profit": 0,
           "prof": -5.0,
           "total": 22,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 6
         },
         {
           "horse": "Booyea",
@@ -6761,8 +6761,8 @@
           "profit": 0,
           "prof": -1.0,
           "total": 23,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 2
         },
         {
           "horse": "Son Of Beauty",
@@ -6790,8 +6790,8 @@
           "profit": 0,
           "prof": -5.0,
           "total": 30,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 4
         },
         {
           "horse": "Carolina Jetstream",
@@ -6819,8 +6819,8 @@
           "profit": 5,
           "prof": 17.0,
           "total": 27,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 3
         },
         {
           "horse": "Eddie G",
@@ -6848,8 +6848,8 @@
           "profit": 0,
           "prof": -5.0,
           "total": 14,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 9
         },
         {
           "horse": "Howyoulikethat",
@@ -6877,8 +6877,8 @@
           "profit": 5,
           "prof": 6.0,
           "total": 19,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 5
         },
         {
           "horse": "Dublin's Knight",
@@ -6906,8 +6906,8 @@
           "profit": 0,
           "prof": -19.2,
           "total": 11,
-          "res": null,
-          "pos": 0
+          "res": "WIN",
+          "pos": 1
         },
         {
           "horse": "Alfred Tennyson",
@@ -6935,8 +6935,8 @@
           "profit": 5,
           "prof": 2.0,
           "total": 7,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 7
         },
         {
           "horse": "Golddream",
@@ -6964,8 +6964,8 @@
           "profit": 0,
           "prof": -6.0,
           "total": 16,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 8
         }
       ]
     },
@@ -7006,8 +7006,8 @@
           "profit": 0,
           "prof": -15.0,
           "total": 17,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 9
         },
         {
           "horse": "Showtime Mahomes",
@@ -7035,8 +7035,8 @@
           "profit": 0,
           "prof": -8.0,
           "total": 19,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 4
         },
         {
           "horse": "Too Much",
@@ -7064,8 +7064,8 @@
           "profit": 0,
           "prof": -7.0,
           "total": 29,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 3
         },
         {
           "horse": "Beneficiary",
@@ -7093,8 +7093,8 @@
           "profit": 0,
           "prof": -8.0,
           "total": 12,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 14
         },
         {
           "horse": "Bibendum",
@@ -7122,8 +7122,8 @@
           "profit": 0,
           "prof": -6.0,
           "total": 14,
-          "res": null,
-          "pos": 0
+          "res": "WIN",
+          "pos": 1
         },
         {
           "horse": "Auntie Jo",
@@ -7151,8 +7151,8 @@
           "profit": 0,
           "prof": -7.0,
           "total": 16,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 7
         },
         {
           "horse": "Golden Havana",
@@ -7180,8 +7180,8 @@
           "profit": 5,
           "prof": 9.0,
           "total": 20,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 2
         },
         {
           "horse": "South Shore Island",
@@ -7209,8 +7209,8 @@
           "profit": 0,
           "prof": -2.5,
           "total": 12,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 5
         },
         {
           "horse": "Monticristo Boy",
@@ -7238,8 +7238,8 @@
           "profit": 0,
           "prof": -2.0,
           "total": 12,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 12
         },
         {
           "horse": "Until Dawn",
@@ -7267,8 +7267,8 @@
           "profit": 0,
           "prof": -6.0,
           "total": 13,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 8
         },
         {
           "horse": "Contorno",
@@ -7296,8 +7296,8 @@
           "profit": 0,
           "prof": -2.0,
           "total": 12,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 11
         },
         {
           "horse": "Wait For It",
@@ -7325,8 +7325,8 @@
           "profit": 0,
           "prof": -8.0,
           "total": 14,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 10
         },
         {
           "horse": "Sally Anne's Dream",
@@ -7354,8 +7354,8 @@
           "profit": 0,
           "prof": 0.0,
           "total": 2,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 6
         },
         {
           "horse": "Rohini",
@@ -7383,8 +7383,8 @@
           "profit": 0,
           "prof": -1.0,
           "total": 1,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 13
         }
       ]
     },
