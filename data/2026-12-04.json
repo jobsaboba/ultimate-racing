@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "generated": "2026-12-04T14:01:17+00:00",
+  "generated": "2026-12-04T14:31:14+00:00",
   "max": 55,
   "money": {
     "bank_start": 5.39,
@@ -49,7 +49,7 @@
         "total": 35,
         "race_time": "14:03",
         "race_meeting": "Uttoxeter",
-        "res": "PENDING",
+        "res": "LOSE",
         "pos": 0,
         "stake": 0.22,
         "returned": 0.0
@@ -2142,7 +2142,7 @@
           "profit": 5,
           "prof": 5.6,
           "total": 35,
-          "res": null,
+          "res": "LOSE",
           "pos": 0
         },
         {
@@ -2171,8 +2171,8 @@
           "profit": 0,
           "prof": -10.5,
           "total": 17,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 2
         },
         {
           "horse": "Georgia's Charm",
@@ -2200,8 +2200,8 @@
           "profit": 0,
           "prof": -18.0,
           "total": 14,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 4
         },
         {
           "horse": "Alibey",
@@ -2229,8 +2229,8 @@
           "profit": 5,
           "prof": 15.8,
           "total": 16,
-          "res": null,
-          "pos": 0
+          "res": "WIN",
+          "pos": 1
         },
         {
           "horse": "Colegram",
@@ -2258,8 +2258,8 @@
           "profit": 5,
           "prof": 44.5,
           "total": 15,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 11
         },
         {
           "horse": "Ma Belle Artiste",
@@ -2287,8 +2287,8 @@
           "profit": 0,
           "prof": 0.0,
           "total": 2,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 7
         },
         {
           "horse": "Madame La Papillon",
@@ -2316,8 +2316,8 @@
           "profit": 0,
           "prof": -2.0,
           "total": 16,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 9
         },
         {
           "horse": "Blackwater Lilly",
@@ -2345,8 +2345,8 @@
           "profit": 0,
           "prof": -2.0,
           "total": 7,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 6
         },
         {
           "horse": "Gaelic Saint",
@@ -2374,8 +2374,8 @@
           "profit": 0,
           "prof": -4.0,
           "total": 12,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 8
         },
         {
           "horse": "Ample Warning",
@@ -2403,7 +2403,7 @@
           "profit": 0,
           "prof": -9.0,
           "total": 7,
-          "res": null,
+          "res": "LOSE",
           "pos": 0
         },
         {
@@ -2432,8 +2432,8 @@
           "profit": 0,
           "prof": -18.0,
           "total": 2,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 10
         },
         {
           "horse": "Shirleynightingale",
@@ -2461,8 +2461,8 @@
           "profit": 0,
           "prof": -13.0,
           "total": 2,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 3
         },
         {
           "horse": "Dolly Drama",
@@ -2490,8 +2490,8 @@
           "profit": 0,
           "prof": -16.0,
           "total": 5,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 5
         }
       ]
     },
