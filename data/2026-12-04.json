@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "generated": "2026-12-04T13:01:24+00:00",
+  "generated": "2026-12-04T13:31:10+00:00",
   "max": 55,
   "money": {
     "bank_start": 5.39,
@@ -27,8 +27,8 @@
         "total": 38,
         "race_time": "13:00",
         "race_meeting": "Uttoxeter",
-        "res": "PENDING",
-        "pos": 0,
+        "res": "LOSE",
+        "pos": 4,
         "stake": 0.22,
         "returned": 0.0
       },
@@ -1349,8 +1349,8 @@
           "profit": 5,
           "prof": 14.2,
           "total": 38,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 4
         },
         {
           "horse": "A Pai De Nom",
@@ -1378,8 +1378,8 @@
           "profit": 5,
           "prof": 44.5,
           "total": 14,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 2
         },
         {
           "horse": "Fishery Lane",
@@ -1407,8 +1407,8 @@
           "profit": 5,
           "prof": 44.5,
           "total": 24,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 6
         },
         {
           "horse": "Kalkbrenner",
@@ -1436,8 +1436,8 @@
           "profit": 0,
           "prof": -5.2,
           "total": 31,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 3
         },
         {
           "horse": "Kilnesare Flight",
@@ -1465,8 +1465,8 @@
           "profit": 0,
           "prof": -16.0,
           "total": 11,
-          "res": null,
-          "pos": 0
+          "res": "WIN",
+          "pos": 1
         },
         {
           "horse": "George's Lad",
@@ -1494,8 +1494,8 @@
           "profit": 0,
           "prof": -9.0,
           "total": 11,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 5
         },
         {
           "horse": "Vol Royale",
@@ -1523,8 +1523,8 @@
           "profit": 0,
           "prof": -5.0,
           "total": 8,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 7
         },
         {
           "horse": "Kloth Of Utopia",
@@ -1552,8 +1552,8 @@
           "profit": 0,
           "prof": -1.0,
           "total": 2,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 8
         }
       ]
     },
@@ -1594,8 +1594,8 @@
           "profit": 0,
           "prof": -6.0,
           "total": 20,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 2
         },
         {
           "horse": "Haas Boy",
@@ -1623,8 +1623,8 @@
           "profit": 0,
           "prof": -2.0,
           "total": 9,
-          "res": null,
-          "pos": 0
+          "res": "WIN",
+          "pos": 1
         },
         {
           "horse": "Rula Bula",
@@ -1652,8 +1652,8 @@
           "profit": 5,
           "prof": 4.5,
           "total": 24,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 3
         },
         {
           "horse": "Kotmask",
@@ -1681,8 +1681,8 @@
           "profit": 0,
           "prof": -2.2,
           "total": 21,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 5
         },
         {
           "horse": "Smoke Trail",
@@ -1710,8 +1710,8 @@
           "profit": 0,
           "prof": -13.0,
           "total": 16,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 6
         },
         {
           "horse": "Jack Sparrow Grey",
@@ -1739,7 +1739,7 @@
           "profit": 0,
           "prof": -2.2,
           "total": 13,
-          "res": null,
+          "res": "LOSE",
           "pos": 0
         },
         {
@@ -1768,7 +1768,7 @@
           "profit": 5,
           "prof": 1.0,
           "total": 10,
-          "res": null,
+          "res": "LOSE",
           "pos": 0
         },
         {
@@ -1797,8 +1797,8 @@
           "profit": 0,
           "prof": -3.0,
           "total": 11,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 4
         },
         {
           "horse": "Piper Park",
@@ -1826,8 +1826,8 @@
           "profit": 5,
           "prof": 14.5,
           "total": 19,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 7
         }
       ]
     },
@@ -5561,7 +5561,7 @@
       "class": "6",
       "distance": "1m 5y",
       "going": "Standard",
-      "n": 14,
+      "n": 13,
       "top_horse": "Victory Sound",
       "top_total": 29,
       "runners": [
@@ -5881,35 +5881,6 @@
           "profit": 0,
           "prof": -8.0,
           "total": 5,
-          "res": null,
-          "pos": 0
-        },
-        {
-          "horse": "Sorted",
-          "cloth": 12,
-          "odds": "20/1",
-          "tf": 3,
-          "rp": 0,
-          "rpr": 62,
-          "fav_rank": null,
-          "fav": 0,
-          "cd": 0,
-          "cd_kind": "",
-          "jk": 3,
-          "jkw": [
-            2,
-            4
-          ],
-          "tr": 0,
-          "trw": [
-            1,
-            2
-          ],
-          "tct": 0,
-          "tcj": 0,
-          "profit": 0,
-          "prof": 0.0,
-          "total": 6,
           "res": null,
           "pos": 0
         },
