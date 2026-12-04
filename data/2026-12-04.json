@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "generated": "2026-12-04T17:31:16+00:00",
+  "generated": "2026-12-04T18:01:20+00:00",
   "max": 55,
   "money": {
     "bank_start": 5.39,
@@ -115,8 +115,8 @@
         "total": 20,
         "race_time": "17:45",
         "race_meeting": "Newcastle",
-        "res": "PENDING",
-        "pos": 0,
+        "res": "LOSE",
+        "pos": 7,
         "stake": 0.22,
         "returned": 0.0
       },
@@ -5923,8 +5923,8 @@
           "profit": 0,
           "prof": -19.2,
           "total": 23,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 5
         },
         {
           "horse": "Montana Territory",
@@ -5952,8 +5952,8 @@
           "profit": 0,
           "prof": -2.0,
           "total": 10,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 6
         },
         {
           "horse": "Bull Shark",
@@ -5981,8 +5981,8 @@
           "profit": 5,
           "prof": 17.0,
           "total": 13,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 3
         },
         {
           "horse": "Shadiya",
@@ -6010,8 +6010,8 @@
           "profit": 0,
           "prof": -24.9,
           "total": 5,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 12
         },
         {
           "horse": "Silent Promise",
@@ -6039,8 +6039,8 @@
           "profit": 0,
           "prof": -5.0,
           "total": 7,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 8
         },
         {
           "horse": "Evie's Delight",
@@ -6068,8 +6068,8 @@
           "profit": 5,
           "prof": 9.0,
           "total": 6,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 10
         },
         {
           "horse": "Pauseathought",
@@ -6097,8 +6097,8 @@
           "profit": 5,
           "prof": 2.0,
           "total": 6,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 7
         },
         {
           "horse": "Unstoppable Army",
@@ -6126,8 +6126,8 @@
           "profit": 0,
           "prof": -7.4,
           "total": 11,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 4
         },
         {
           "horse": "No More Questions",
@@ -6155,8 +6155,8 @@
           "profit": 0,
           "prof": -7.0,
           "total": 1,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 2
         },
         {
           "horse": "Bajans",
@@ -6184,8 +6184,8 @@
           "profit": 0,
           "prof": -1.0,
           "total": 1,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 9
         },
         {
           "horse": "Searrach",
@@ -6213,8 +6213,8 @@
           "profit": 0,
           "prof": -24.9,
           "total": 14,
-          "res": null,
-          "pos": 0
+          "res": "WIN",
+          "pos": 1
         },
         {
           "horse": "Theboysbirthday",
@@ -6242,8 +6242,8 @@
           "profit": 0,
           "prof": -6.0,
           "total": 1,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 11
         },
         {
           "horse": "Se Per Caso",
@@ -6271,8 +6271,8 @@
           "profit": 0,
           "prof": -19.2,
           "total": 5,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 13
         },
         {
           "horse": "Lake Havasu",
@@ -6300,8 +6300,8 @@
           "profit": 5,
           "prof": 20.0,
           "total": 6,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 14
         }
       ]
     },
@@ -6342,8 +6342,8 @@
           "profit": 0,
           "prof": -1.0,
           "total": 20,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 7
         },
         {
           "horse": "Hale Bopp",
@@ -6371,8 +6371,8 @@
           "profit": 5,
           "prof": 2.5,
           "total": 15,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 12
         },
         {
           "horse": "Book Of Life",
@@ -6400,8 +6400,8 @@
           "profit": 0,
           "prof": -3.8,
           "total": 20,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 4
         },
         {
           "horse": "Kameel",
@@ -6429,8 +6429,8 @@
           "profit": 0,
           "prof": -1.0,
           "total": 17,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 3
         },
         {
           "horse": "One More Bottle",
@@ -6458,8 +6458,8 @@
           "profit": 0,
           "prof": -2.5,
           "total": 7,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 10
         },
         {
           "horse": "Spent All Me Money",
@@ -6487,8 +6487,8 @@
           "profit": 0,
           "prof": -9.0,
           "total": 8,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 2
         },
         {
           "horse": "No Release",
@@ -6516,8 +6516,8 @@
           "profit": 0,
           "prof": -7.0,
           "total": 9,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 11
         },
         {
           "horse": "Dragonflame",
@@ -6545,8 +6545,8 @@
           "profit": 5,
           "prof": 1.0,
           "total": 6,
-          "res": null,
-          "pos": 0
+          "res": "WIN",
+          "pos": 1
         },
         {
           "horse": "Ten Sixty Six",
@@ -6574,8 +6574,8 @@
           "profit": 5,
           "prof": 5.0,
           "total": 9,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 5
         },
         {
           "horse": "Take The A Train",
@@ -6603,8 +6603,8 @@
           "profit": 0,
           "prof": -11.0,
           "total": 7,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 6
         },
         {
           "horse": "Positive Thoughts",
@@ -6632,8 +6632,8 @@
           "profit": 0,
           "prof": -8.0,
           "total": 9,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 8
         },
         {
           "horse": "My Dad Frank",
@@ -6661,8 +6661,8 @@
           "profit": 0,
           "prof": -6.0,
           "total": 2,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 9
         },
         {
           "horse": "Mystic Wave",
@@ -6690,8 +6690,8 @@
           "profit": 0,
           "prof": -7.0,
           "total": 1,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 13
         }
       ]
     },
