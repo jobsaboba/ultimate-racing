@@ -1,14 +1,14 @@
 {
   "date": "2026-12-04",
-  "generated": "2026-12-04T19:01:14+00:00",
+  "generated": "2026-12-04T19:31:06+00:00",
   "max": 55,
   "money": {
     "bank_start": 5.39,
     "rung": 4,
-    "staked": 3.08,
-    "returned": 0.22,
+    "staked": 2.86,
+    "returned": 0.0,
     "bank_after": 2.53,
-    "skipped": 13,
+    "skipped": 14,
     "bets": [
       {
         "horse": "Valiant Soldier",
@@ -88,17 +88,6 @@
         "returned": 0.0
       },
       {
-        "horse": "Midnight Voyage",
-        "odds": "10/3",
-        "total": 21,
-        "race_time": "15:36",
-        "race_meeting": "Exeter",
-        "res": "PLACE",
-        "pos": 2,
-        "stake": 0.22,
-        "returned": 0.0
-      },
-      {
         "horse": "Surpass And Shine",
         "odds": "3/1",
         "total": 25,
@@ -110,13 +99,13 @@
         "returned": 0.0
       },
       {
-        "horse": "Pallas Lord",
-        "odds": "11/2",
+        "horse": "Book Of Life",
+        "odds": "7/2",
         "total": 20,
         "race_time": "17:45",
         "race_meeting": "Newcastle",
         "res": "LOSE",
-        "pos": 7,
+        "pos": 4,
         "stake": 0.22,
         "returned": 0.0
       },
@@ -154,15 +143,15 @@
         "returned": 0.0
       },
       {
-        "horse": "Magna Gee Gee",
-        "odds": "4/1",
-        "total": 27,
+        "horse": "Polanco",
+        "odds": "3/1",
+        "total": 26,
         "race_time": "19:00",
         "race_meeting": "Dundalk",
-        "res": "NR",
-        "pos": null,
+        "res": "LOSE",
+        "pos": 5,
         "stake": 0.22,
-        "returned": 0.22
+        "returned": 0.0
       }
     ]
   },
@@ -8234,8 +8223,8 @@
           "profit": 0,
           "prof": -2.0,
           "total": 10,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 3
         },
         {
           "horse": "Rampage",
@@ -8263,8 +8252,8 @@
           "profit": 5,
           "prof": 2.0,
           "total": 19,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 12
         },
         {
           "horse": "Polanco",
@@ -8292,8 +8281,8 @@
           "profit": 0,
           "prof": 0.0,
           "total": 26,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 5
         },
         {
           "horse": "God Knows",
@@ -8321,8 +8310,8 @@
           "profit": 0,
           "prof": -4.0,
           "total": 9,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 11
         },
         {
           "horse": "Vibrato",
@@ -8350,8 +8339,8 @@
           "profit": 5,
           "prof": 8.0,
           "total": 15,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 8
         },
         {
           "horse": "Profit Surge",
@@ -8379,8 +8368,8 @@
           "profit": 0,
           "prof": -7.0,
           "total": 3,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 6
         },
         {
           "horse": "Micasso",
@@ -8408,8 +8397,8 @@
           "profit": 0,
           "prof": -3.0,
           "total": 15,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 9
         },
         {
           "horse": "Jenny Spider",
@@ -8437,8 +8426,8 @@
           "profit": 0,
           "prof": -4.0,
           "total": 12,
-          "res": null,
-          "pos": 0
+          "res": "WIN",
+          "pos": 1
         },
         {
           "horse": "Spiritofthedawn",
@@ -8466,8 +8455,8 @@
           "profit": 0,
           "prof": -2.0,
           "total": 7,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 2
         },
         {
           "horse": "Trovao Dourado",
@@ -8495,8 +8484,8 @@
           "profit": 0,
           "prof": -10.0,
           "total": 1,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 7
         },
         {
           "horse": "Princess Chloe",
@@ -8524,8 +8513,8 @@
           "profit": 0,
           "prof": -20.0,
           "total": 6,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 10
         },
         {
           "horse": "Whistling Jamesie",
@@ -8553,8 +8542,8 @@
           "profit": 5,
           "prof": 2.0,
           "total": 14,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 4
         },
         {
           "horse": "Auguste Gusteau",
@@ -8582,8 +8571,8 @@
           "profit": 0,
           "prof": -3.0,
           "total": 3,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 13
         }
       ]
     },
