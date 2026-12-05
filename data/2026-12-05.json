@@ -1,6 +1,6 @@
 {
   "date": "2026-12-05",
-  "generated": "2026-12-05T13:31:40+00:00",
+  "generated": "2026-12-05T14:01:27+00:00",
   "max": 55,
   "money": {
     "bank_start": 2.53,
@@ -27,8 +27,8 @@
         "total": 24,
         "race_time": "13:50",
         "race_meeting": "Chepstow",
-        "res": "PENDING",
-        "pos": 0,
+        "res": "PLACE",
+        "pos": 3,
         "stake": 0.13,
         "returned": 0.0
       },
@@ -4500,8 +4500,8 @@
           "profit": 5,
           "prof": 1.6,
           "total": 17,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 2
         },
         {
           "horse": "Blue Las",
@@ -4529,7 +4529,7 @@
           "profit": 0,
           "prof": -11.5,
           "total": 14,
-          "res": null,
+          "res": "LOSE",
           "pos": 0
         },
         {
@@ -4558,7 +4558,7 @@
           "profit": 0,
           "prof": -9.3,
           "total": 25,
-          "res": null,
+          "res": "LOSE",
           "pos": 0
         },
         {
@@ -4587,8 +4587,8 @@
           "profit": 0,
           "prof": -18.0,
           "total": 15,
-          "res": null,
-          "pos": 0
+          "res": "WIN",
+          "pos": 1
         },
         {
           "horse": "Jubilee Express",
@@ -4616,7 +4616,7 @@
           "profit": 0,
           "prof": -4.0,
           "total": 21,
-          "res": null,
+          "res": "LOSE",
           "pos": 0
         },
         {
@@ -4645,8 +4645,8 @@
           "profit": 0,
           "prof": -0.5,
           "total": 10,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 4
         },
         {
           "horse": "Bective Abbey",
@@ -4674,8 +4674,8 @@
           "profit": 5,
           "prof": 0.3,
           "total": 24,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 3
         },
         {
           "horse": "Kelce",
@@ -4703,8 +4703,8 @@
           "profit": 0,
           "prof": -11.5,
           "total": 8,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 5
         }
       ]
     },
