@@ -1,6 +1,6 @@
 {
   "date": "2026-12-05",
-  "generated": "2026-12-05T16:31:36+00:00",
+  "generated": "2026-12-05T17:31:26+00:00",
   "max": 55,
   "money": {
     "bank_start": 2.53,
@@ -126,8 +126,8 @@
         "total": 40,
         "race_time": "17:20",
         "race_meeting": "Newcastle",
-        "res": "PENDING",
-        "pos": 0,
+        "res": "PLACE",
+        "pos": 2,
         "stake": 0.13,
         "returned": 0.0
       },
@@ -10350,8 +10350,8 @@
           "profit": 0,
           "prof": -13.9,
           "total": 25,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 6
         },
         {
           "horse": "Kinetic Force",
@@ -10379,8 +10379,8 @@
           "profit": 5,
           "prof": 22.5,
           "total": 40,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 2
         },
         {
           "horse": "The Caltonian",
@@ -10408,8 +10408,8 @@
           "profit": 5,
           "prof": 5.0,
           "total": 24,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 4
         },
         {
           "horse": "Marching Mac",
@@ -10437,8 +10437,8 @@
           "profit": 0,
           "prof": -5.0,
           "total": 9,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 9
         },
         {
           "horse": "Ancient State",
@@ -10466,8 +10466,8 @@
           "profit": 5,
           "prof": 2.0,
           "total": 20,
-          "res": null,
-          "pos": 0
+          "res": "WIN",
+          "pos": 1
         },
         {
           "horse": "Tatterstall",
@@ -10495,8 +10495,8 @@
           "profit": 5,
           "prof": 8.0,
           "total": 20,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 5
         },
         {
           "horse": "Starmade",
@@ -10524,8 +10524,8 @@
           "profit": 5,
           "prof": 0.5,
           "total": 28,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 3
         },
         {
           "horse": "Rikki Tiki Tavi",
@@ -10553,8 +10553,8 @@
           "profit": 0,
           "prof": -6.0,
           "total": 10,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 8
         },
         {
           "horse": "Gaeli",
@@ -10582,8 +10582,8 @@
           "profit": 5,
           "prof": 8.5,
           "total": 15,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 7
         }
       ]
     },
