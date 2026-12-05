@@ -1,6 +1,6 @@
 {
   "date": "2026-12-05",
-  "generated": "2026-12-05T14:01:27+00:00",
+  "generated": "2026-12-05T14:31:38+00:00",
   "max": 55,
   "money": {
     "bank_start": 2.53,
@@ -38,8 +38,8 @@
         "total": 24,
         "race_time": "13:55",
         "race_meeting": "Navan",
-        "res": "PENDING",
-        "pos": 0,
+        "res": "LOSE",
+        "pos": 11,
         "stake": 0.13,
         "returned": 0.0
       },
@@ -4745,8 +4745,8 @@
           "profit": 0,
           "prof": -5.5,
           "total": 11,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 14
         },
         {
           "horse": "Showurappreciation",
@@ -4774,8 +4774,8 @@
           "profit": 0,
           "prof": -1.0,
           "total": 11,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 15
         },
         {
           "horse": "Oscars Brother",
@@ -4803,7 +4803,7 @@
           "profit": 5,
           "prof": 11.0,
           "total": 21,
-          "res": null,
+          "res": "LOSE",
           "pos": 0
         },
         {
@@ -4832,8 +4832,8 @@
           "profit": 0,
           "prof": -37.4,
           "total": 17,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 13
         },
         {
           "horse": "World Of Fortunes",
@@ -4861,8 +4861,8 @@
           "profit": 0,
           "prof": 0.0,
           "total": 3,
-          "res": null,
-          "pos": 0
+          "res": "WIN",
+          "pos": 1
         },
         {
           "horse": "Paddy's Milestone",
@@ -4890,8 +4890,8 @@
           "profit": 5,
           "prof": 32.0,
           "total": 24,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 11
         },
         {
           "horse": "Will The Wise",
@@ -4919,7 +4919,7 @@
           "profit": 0,
           "prof": -11.4,
           "total": 8,
-          "res": null,
+          "res": "LOSE",
           "pos": 0
         },
         {
@@ -4948,7 +4948,7 @@
           "profit": 0,
           "prof": -37.4,
           "total": 10,
-          "res": null,
+          "res": "LOSE",
           "pos": 0
         },
         {
@@ -4977,8 +4977,8 @@
           "profit": 0,
           "prof": -2.5,
           "total": 2,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 7
         },
         {
           "horse": "I Love My Baie",
@@ -5006,8 +5006,8 @@
           "profit": 5,
           "prof": 32.0,
           "total": 13,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 2
         },
         {
           "horse": "The Lovely Man",
@@ -5035,8 +5035,8 @@
           "profit": 0,
           "prof": -11.4,
           "total": 10,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 12
         },
         {
           "horse": "Harpy Eagle",
@@ -5064,8 +5064,8 @@
           "profit": 0,
           "prof": -3.0,
           "total": 2,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 16
         },
         {
           "horse": "Koori Star",
@@ -5093,8 +5093,8 @@
           "profit": 0,
           "prof": -5.0,
           "total": 4,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 5
         },
         {
           "horse": "Hi Ho Idaho",
@@ -5122,8 +5122,8 @@
           "profit": 5,
           "prof": 7.0,
           "total": 11,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 6
         },
         {
           "horse": "My Trump Card",
@@ -5151,8 +5151,8 @@
           "profit": 0,
           "prof": -20.0,
           "total": 5,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 4
         },
         {
           "horse": "Ayiko",
@@ -5180,8 +5180,8 @@
           "profit": 5,
           "prof": 32.0,
           "total": 8,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 9
         },
         {
           "horse": "Kashchei",
@@ -5209,8 +5209,8 @@
           "profit": 5,
           "prof": 7.0,
           "total": 8,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 8
         },
         {
           "horse": "Beckett Rock",
@@ -5238,8 +5238,8 @@
           "profit": 0,
           "prof": -20.6,
           "total": 7,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 10
         },
         {
           "horse": "Agameoftwohalves",
@@ -5267,8 +5267,8 @@
           "profit": 0,
           "prof": -37.4,
           "total": 9,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 3
         }
       ]
     },
