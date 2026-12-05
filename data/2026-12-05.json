@@ -1,6 +1,6 @@
 {
   "date": "2026-12-05",
-  "generated": "2026-12-05T19:01:32+00:00",
+  "generated": "2026-12-05T19:31:29+00:00",
   "max": 55,
   "money": {
     "bank_start": 2.53,
@@ -11435,8 +11435,8 @@
           "profit": 0,
           "prof": 0.0,
           "total": 17,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 7
         },
         {
           "horse": "Tasever",
@@ -11464,8 +11464,8 @@
           "profit": 0,
           "prof": -5.8,
           "total": 17,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 2
         },
         {
           "horse": "King Of War",
@@ -11493,8 +11493,8 @@
           "profit": 0,
           "prof": -5.0,
           "total": 7,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 8
         },
         {
           "horse": "Victory Sound",
@@ -11522,8 +11522,8 @@
           "profit": 0,
           "prof": 0.0,
           "total": 26,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 5
         },
         {
           "horse": "Asian Journey",
@@ -11551,8 +11551,8 @@
           "profit": 5,
           "prof": 23.0,
           "total": 29,
-          "res": null,
-          "pos": 0
+          "res": "WIN",
+          "pos": 1
         },
         {
           "horse": "South Kensington",
@@ -11580,8 +11580,8 @@
           "profit": 5,
           "prof": 2.0,
           "total": 16,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 4
         },
         {
           "horse": "Abu Royal",
@@ -11609,8 +11609,8 @@
           "profit": 0,
           "prof": -2.0,
           "total": 4,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 6
         },
         {
           "horse": "Wish This",
@@ -11638,8 +11638,8 @@
           "profit": 0,
           "prof": -8.0,
           "total": 15,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 3
         }
       ]
     }
