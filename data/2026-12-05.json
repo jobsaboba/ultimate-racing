@@ -1,6 +1,6 @@
 {
   "date": "2026-12-05",
-  "generated": "2026-12-05T14:31:38+00:00",
+  "generated": "2026-12-05T15:01:27+00:00",
   "max": 55,
   "money": {
     "bank_start": 2.53,
@@ -49,8 +49,8 @@
         "total": 31,
         "race_time": "14:40",
         "race_meeting": "Aintree",
-        "res": "PENDING",
-        "pos": 0,
+        "res": "LOSE",
+        "pos": 8,
         "stake": 0.13,
         "returned": 0.0
       },
@@ -5309,8 +5309,8 @@
           "profit": 0,
           "prof": -6.0,
           "total": 15,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 14
         },
         {
           "horse": "Wingmen",
@@ -5338,8 +5338,8 @@
           "profit": 0,
           "prof": -37.4,
           "total": 30,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 2
         },
         {
           "horse": "Thedevilscoachman",
@@ -5367,8 +5367,8 @@
           "profit": 5,
           "prof": 2.0,
           "total": 21,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 4
         },
         {
           "horse": "Jacob's Ladder",
@@ -5396,8 +5396,8 @@
           "profit": 0,
           "prof": -37.4,
           "total": 18,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 5
         },
         {
           "horse": "Sa Fureur",
@@ -5425,8 +5425,8 @@
           "profit": 0,
           "prof": -37.4,
           "total": 17,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 6
         },
         {
           "horse": "O'Toole",
@@ -5454,8 +5454,8 @@
           "profit": 5,
           "prof": 32.0,
           "total": 10,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 7
         },
         {
           "horse": "Senior Chief",
@@ -5483,8 +5483,8 @@
           "profit": 0,
           "prof": -20.6,
           "total": 12,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 10
         },
         {
           "horse": "Da Capo Glory",
@@ -5512,8 +5512,8 @@
           "profit": 0,
           "prof": -1.0,
           "total": 2,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 8
         },
         {
           "horse": "Shuffle The Deck",
@@ -5541,8 +5541,8 @@
           "profit": 0,
           "prof": -4.0,
           "total": 13,
-          "res": null,
-          "pos": 0
+          "res": "WIN",
+          "pos": 1
         },
         {
           "horse": "Croke Park",
@@ -5570,8 +5570,8 @@
           "profit": 0,
           "prof": -37.4,
           "total": 10,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 13
         },
         {
           "horse": "Sportinthepark",
@@ -5599,8 +5599,8 @@
           "profit": 5,
           "prof": 2.0,
           "total": 13,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 11
         },
         {
           "horse": "Release The Beast",
@@ -5628,8 +5628,8 @@
           "profit": 0,
           "prof": -2.5,
           "total": 6,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 3
         },
         {
           "horse": "The Busy Fool",
@@ -5657,8 +5657,8 @@
           "profit": 0,
           "prof": -19.0,
           "total": 4,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 12
         },
         {
           "horse": "Raglan Road",
@@ -5686,8 +5686,8 @@
           "profit": 0,
           "prof": -20.6,
           "total": 5,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 9
         }
       ]
     },
@@ -5728,8 +5728,8 @@
           "profit": 5,
           "prof": 29.1,
           "total": 31,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 8
         },
         {
           "horse": "Gaboriot",
@@ -5757,8 +5757,8 @@
           "profit": 0,
           "prof": -14.5,
           "total": 13,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 4
         },
         {
           "horse": "Classic Maestro",
@@ -5786,8 +5786,8 @@
           "profit": 5,
           "prof": 19.5,
           "total": 16,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 10
         },
         {
           "horse": "Mahons Glory",
@@ -5815,8 +5815,8 @@
           "profit": 5,
           "prof": 26.3,
           "total": 22,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 2
         },
         {
           "horse": "Queensbury Boy",
@@ -5844,8 +5844,8 @@
           "profit": 0,
           "prof": -5.0,
           "total": 28,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 6
         },
         {
           "horse": "Hercule Du Seuil",
@@ -5873,8 +5873,8 @@
           "profit": 0,
           "prof": -11.5,
           "total": 6,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 7
         },
         {
           "horse": "Fugitif",
@@ -5902,8 +5902,8 @@
           "profit": 0,
           "prof": -3.0,
           "total": 11,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 9
         },
         {
           "horse": "Johnnywho",
@@ -5931,8 +5931,8 @@
           "profit": 5,
           "prof": 10.5,
           "total": 19,
-          "res": null,
-          "pos": 0
+          "res": "WIN",
+          "pos": 1
         },
         {
           "horse": "Bleu D'enfer",
@@ -5960,8 +5960,8 @@
           "profit": 0,
           "prof": -12.0,
           "total": 2,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 5
         },
         {
           "horse": "Southoftheborder",
@@ -5989,8 +5989,8 @@
           "profit": 0,
           "prof": -3.5,
           "total": 5,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 11
         },
         {
           "horse": "Soldante",
@@ -6018,7 +6018,7 @@
           "profit": 0,
           "prof": -9.0,
           "total": 4,
-          "res": null,
+          "res": "LOSE",
           "pos": 0
         },
         {
@@ -6047,8 +6047,8 @@
           "profit": 5,
           "prof": 0.3,
           "total": 26,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 3
         },
         {
           "horse": "Moon D'orange",
@@ -6076,8 +6076,8 @@
           "profit": 0,
           "prof": -16.0,
           "total": 7,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 12
         }
       ]
     },
