@@ -1,14 +1,14 @@
 {
   "date": "2026-12-05",
-  "generated": "2026-12-05T18:31:30+00:00",
+  "generated": "2026-12-05T19:01:32+00:00",
   "max": 55,
   "money": {
     "bank_start": 2.53,
     "rung": 5,
-    "staked": 1.69,
+    "staked": 1.56,
     "returned": 1.16,
-    "bank_after": 2.0,
-    "skipped": 19,
+    "bank_after": 2.13,
+    "skipped": 20,
     "bets": [
       {
         "horse": "Our Guide",
@@ -16,17 +16,6 @@
         "total": 34,
         "race_time": "13:10",
         "race_meeting": "Sandown",
-        "res": "PLACE",
-        "pos": 3,
-        "stake": 0.13,
-        "returned": 0.0
-      },
-      {
-        "horse": "Bective Abbey",
-        "odds": "11/2",
-        "total": 24,
-        "race_time": "13:50",
-        "race_meeting": "Chepstow",
         "res": "PLACE",
         "pos": 3,
         "stake": 0.13,
@@ -77,24 +66,24 @@
         "returned": 0.0
       },
       {
-        "horse": "Unwrappit",
-        "odds": "3/1",
-        "total": 17,
+        "horse": "That Guy",
+        "odds": "7/1",
+        "total": 21,
         "race_time": "15:10",
         "race_meeting": "Wetherby",
-        "res": "PLACE",
-        "pos": 3,
+        "res": "LOSE",
+        "pos": 7,
         "stake": 0.13,
         "returned": 0.0
       },
       {
-        "horse": "Lexington Flyer",
-        "odds": "11/2",
-        "total": 22,
+        "horse": "Uncle Cc",
+        "odds": "10/3",
+        "total": 25,
         "race_time": "15:27",
         "race_meeting": "Chepstow",
-        "res": "LOSE",
-        "pos": 4,
+        "res": "PLACE",
+        "pos": 2,
         "stake": 0.13,
         "returned": 0.0
       },
@@ -11201,8 +11190,8 @@
           "profit": 5,
           "prof": 22.5,
           "total": 23,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 5
         },
         {
           "horse": "Tomorrow Day",
@@ -11230,8 +11219,8 @@
           "profit": 0,
           "prof": 0.0,
           "total": 33,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 3
         },
         {
           "horse": "Starliner",
@@ -11259,8 +11248,8 @@
           "profit": 5,
           "prof": 5.0,
           "total": 28,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 7
         },
         {
           "horse": "Profit Street",
@@ -11288,8 +11277,8 @@
           "profit": 0,
           "prof": -11.0,
           "total": 17,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 6
         },
         {
           "horse": "Ana Emaraaty",
@@ -11317,8 +11306,8 @@
           "profit": 0,
           "prof": -19.0,
           "total": 18,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 8
         },
         {
           "horse": "Lessay",
@@ -11346,8 +11335,8 @@
           "profit": 0,
           "prof": -5.8,
           "total": 18,
-          "res": null,
-          "pos": 0
+          "res": "WIN",
+          "pos": 1
         },
         {
           "horse": "Pit Boss",
@@ -11375,8 +11364,8 @@
           "profit": 0,
           "prof": -11.0,
           "total": 7,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 2
         },
         {
           "horse": "Coulsty Exchange",
@@ -11404,8 +11393,8 @@
           "profit": 0,
           "prof": -12.0,
           "total": 8,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 4
         }
       ]
     },
