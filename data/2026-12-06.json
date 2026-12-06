@@ -1,6 +1,6 @@
 {
   "date": "2026-12-06",
-  "generated": "2026-12-06T06:02:06+00:00",
+  "generated": "2026-12-06T13:01:20+00:00",
   "max": 55,
   "money": {
     "bank_start": 2.13,
@@ -120,8 +120,8 @@
           "profit": 5,
           "prof": 22.5,
           "total": 35,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 2
         },
         {
           "horse": "Middle Please",
@@ -149,8 +149,8 @@
           "profit": 5,
           "prof": 36.0,
           "total": 7,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 6
         },
         {
           "horse": "Close House",
@@ -178,7 +178,7 @@
           "profit": 5,
           "prof": 10.0,
           "total": 12,
-          "res": null,
+          "res": "LOSE",
           "pos": 0
         },
         {
@@ -207,8 +207,8 @@
           "profit": 5,
           "prof": 3.0,
           "total": 20,
-          "res": null,
-          "pos": 0
+          "res": "WIN",
+          "pos": 1
         },
         {
           "horse": "Dotinthedistance",
@@ -236,7 +236,7 @@
           "profit": 0,
           "prof": 0.0,
           "total": 5,
-          "res": null,
+          "res": "LOSE",
           "pos": 0
         },
         {
@@ -265,8 +265,8 @@
           "profit": 5,
           "prof": 17.0,
           "total": 6,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 5
         },
         {
           "horse": "Camden Bard",
@@ -294,8 +294,8 @@
           "profit": 5,
           "prof": 36.0,
           "total": 13,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 3
         },
         {
           "horse": "Step Inside Love",
@@ -323,8 +323,8 @@
           "profit": 0,
           "prof": -1.0,
           "total": 3,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 9
         },
         {
           "horse": "Koa Beau",
@@ -352,8 +352,8 @@
           "profit": 0,
           "prof": -9.0,
           "total": 3,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 8
         },
         {
           "horse": "Laser Des Mottes",
@@ -381,8 +381,8 @@
           "profit": 0,
           "prof": -4.0,
           "total": 1,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 11
         },
         {
           "horse": "Vienna Blue",
@@ -410,8 +410,8 @@
           "profit": 0,
           "prof": 0.0,
           "total": 1,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 10
         },
         {
           "horse": "Onyerbike",
@@ -439,8 +439,8 @@
           "profit": 5,
           "prof": 36.0,
           "total": 7,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 4
         },
         {
           "horse": "Cool Off",
@@ -468,8 +468,8 @@
           "profit": 0,
           "prof": -7.0,
           "total": 7,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 7
         },
         {
           "horse": "Bondi Road",
@@ -497,7 +497,7 @@
           "profit": 0,
           "prof": 0.0,
           "total": 2,
-          "res": null,
+          "res": "LOSE",
           "pos": 0
         }
       ]
@@ -509,7 +509,7 @@
       "class": "",
       "distance": "2m 1f 75y",
       "going": "Yielding to soft-yielding in places",
-      "n": 23,
+      "n": 20,
       "top_horse": "Bon Bon Fizz",
       "top_total": 33,
       "runners": [
@@ -539,8 +539,8 @@
           "profit": 0,
           "prof": 0.0,
           "total": 12,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 3
         },
         {
           "horse": "Bon Bon Fizz",
@@ -568,8 +568,8 @@
           "profit": 0,
           "prof": -40.9,
           "total": 33,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 2
         },
         {
           "horse": "Well Eliot",
@@ -597,8 +597,8 @@
           "profit": 5,
           "prof": 4.2,
           "total": 7,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 12
         },
         {
           "horse": "Racing Royalty",
@@ -626,8 +626,8 @@
           "profit": 0,
           "prof": -4.0,
           "total": 2,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 7
         },
         {
           "horse": "Coral Sunset",
@@ -655,8 +655,8 @@
           "profit": 0,
           "prof": -25.6,
           "total": 19,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 8
         },
         {
           "horse": "Watty Dobbin",
@@ -684,8 +684,8 @@
           "profit": 5,
           "prof": 4.2,
           "total": 8,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 19
         },
         {
           "horse": "Tarasorder",
@@ -713,8 +713,8 @@
           "profit": 0,
           "prof": 0.0,
           "total": 2,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 10
         },
         {
           "horse": "Carey's Road",
@@ -742,8 +742,8 @@
           "profit": 0,
           "prof": -1.0,
           "total": 6,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 4
         },
         {
           "horse": "She'stakingchances",
@@ -771,8 +771,8 @@
           "profit": 0,
           "prof": -1.0,
           "total": 2,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 20
         },
         {
           "horse": "Moonquake",
@@ -800,8 +800,8 @@
           "profit": 0,
           "prof": -2.0,
           "total": 4,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 6
         },
         {
           "horse": "Elusive Legend",
@@ -829,8 +829,8 @@
           "profit": 0,
           "prof": -1.0,
           "total": 3,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 5
         },
         {
           "horse": "Midnight Reign",
@@ -858,8 +858,8 @@
           "profit": 0,
           "prof": -9.5,
           "total": 9,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 14
         },
         {
           "horse": "Sumdreamer",
@@ -887,8 +887,8 @@
           "profit": 5,
           "prof": 1.0,
           "total": 7,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 17
         },
         {
           "horse": "Ballydawley",
@@ -916,8 +916,8 @@
           "profit": 0,
           "prof": -6.0,
           "total": 2,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 15
         },
         {
           "horse": "Straight Bourbon",
@@ -945,8 +945,8 @@
           "profit": 0,
           "prof": -2.0,
           "total": 2,
-          "res": null,
-          "pos": 0
+          "res": "WIN",
+          "pos": 1
         },
         {
           "horse": "Raging Raptor",
@@ -974,8 +974,8 @@
           "profit": 0,
           "prof": -9.5,
           "total": 4,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 13
         },
         {
           "horse": "Ocean Warrior",
@@ -1003,66 +1003,8 @@
           "profit": 5,
           "prof": 23.0,
           "total": 8,
-          "res": null,
-          "pos": 0
-        },
-        {
-          "horse": "Clounanna",
-          "cloth": 18,
-          "odds": "20/1",
-          "tf": 3,
-          "rp": 0,
-          "rpr": null,
-          "fav_rank": null,
-          "fav": 0,
-          "cd": 0,
-          "cd_kind": "",
-          "jk": 0,
-          "jkw": [
-            1,
-            1
-          ],
-          "tr": 0,
-          "trw": [
-            1,
-            1
-          ],
-          "tct": 0,
-          "tcj": 0,
-          "profit": 5,
-          "prof": 10.0,
-          "total": 8,
-          "res": null,
-          "pos": 0
-        },
-        {
-          "horse": "Kheops Succes",
-          "cloth": 19,
-          "odds": "20/1",
-          "tf": 3,
-          "rp": 0,
-          "rpr": null,
-          "fav_rank": null,
-          "fav": 0,
-          "cd": 0,
-          "cd_kind": "",
-          "jk": 0,
-          "jkw": [
-            0,
-            0
-          ],
-          "tr": 0,
-          "trw": [
-            0,
-            0
-          ],
-          "tct": 0,
-          "tcj": 0,
-          "profit": 0,
-          "prof": -6.0,
-          "total": 3,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 9
         },
         {
           "horse": "Miracle Mile",
@@ -1090,8 +1032,8 @@
           "profit": 0,
           "prof": -21.0,
           "total": 2,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 18
         },
         {
           "horse": "Breac In The Box",
@@ -1119,37 +1061,8 @@
           "profit": 0,
           "prof": -1.0,
           "total": 2,
-          "res": null,
-          "pos": 0
-        },
-        {
-          "horse": "Onlyonecece",
-          "cloth": 22,
-          "odds": "50/1",
-          "tf": 2,
-          "rp": 0,
-          "rpr": null,
-          "fav_rank": null,
-          "fav": 0,
-          "cd": 0,
-          "cd_kind": "",
-          "jk": 0,
-          "jkw": [
-            0,
-            0
-          ],
-          "tr": 0,
-          "trw": [
-            1,
-            1
-          ],
-          "tct": 0,
-          "tcj": 0,
-          "profit": 5,
-          "prof": 1.0,
-          "total": 7,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 11
         },
         {
           "horse": "Berkshire Echo",
@@ -1177,8 +1090,8 @@
           "profit": 0,
           "prof": -4.0,
           "total": 4,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 16
         }
       ]
     },
@@ -1189,7 +1102,7 @@
       "class": "4",
       "distance": "2m 4f 189y",
       "going": "Good to soft-good in places (prec inspection 8am)",
-      "n": 11,
+      "n": 10,
       "top_horse": "Divine Diva",
       "top_total": 42,
       "runners": [
@@ -1219,8 +1132,8 @@
           "profit": 5,
           "prof": 25.1,
           "total": 42,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 3
         },
         {
           "horse": "Clovelly Charm",
@@ -1248,8 +1161,8 @@
           "profit": 5,
           "prof": 8.0,
           "total": 17,
-          "res": null,
-          "pos": 0
+          "res": "WIN",
+          "pos": 1
         },
         {
           "horse": "Guts And Glory",
@@ -1277,8 +1190,8 @@
           "profit": 0,
           "prof": -9.0,
           "total": 6,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 4
         },
         {
           "horse": "Double Annie",
@@ -1306,8 +1219,8 @@
           "profit": 5,
           "prof": 36.0,
           "total": 17,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 5
         },
         {
           "horse": "Ellistrin Jarla",
@@ -1335,36 +1248,7 @@
           "profit": 0,
           "prof": -3.0,
           "total": 1,
-          "res": null,
-          "pos": 0
-        },
-        {
-          "horse": "Loveatfirstglance",
-          "cloth": 6,
-          "odds": "13/2",
-          "tf": 3,
-          "rp": 0,
-          "rpr": null,
-          "fav_rank": 4,
-          "fav": 3,
-          "cd": 0,
-          "cd_kind": "",
-          "jk": 0,
-          "jkw": [
-            0,
-            0
-          ],
-          "tr": 0,
-          "trw": [
-            0,
-            1
-          ],
-          "tct": 0,
-          "tcj": 0,
-          "profit": 0,
-          "prof": 0.0,
-          "total": 6,
-          "res": null,
+          "res": "LOSE",
           "pos": 0
         },
         {
@@ -1393,8 +1277,8 @@
           "profit": 0,
           "prof": -4.0,
           "total": 7,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 2
         },
         {
           "horse": "Lady Bamburgh",
@@ -1422,8 +1306,8 @@
           "profit": 0,
           "prof": 0.0,
           "total": 6,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 7
         },
         {
           "horse": "Lady O'larkin",
@@ -1451,8 +1335,8 @@
           "profit": 0,
           "prof": 0.0,
           "total": 2,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 8
         },
         {
           "horse": "No Airs Or Graces",
@@ -1480,8 +1364,8 @@
           "profit": 0,
           "prof": -14.5,
           "total": 3,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 6
         },
         {
           "horse": "Nufinbutdatruth",
@@ -1509,7 +1393,7 @@
           "profit": 0,
           "prof": 0.0,
           "total": 1,
-          "res": null,
+          "res": "LOSE",
           "pos": 0
         }
       ]
@@ -1551,8 +1435,8 @@
           "profit": 5,
           "prof": 10.0,
           "total": 40,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 2
         },
         {
           "horse": "Coconut Man",
@@ -1580,8 +1464,8 @@
           "profit": 5,
           "prof": 25.1,
           "total": 33,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 7
         },
         {
           "horse": "Arc Zoosve",
@@ -1609,8 +1493,8 @@
           "profit": 0,
           "prof": -4.0,
           "total": 4,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 4
         },
         {
           "horse": "The Mad Poet",
@@ -1638,8 +1522,8 @@
           "profit": 5,
           "prof": 25.1,
           "total": 17,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 8
         },
         {
           "horse": "Potters Angeltiers",
@@ -1667,8 +1551,8 @@
           "profit": 0,
           "prof": -3.0,
           "total": 11,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 5
         },
         {
           "horse": "Moments Away",
@@ -1696,8 +1580,8 @@
           "profit": 0,
           "prof": -4.0,
           "total": 17,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 3
         },
         {
           "horse": "Mister Realistic",
@@ -1725,8 +1609,8 @@
           "profit": 0,
           "prof": -2.0,
           "total": 3,
-          "res": null,
-          "pos": 0
+          "res": "WIN",
+          "pos": 1
         },
         {
           "horse": "Stagge Hyll",
@@ -1754,8 +1638,8 @@
           "profit": 5,
           "prof": 11.5,
           "total": 9,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 6
         },
         {
           "horse": "Egor Flight",
@@ -1783,8 +1667,8 @@
           "profit": 0,
           "prof": -4.0,
           "total": 2,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 9
         }
       ]
     },
@@ -1795,7 +1679,7 @@
       "class": "",
       "distance": "2m 1f 75y",
       "going": "Yielding to soft-yielding in places",
-      "n": 23,
+      "n": 20,
       "top_horse": "The Wager",
       "top_total": 29,
       "runners": [
@@ -2264,35 +2148,6 @@
           "pos": 0
         },
         {
-          "horse": "Two Tall",
-          "cloth": 17,
-          "odds": "25/1",
-          "tf": 2,
-          "rp": 0,
-          "rpr": null,
-          "fav_rank": null,
-          "fav": 0,
-          "cd": 0,
-          "cd_kind": "",
-          "jk": 0,
-          "jkw": [
-            0,
-            0
-          ],
-          "tr": 0,
-          "trw": [
-            0,
-            0
-          ],
-          "tct": 0,
-          "tcj": 0,
-          "profit": 0,
-          "prof": -6.0,
-          "total": 2,
-          "res": null,
-          "pos": 0
-        },
-        {
           "horse": "Wungudi",
           "cloth": 18,
           "odds": "33/1",
@@ -2354,64 +2209,6 @@
           "horse": "Mineola Farloe",
           "cloth": 20,
           "odds": "50/1",
-          "tf": 2,
-          "rp": 0,
-          "rpr": null,
-          "fav_rank": null,
-          "fav": 0,
-          "cd": 0,
-          "cd_kind": "",
-          "jk": 0,
-          "jkw": [
-            0,
-            0
-          ],
-          "tr": 0,
-          "trw": [
-            0,
-            0
-          ],
-          "tct": 0,
-          "tcj": 0,
-          "profit": 0,
-          "prof": -1.0,
-          "total": 2,
-          "res": null,
-          "pos": 0
-        },
-        {
-          "horse": "Toor Beag",
-          "cloth": 21,
-          "odds": "66/1",
-          "tf": 2,
-          "rp": 0,
-          "rpr": null,
-          "fav_rank": null,
-          "fav": 0,
-          "cd": 0,
-          "cd_kind": "",
-          "jk": 0,
-          "jkw": [
-            0,
-            0
-          ],
-          "tr": 0,
-          "trw": [
-            0,
-            0
-          ],
-          "tct": 0,
-          "tcj": 0,
-          "profit": 0,
-          "prof": -3.0,
-          "total": 2,
-          "res": null,
-          "pos": 0
-        },
-        {
-          "horse": "Builtforglory",
-          "cloth": 22,
-          "odds": "66/1",
           "tf": 2,
           "rp": 0,
           "rpr": null,
@@ -2952,9 +2749,9 @@
       "class": "4",
       "distance": "1m 7f 171y",
       "going": "Good-good to soft in places",
-      "n": 16,
+      "n": 15,
       "top_horse": "Forthfactor",
-      "top_total": 45,
+      "top_total": 46,
       "runners": [
         {
           "horse": "Forthfactor",
@@ -2978,10 +2775,10 @@
             17
           ],
           "tct": 3,
-          "tcj": 4,
+          "tcj": 5,
           "profit": 5,
           "prof": 25.1,
-          "total": 45,
+          "total": 46,
           "res": null,
           "pos": 0
         },
@@ -3007,39 +2804,10 @@
             2
           ],
           "tct": 4,
-          "tcj": 3,
+          "tcj": 4,
           "profit": 0,
           "prof": -18.0,
-          "total": 8,
-          "res": null,
-          "pos": 0
-        },
-        {
-          "horse": "Emerald Quest",
-          "cloth": 3,
-          "odds": "10/1",
-          "tf": 3,
-          "rp": 3,
-          "rpr": 121,
-          "fav_rank": 4,
-          "fav": 3,
-          "cd": 10,
-          "cd_kind": "cd",
-          "jk": 0,
-          "jkw": [
-            1,
-            2
-          ],
-          "tr": 0,
-          "trw": [
-            2,
-            2
-          ],
-          "tct": 0,
-          "tcj": 5,
-          "profit": 0,
-          "prof": -14.5,
-          "total": 24,
+          "total": 9,
           "res": null,
           "pos": 0
         },
@@ -3065,10 +2833,10 @@
             2
           ],
           "tct": 0,
-          "tcj": 2,
+          "tcj": 3,
           "profit": 0,
           "prof": -7.7,
-          "total": 22,
+          "total": 23,
           "res": null,
           "pos": 0
         },
@@ -3123,10 +2891,10 @@
             5
           ],
           "tct": 0,
-          "tcj": 1,
+          "tcj": 2,
           "profit": 5,
           "prof": 19.5,
-          "total": 16,
+          "total": 17,
           "res": null,
           "pos": 0
         },
@@ -3135,7 +2903,7 @@
           "cloth": 7,
           "odds": "4/1",
           "tf": 3,
-          "rp": 2,
+          "rp": 3,
           "rpr": 116,
           "fav_rank": 3,
           "fav": 5,
@@ -3155,7 +2923,7 @@
           "tcj": 0,
           "profit": 5,
           "prof": 32.5,
-          "total": 15,
+          "total": 16,
           "res": null,
           "pos": 0
         },
@@ -3164,7 +2932,7 @@
           "cloth": 8,
           "odds": "100/1",
           "tf": 2,
-          "rp": 0,
+          "rp": 1,
           "rpr": 98,
           "fav_rank": null,
           "fav": 0,
@@ -3184,7 +2952,7 @@
           "tcj": 0,
           "profit": 5,
           "prof": 13.8,
-          "total": 12,
+          "total": 13,
           "res": null,
           "pos": 0
         },
@@ -3193,7 +2961,7 @@
           "cloth": 9,
           "odds": "12/1",
           "tf": 3,
-          "rp": 1,
+          "rp": 2,
           "rpr": 100,
           "fav_rank": 5,
           "fav": 0,
@@ -3213,7 +2981,7 @@
           "tcj": 0,
           "profit": 0,
           "prof": -1.0,
-          "total": 7,
+          "total": 8,
           "res": null,
           "pos": 0
         },
@@ -3338,7 +3106,7 @@
           "cloth": 14,
           "odds": "33/1",
           "tf": 2,
-          "rp": 0,
+          "rp": 1,
           "rpr": 98,
           "fav_rank": null,
           "fav": 0,
@@ -3358,7 +3126,7 @@
           "tcj": 0,
           "profit": 0,
           "prof": -3.0,
-          "total": 2,
+          "total": 3,
           "res": null,
           "pos": 0
         },
@@ -3429,7 +3197,7 @@
       "class": "1",
       "distance": "3m 80y",
       "going": "Yielding to soft-yielding in places",
-      "n": 9,
+      "n": 8,
       "top_horse": "Emerald Enigma",
       "top_total": 32,
       "runners": [
@@ -3546,35 +3314,6 @@
           "profit": 0,
           "prof": -25.6,
           "total": 21,
-          "res": null,
-          "pos": 0
-        },
-        {
-          "horse": "Zambezi Moon",
-          "cloth": 5,
-          "odds": "20/1",
-          "tf": 2,
-          "rp": 0,
-          "rpr": null,
-          "fav_rank": null,
-          "fav": 0,
-          "cd": 3,
-          "cd_kind": "crs",
-          "jk": 0,
-          "jkw": [
-            2,
-            2
-          ],
-          "tr": 0,
-          "trw": [
-            0,
-            0
-          ],
-          "tct": 0,
-          "tcj": 0,
-          "profit": 0,
-          "prof": 0.0,
-          "total": 5,
           "res": null,
           "pos": 0
         },
@@ -4006,7 +3745,7 @@
       "class": "4",
       "distance": "2m 7f 129y",
       "going": "Good-good to soft in places",
-      "n": 11,
+      "n": 10,
       "top_horse": "Ignore The Door",
       "top_total": 25,
       "runners": [
@@ -4090,10 +3829,10 @@
             0
           ],
           "tct": 0,
-          "tcj": 3,
+          "tcj": 4,
           "profit": 0,
           "prof": -3.0,
-          "total": 19,
+          "total": 20,
           "res": null,
           "pos": 0
         },
@@ -4268,35 +4007,6 @@
           "profit": 0,
           "prof": -18.0,
           "total": 20,
-          "res": null,
-          "pos": 0
-        },
-        {
-          "horse": "Grand Teton",
-          "cloth": 10,
-          "odds": "16/1",
-          "tf": 4,
-          "rp": 0,
-          "rpr": null,
-          "fav_rank": null,
-          "fav": 0,
-          "cd": 0,
-          "cd_kind": "",
-          "jk": 0,
-          "jkw": [
-            1,
-            2
-          ],
-          "tr": 0,
-          "trw": [
-            1,
-            2
-          ],
-          "tct": 0,
-          "tcj": 4,
-          "profit": 0,
-          "prof": -7.7,
-          "total": 8,
           "res": null,
           "pos": 0
         },
@@ -4670,7 +4380,7 @@
       "class": "",
       "distance": "2m 4f",
       "going": "Yielding to soft-yielding in places",
-      "n": 27,
+      "n": 24,
       "top_horse": "Mystic Malina",
       "top_total": 21,
       "runners": [
@@ -5197,35 +4907,6 @@
           "pos": 0
         },
         {
-          "horse": "Airds Moss",
-          "cloth": 19,
-          "odds": "12/1",
-          "tf": 2,
-          "rp": 0,
-          "rpr": 111,
-          "fav_rank": null,
-          "fav": 0,
-          "cd": 0,
-          "cd_kind": "",
-          "jk": 0,
-          "jkw": [
-            1,
-            1
-          ],
-          "tr": 0,
-          "trw": [
-            1,
-            1
-          ],
-          "tct": 0,
-          "tcj": 0,
-          "profit": 5,
-          "prof": 1.0,
-          "total": 7,
-          "res": null,
-          "pos": 0
-        },
-        {
           "horse": "Galavanting George",
           "cloth": 20,
           "odds": "20/1",
@@ -5342,35 +5023,6 @@
           "pos": 0
         },
         {
-          "horse": "Sock It To Me",
-          "cloth": 24,
-          "odds": "12/1",
-          "tf": 2,
-          "rp": 0,
-          "rpr": null,
-          "fav_rank": null,
-          "fav": 0,
-          "cd": 0,
-          "cd_kind": "",
-          "jk": 0,
-          "jkw": [
-            0,
-            0
-          ],
-          "tr": 0,
-          "trw": [
-            0,
-            1
-          ],
-          "tct": 0,
-          "tcj": 0,
-          "profit": 0,
-          "prof": -21.0,
-          "total": 2,
-          "res": null,
-          "pos": 0
-        },
-        {
           "horse": "Ivybrook",
           "cloth": 25,
           "odds": "33/1",
@@ -5425,35 +5077,6 @@
           "profit": 0,
           "prof": -5.0,
           "total": 2,
-          "res": null,
-          "pos": 0
-        },
-        {
-          "horse": "Man Down",
-          "cloth": 27,
-          "odds": "66/1",
-          "tf": 2,
-          "rp": 0,
-          "rpr": null,
-          "fav_rank": null,
-          "fav": 0,
-          "cd": 0,
-          "cd_kind": "",
-          "jk": 0,
-          "jkw": [
-            0,
-            0
-          ],
-          "tr": 0,
-          "trw": [
-            1,
-            1
-          ],
-          "tct": 0,
-          "tcj": 0,
-          "profit": 5,
-          "prof": 1.0,
-          "total": 7,
           "res": null,
           "pos": 0
         }
@@ -6043,7 +5666,7 @@
       "class": "",
       "distance": "2m 4f",
       "going": "Yielding to soft-yielding in places",
-      "n": 27,
+      "n": 24,
       "top_horse": "Agent Tequila",
       "top_total": 18,
       "runners": [
@@ -6367,35 +5990,6 @@
           "pos": 0
         },
         {
-          "horse": "Chef's Kiss",
-          "cloth": 12,
-          "odds": "14/1",
-          "tf": 2,
-          "rp": 1,
-          "rpr": 105,
-          "fav_rank": null,
-          "fav": 0,
-          "cd": 0,
-          "cd_kind": "",
-          "jk": 0,
-          "jkw": [
-            1,
-            1
-          ],
-          "tr": 0,
-          "trw": [
-            0,
-            1
-          ],
-          "tct": 0,
-          "tcj": 0,
-          "profit": 0,
-          "prof": -21.0,
-          "total": 3,
-          "res": null,
-          "pos": 0
-        },
-        {
           "horse": "El Arco",
           "cloth": 13,
           "odds": "7/1",
@@ -6421,35 +6015,6 @@
           "profit": 0,
           "prof": -40.9,
           "total": 13,
-          "res": null,
-          "pos": 0
-        },
-        {
-          "horse": "The Eggler",
-          "cloth": 14,
-          "odds": "10/1",
-          "tf": 3,
-          "rp": 0,
-          "rpr": null,
-          "fav_rank": null,
-          "fav": 0,
-          "cd": 5,
-          "cd_kind": "dist",
-          "jk": 0,
-          "jkw": [
-            0,
-            0
-          ],
-          "tr": 0,
-          "trw": [
-            0,
-            0
-          ],
-          "tct": 0,
-          "tcj": 0,
-          "profit": 0,
-          "prof": -2.0,
-          "total": 8,
           "res": null,
           "pos": 0
         },
@@ -6740,35 +6305,6 @@
           "profit": 0,
           "prof": -1.0,
           "total": 5,
-          "res": null,
-          "pos": 0
-        },
-        {
-          "horse": "Youknowthecode",
-          "cloth": 25,
-          "odds": "12/1",
-          "tf": 3,
-          "rp": 0,
-          "rpr": null,
-          "fav_rank": null,
-          "fav": 0,
-          "cd": 0,
-          "cd_kind": "",
-          "jk": 0,
-          "jkw": [
-            0,
-            0
-          ],
-          "tr": 5,
-          "trw": [
-            3,
-            8
-          ],
-          "tct": 0,
-          "tcj": 0,
-          "profit": 0,
-          "prof": -40.9,
-          "total": 8,
           "res": null,
           "pos": 0
         },
