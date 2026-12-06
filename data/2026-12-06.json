@@ -1,6 +1,6 @@
 {
   "date": "2026-12-06",
-  "generated": "2026-12-06T14:31:12+00:00",
+  "generated": "2026-12-06T15:31:16+00:00",
   "max": 55,
   "money": {
     "bank_start": 2.13,
@@ -49,8 +49,8 @@
         "total": 21,
         "race_time": "15:08",
         "race_meeting": "Cork",
-        "res": "PENDING",
-        "pos": 0,
+        "res": "PLACE",
+        "pos": 3,
         "stake": 0.13,
         "returned": 0.0
       },
@@ -60,8 +60,8 @@
         "total": 34,
         "race_time": "15:15",
         "race_meeting": "Kelso",
-        "res": "PENDING",
-        "pos": 0,
+        "res": "LOSE",
+        "pos": 5,
         "stake": 0.13,
         "returned": 0.0
       },
@@ -4410,8 +4410,8 @@
           "profit": 0,
           "prof": -3.0,
           "total": 13,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 16
         },
         {
           "horse": "Ellaat",
@@ -4439,8 +4439,8 @@
           "profit": 0,
           "prof": 0.0,
           "total": 4,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 4
         },
         {
           "horse": "Happy Dreams",
@@ -4468,8 +4468,8 @@
           "profit": 0,
           "prof": -4.0,
           "total": 11,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 7
         },
         {
           "horse": "Mystic Malina",
@@ -4497,8 +4497,8 @@
           "profit": 0,
           "prof": 0.0,
           "total": 21,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 3
         },
         {
           "horse": "Maciver",
@@ -4526,8 +4526,8 @@
           "profit": 0,
           "prof": -1.0,
           "total": 2,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 19
         },
         {
           "horse": "Custers Mistake",
@@ -4555,8 +4555,8 @@
           "profit": 0,
           "prof": 0.0,
           "total": 7,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 20
         },
         {
           "horse": "River Vale",
@@ -4584,8 +4584,8 @@
           "profit": 0,
           "prof": -3.0,
           "total": 9,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 10
         },
         {
           "horse": "Mi Lucky Cailin",
@@ -4613,8 +4613,8 @@
           "profit": 0,
           "prof": 0.0,
           "total": 9,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 8
         },
         {
           "horse": "Joya Del Mar",
@@ -4642,8 +4642,8 @@
           "profit": 0,
           "prof": -9.0,
           "total": 5,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 18
         },
         {
           "horse": "Low Style",
@@ -4671,8 +4671,8 @@
           "profit": 0,
           "prof": -1.0,
           "total": 7,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 5
         },
         {
           "horse": "Allo Al Khawaneej",
@@ -4700,8 +4700,8 @@
           "profit": 0,
           "prof": -13.0,
           "total": 16,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 9
         },
         {
           "horse": "Harty Cup",
@@ -4729,8 +4729,8 @@
           "profit": 0,
           "prof": -6.0,
           "total": 14,
-          "res": null,
-          "pos": 0
+          "res": "WIN",
+          "pos": 1
         },
         {
           "horse": "Largy Spirit",
@@ -4758,8 +4758,8 @@
           "profit": 0,
           "prof": -5.0,
           "total": 3,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 12
         },
         {
           "horse": "Bop Wont Stop",
@@ -4787,8 +4787,8 @@
           "profit": 0,
           "prof": 0.0,
           "total": 5,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 15
         },
         {
           "horse": "Whispering Willow",
@@ -4816,7 +4816,7 @@
           "profit": 0,
           "prof": -12.4,
           "total": 10,
-          "res": null,
+          "res": "LOSE",
           "pos": 0
         },
         {
@@ -4845,8 +4845,8 @@
           "profit": 0,
           "prof": -8.0,
           "total": 11,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 13
         },
         {
           "horse": "Duleek Street",
@@ -4874,8 +4874,8 @@
           "profit": 0,
           "prof": -19.0,
           "total": 3,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 6
         },
         {
           "horse": "Courtmac Gesture",
@@ -4903,8 +4903,8 @@
           "profit": 0,
           "prof": -2.0,
           "total": 8,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 11
         },
         {
           "horse": "Galavanting George",
@@ -4932,7 +4932,7 @@
           "profit": 0,
           "prof": -12.4,
           "total": 7,
-          "res": null,
+          "res": "LOSE",
           "pos": 0
         },
         {
@@ -4961,7 +4961,7 @@
           "profit": 0,
           "prof": -2.0,
           "total": 3,
-          "res": null,
+          "res": "LOSE",
           "pos": 0
         },
         {
@@ -4990,8 +4990,8 @@
           "profit": 0,
           "prof": 0.0,
           "total": 2,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 2
         },
         {
           "horse": "Old Saxony",
@@ -5019,8 +5019,8 @@
           "profit": 0,
           "prof": -9.5,
           "total": 5,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 17
         },
         {
           "horse": "Ivybrook",
@@ -5048,7 +5048,7 @@
           "profit": 0,
           "prof": -9.0,
           "total": 4,
-          "res": null,
+          "res": "LOSE",
           "pos": 0
         },
         {
@@ -5077,8 +5077,8 @@
           "profit": 0,
           "prof": -5.0,
           "total": 2,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 14
         }
       ]
     },
@@ -5119,8 +5119,8 @@
           "profit": 5,
           "prof": 22.5,
           "total": 34,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 5
         },
         {
           "horse": "Traprain Law",
@@ -5148,8 +5148,8 @@
           "profit": 5,
           "prof": 36.0,
           "total": 28,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 4
         },
         {
           "horse": "Hold The Serve",
@@ -5177,8 +5177,8 @@
           "profit": 5,
           "prof": 13.8,
           "total": 31,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 3
         },
         {
           "horse": "Brookie",
@@ -5206,8 +5206,8 @@
           "profit": 0,
           "prof": -5.6,
           "total": 8,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 2
         },
         {
           "horse": "Marty Mcfly",
@@ -5235,7 +5235,7 @@
           "profit": 0,
           "prof": -1.0,
           "total": 8,
-          "res": null,
+          "res": "LOSE",
           "pos": 0
         },
         {
@@ -5264,8 +5264,8 @@
           "profit": 0,
           "prof": 0.0,
           "total": 10,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 6
         },
         {
           "horse": "Spectacularsunrise",
@@ -5293,8 +5293,8 @@
           "profit": 0,
           "prof": -13.2,
           "total": 21,
-          "res": null,
-          "pos": 0
+          "res": "WIN",
+          "pos": 1
         },
         {
           "horse": "Daytime Dreaming",
@@ -5322,8 +5322,8 @@
           "profit": 0,
           "prof": -18.0,
           "total": 7,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 7
         }
       ]
     },
