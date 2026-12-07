@@ -1,0 +1,8026 @@
+{
+  "date": "2026-12-07",
+  "generated": "2026-12-07T06:07:09+00:00",
+  "max": 55,
+  "money": {
+    "bank_start": 1.35,
+    "rung": 7,
+    "staked": 0.99,
+    "returned": 0.0,
+    "bank_after": 0.36,
+    "skipped": 11,
+    "bets": [
+      {
+        "horse": "Zorya",
+        "odds": "10/1",
+        "total": 17,
+        "race_time": "12:07",
+        "race_meeting": "Lingfield",
+        "res": "PENDING",
+        "pos": 0,
+        "stake": 0.09,
+        "returned": 0.0
+      },
+      {
+        "horse": "Luna Grace",
+        "odds": "9/2",
+        "total": 15,
+        "race_time": "13:15",
+        "race_meeting": "Musselburgh",
+        "res": "PENDING",
+        "pos": 0,
+        "stake": 0.09,
+        "returned": 0.0
+      },
+      {
+        "horse": "Ink Black Heart",
+        "odds": "7/1",
+        "total": 32,
+        "race_time": "13:25",
+        "race_meeting": "Ffos Las",
+        "res": "PENDING",
+        "pos": 0,
+        "stake": 0.09,
+        "returned": 0.0
+      },
+      {
+        "horse": "Twistthenightaway",
+        "odds": "10/1",
+        "total": 30,
+        "race_time": "13:55",
+        "race_meeting": "Ffos Las",
+        "res": "PENDING",
+        "pos": 0,
+        "stake": 0.09,
+        "returned": 0.0
+      },
+      {
+        "horse": "Gili Island",
+        "odds": "8/1",
+        "total": 30,
+        "race_time": "14:25",
+        "race_meeting": "Ffos Las",
+        "res": "PENDING",
+        "pos": 0,
+        "stake": 0.09,
+        "returned": 0.0
+      },
+      {
+        "horse": "My Mate Mackley",
+        "odds": "7/1",
+        "total": 22,
+        "race_time": "14:37",
+        "race_meeting": "Lingfield",
+        "res": "PENDING",
+        "pos": 0,
+        "stake": 0.09,
+        "returned": 0.0
+      },
+      {
+        "horse": "Wearelongterm",
+        "odds": "4/1",
+        "total": 20,
+        "race_time": "14:45",
+        "race_meeting": "Musselburgh",
+        "res": "PENDING",
+        "pos": 0,
+        "stake": 0.09,
+        "returned": 0.0
+      },
+      {
+        "horse": "Karma De Cotte",
+        "odds": "9/2",
+        "total": 14,
+        "race_time": "15:15",
+        "race_meeting": "Musselburgh",
+        "res": "PENDING",
+        "pos": 0,
+        "stake": 0.09,
+        "returned": 0.0
+      },
+      {
+        "horse": "Nothinlikehim",
+        "odds": "3/1",
+        "total": 37,
+        "race_time": "15:25",
+        "race_meeting": "Ffos Las",
+        "res": "PENDING",
+        "pos": 0,
+        "stake": 0.09,
+        "returned": 0.0
+      },
+      {
+        "horse": "Desert Falcon",
+        "odds": "9/2",
+        "total": 26,
+        "race_time": "19:30",
+        "race_meeting": "Wolverhampton",
+        "res": "PENDING",
+        "pos": 0,
+        "stake": 0.09,
+        "returned": 0.0
+      },
+      {
+        "horse": "Forever Perfect",
+        "odds": "5/1",
+        "total": 28,
+        "race_time": "20:30",
+        "race_meeting": "Wolverhampton",
+        "res": "PENDING",
+        "pos": 0,
+        "stake": 0.09,
+        "returned": 0.0
+      }
+    ]
+  },
+  "sources": {
+    "timeform": "ok",
+    "rp": "missing"
+  },
+  "races": [
+    {
+      "time": "12:07",
+      "meeting": "Lingfield",
+      "name": "ARC AW Horse Of The Month Bonus EBF Restricted Maiden Fillies' Stakes (GBB/GBBPlus Race) (Div 1)",
+      "class": "4",
+      "distance": "1m 1y",
+      "going": "Standard",
+      "n": 10,
+      "top_horse": "Zorya",
+      "top_total": 17,
+      "runners": [
+        {
+          "horse": "Mystic Shadow",
+          "cloth": 1,
+          "odds": "9/4",
+          "tf": 3,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": 2,
+          "fav": 7,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 5,
+          "jkw": [
+            3,
+            4
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            2
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": -1.5,
+          "total": 15,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Bet You Can't",
+          "cloth": 2,
+          "odds": "6/4",
+          "tf": 5,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": 1,
+          "fav": 10,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            0,
+            0
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": -19.0,
+          "total": 15,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Zorya",
+          "cloth": 3,
+          "odds": "10/1",
+          "tf": 4,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": 5,
+          "fav": 0,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 3,
+          "jkw": [
+            2,
+            3
+          ],
+          "tr": 5,
+          "trw": [
+            3,
+            4
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 5,
+          "prof": 7.8,
+          "total": 17,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Farouche",
+          "cloth": 4,
+          "odds": "8/1",
+          "tf": 3,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": 4,
+          "fav": 3,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 5,
+          "jkw": [
+            6,
+            10
+          ],
+          "tr": 0,
+          "trw": [
+            1,
+            1
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": -4.7,
+          "total": 11,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Parisienne Love",
+          "cloth": 5,
+          "odds": "50/1",
+          "tf": 3,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            1,
+            2
+          ],
+          "tr": 0,
+          "trw": [
+            1,
+            1
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": -3.5,
+          "total": 3,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Mark's Queen",
+          "cloth": 6,
+          "odds": "7/1",
+          "tf": 3,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": 3,
+          "fav": 5,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            1,
+            1
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": -11.0,
+          "total": 8,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Mesolithic",
+          "cloth": 7,
+          "odds": "16/1",
+          "tf": 3,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 3,
+          "jkw": [
+            2,
+            3
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": -8.0,
+          "total": 6,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Scarlett's Spell",
+          "cloth": 8,
+          "odds": "100/1",
+          "tf": 2,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            1,
+            1
+          ],
+          "tr": 0,
+          "trw": [
+            1,
+            1
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": -0.5,
+          "total": 2,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Atina Superiore",
+          "cloth": 9,
+          "odds": "25/1",
+          "tf": 3,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 3,
+          "jkw": [
+            1,
+            3
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": -4.0,
+          "total": 6,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Princess Lydia",
+          "cloth": 10,
+          "odds": "25/1",
+          "tf": 3,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            0,
+            0
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": -6.0,
+          "total": 3,
+          "res": null,
+          "pos": 0
+        }
+      ]
+    },
+    {
+      "time": "12:25",
+      "meeting": "Ffos Las",
+      "name": "Diplomat Hotel Llanelli Novices' Hurdle (GBB Race) (Div 1)",
+      "class": "4",
+      "distance": "1m 7f 182y",
+      "going": "Good to soft-soft in places",
+      "n": 12,
+      "top_horse": "Kaiser Ball",
+      "top_total": 45,
+      "runners": [
+        {
+          "horse": "Kaiser Ball",
+          "cloth": 1,
+          "odds": "8/11",
+          "tf": 5,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": 1,
+          "fav": 10,
+          "cd": 5,
+          "cd_kind": "dist",
+          "jk": 5,
+          "jkw": [
+            3,
+            13
+          ],
+          "tr": 5,
+          "trw": [
+            3,
+            18
+          ],
+          "tct": 5,
+          "tcj": 5,
+          "profit": 5,
+          "prof": 21.4,
+          "total": 45,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "The Flaggy Shore",
+          "cloth": 2,
+          "odds": "9/2",
+          "tf": 4,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": 2,
+          "fav": 7,
+          "cd": 10,
+          "cd_kind": "cd",
+          "jk": 3,
+          "jkw": [
+            1,
+            4
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 5,
+          "tcj": 0,
+          "profit": 0,
+          "prof": -5.0,
+          "total": 29,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Blinded By Grace",
+          "cloth": 3,
+          "odds": "20/1",
+          "tf": 2,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 5,
+          "cd_kind": "dist",
+          "jk": 5,
+          "jkw": [
+            4,
+            11
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 4,
+          "profit": 0,
+          "prof": -6.0,
+          "total": 16,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Headofthevalley",
+          "cloth": 4,
+          "odds": "7/1",
+          "tf": 3,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": 4,
+          "fav": 3,
+          "cd": 10,
+          "cd_kind": "cd",
+          "jk": 0,
+          "jkw": [
+            1,
+            2
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": -13.0,
+          "total": 16,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Mighty Rhythm",
+          "cloth": 5,
+          "odds": "16/1",
+          "tf": 2,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            0,
+            2
+          ],
+          "tr": 0,
+          "trw": [
+            2,
+            2
+          ],
+          "tct": 0,
+          "tcj": 4,
+          "profit": 5,
+          "prof": 18.0,
+          "total": 11,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "That'll Be Oxo",
+          "cloth": 6,
+          "odds": "14/1",
+          "tf": 3,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": 5,
+          "fav": 0,
+          "cd": 5,
+          "cd_kind": "dist",
+          "jk": 0,
+          "jkw": [
+            1,
+            1
+          ],
+          "tr": 0,
+          "trw": [
+            1,
+            2
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 5,
+          "prof": 9.3,
+          "total": 13,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Irishcoffee",
+          "cloth": 7,
+          "odds": "33/1",
+          "tf": 2,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 3,
+          "jkw": [
+            2,
+            3
+          ],
+          "tr": 0,
+          "trw": [
+            1,
+            1
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": -3.0,
+          "total": 5,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Youcancountonme",
+          "cloth": 8,
+          "odds": "14/1",
+          "tf": 3,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 3,
+          "jkw": [
+            1,
+            3
+          ],
+          "tr": 0,
+          "trw": [
+            2,
+            2
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": -6.6,
+          "total": 6,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Blazing Force",
+          "cloth": 9,
+          "odds": "100/1",
+          "tf": 1,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            0,
+            0
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": -5.0,
+          "total": 1,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Moonlight Ballet",
+          "cloth": 10,
+          "odds": "100/1",
+          "tf": 1,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            1,
+            1
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": -1.0,
+          "total": 1,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Ramblingamblinman",
+          "cloth": 11,
+          "odds": "50/1",
+          "tf": 1,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            0,
+            0
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": -3.0,
+          "total": 1,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Megatothemax",
+          "cloth": 12,
+          "odds": "20/1",
+          "tf": 1,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            0,
+            0
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": -2.0,
+          "total": 1,
+          "res": null,
+          "pos": 0
+        }
+      ]
+    },
+    {
+      "time": "12:37",
+      "meeting": "Lingfield",
+      "name": "ARC AW Horse Of The Month Bonus EBF Restricted Maiden Fillies' Stakes (GBB/GBBPlus Race) (Div 2)",
+      "class": "4",
+      "distance": "1m 1y",
+      "going": "Standard",
+      "n": 9,
+      "top_horse": "Jahami",
+      "top_total": 23,
+      "runners": [
+        {
+          "horse": "Jahami",
+          "cloth": 1,
+          "odds": "10/11",
+          "tf": 5,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": 1,
+          "fav": 10,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 3,
+          "jkw": [
+            0,
+            3
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            2
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 5,
+          "prof": 5.5,
+          "total": 23,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Garden Maze",
+          "cloth": 2,
+          "odds": "10/1",
+          "tf": 3,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": 4,
+          "fav": 3,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            1,
+            2
+          ],
+          "tr": 0,
+          "trw": [
+            1,
+            2
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": -10.2,
+          "total": 6,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Lady Perdita",
+          "cloth": 3,
+          "odds": "11/4",
+          "tf": 4,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": 2,
+          "fav": 7,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 5,
+          "jkw": [
+            3,
+            4
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": -11.0,
+          "total": 16,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Another Sky",
+          "cloth": 4,
+          "odds": "9/2",
+          "tf": 3,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": 3,
+          "fav": 5,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            1,
+            1
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            1
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 5,
+          "prof": 2.0,
+          "total": 13,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Mary Carr",
+          "cloth": 5,
+          "odds": "25/1",
+          "tf": 3,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            1,
+            1
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": -3.0,
+          "total": 3,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Tropiks",
+          "cloth": 6,
+          "odds": "20/1",
+          "tf": 2,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": 5,
+          "fav": 0,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            1,
+            1
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            1
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": -11.0,
+          "total": 2,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Catalistic",
+          "cloth": 7,
+          "odds": "100/1",
+          "tf": 2,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            0,
+            2
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": -4.0,
+          "total": 2,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Sacred Moment",
+          "cloth": 8,
+          "odds": "50/1",
+          "tf": 3,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            0,
+            0
+          ],
+          "tr": 0,
+          "trw": [
+            1,
+            1
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": -13.0,
+          "total": 3,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Palanova",
+          "cloth": 9,
+          "odds": "66/1",
+          "tf": 2,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 3,
+          "jkw": [
+            2,
+            3
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            1
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 5,
+          "prof": 49.0,
+          "total": 10,
+          "res": null,
+          "pos": 0
+        }
+      ]
+    },
+    {
+      "time": "12:45",
+      "meeting": "Musselburgh",
+      "name": "Download The BetGoodwin Betting App Maiden Hurdle (GBB Race)",
+      "class": "4",
+      "distance": "2m 3f 171y",
+      "going": "Good to soft",
+      "n": 8,
+      "top_horse": "Ballydine Boy",
+      "top_total": 23,
+      "runners": [
+        {
+          "horse": "Ballydine Boy",
+          "cloth": 1,
+          "odds": "11/10",
+          "tf": 5,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": 1,
+          "fav": 10,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            0,
+            0
+          ],
+          "tr": 3,
+          "trw": [
+            2,
+            9
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 5,
+          "prof": 9.8,
+          "total": 23,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Bohemond Antioch",
+          "cloth": 2,
+          "odds": "6/1",
+          "tf": 4,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": 4,
+          "fav": 3,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            1,
+            2
+          ],
+          "tr": 0,
+          "trw": [
+            1,
+            2
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": -12.0,
+          "total": 7,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Hackley Bay",
+          "cloth": 3,
+          "odds": "100/1",
+          "tf": 1,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            1,
+            2
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 5,
+          "profit": 0,
+          "prof": -1.0,
+          "total": 6,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Hopeless Dancer",
+          "cloth": 4,
+          "odds": "20/1",
+          "tf": 2,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": 5,
+          "fav": 0,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            0,
+            0
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": 0.0,
+          "total": 2,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Timefortom",
+          "cloth": 5,
+          "odds": "7/2",
+          "tf": 4,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": 3,
+          "fav": 5,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            1,
+            1
+          ],
+          "tr": 0,
+          "trw": [
+            2,
+            2
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 5,
+          "prof": 28.5,
+          "total": 14,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Largy Silver",
+          "cloth": 6,
+          "odds": "3/1",
+          "tf": 4,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": 2,
+          "fav": 7,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            0,
+            1
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": -7.0,
+          "total": 11,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Effortless",
+          "cloth": 7,
+          "odds": "100/1",
+          "tf": 1,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            0,
+            1
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": -1.0,
+          "total": 1,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Countryman Joe",
+          "cloth": 8,
+          "odds": "100/1",
+          "tf": 1,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            0,
+            0
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": 0.0,
+          "total": 1,
+          "res": null,
+          "pos": 0
+        }
+      ]
+    },
+    {
+      "time": "12:55",
+      "meeting": "Ffos Las",
+      "name": "Diplomat Hotel Llanelli Novices' Hurdle (GBB Race) (Div 2)",
+      "class": "4",
+      "distance": "1m 7f 182y",
+      "going": "Good to soft-soft in places",
+      "n": 12,
+      "top_horse": "Presley",
+      "top_total": 45,
+      "runners": [
+        {
+          "horse": "Presley",
+          "cloth": 1,
+          "odds": "11/10",
+          "tf": 5,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": 1,
+          "fav": 10,
+          "cd": 5,
+          "cd_kind": "dist",
+          "jk": 5,
+          "jkw": [
+            3,
+            13
+          ],
+          "tr": 5,
+          "trw": [
+            3,
+            18
+          ],
+          "tct": 5,
+          "tcj": 5,
+          "profit": 5,
+          "prof": 21.4,
+          "total": 45,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Fast Society",
+          "cloth": 2,
+          "odds": "5/1",
+          "tf": 3,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": 3,
+          "fav": 5,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 5,
+          "jkw": [
+            4,
+            11
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            1
+          ],
+          "tct": 0,
+          "tcj": 4,
+          "profit": 0,
+          "prof": -14.3,
+          "total": 17,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "The Punter",
+          "cloth": 3,
+          "odds": "3/1",
+          "tf": 4,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": 2,
+          "fav": 7,
+          "cd": 5,
+          "cd_kind": "dist",
+          "jk": 3,
+          "jkw": [
+            1,
+            4
+          ],
+          "tr": 0,
+          "trw": [
+            1,
+            1
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 5,
+          "prof": 3.0,
+          "total": 24,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Nuptown Girl",
+          "cloth": 4,
+          "odds": "33/1",
+          "tf": 2,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            0,
+            0
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": -2.0,
+          "total": 2,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Yet Another Secret",
+          "cloth": 5,
+          "odds": "25/1",
+          "tf": 2,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 3,
+          "jkw": [
+            2,
+            6
+          ],
+          "tr": 3,
+          "trw": [
+            1,
+            4
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 5,
+          "prof": 14.0,
+          "total": 13,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Justoneglance",
+          "cloth": 6,
+          "odds": "10/1",
+          "tf": 2,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": 4,
+          "fav": 3,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 3,
+          "jkw": [
+            1,
+            3
+          ],
+          "tr": 0,
+          "trw": [
+            1,
+            2
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": -19.0,
+          "total": 8,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Miravis",
+          "cloth": 7,
+          "odds": "10/1",
+          "tf": 3,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": 5,
+          "fav": 0,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            1,
+            2
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": -13.0,
+          "total": 3,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Don't Rein Me In",
+          "cloth": 8,
+          "odds": "66/1",
+          "tf": 1,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            0,
+            0
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": -3.0,
+          "total": 1,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Mac J",
+          "cloth": 9,
+          "odds": "33/1",
+          "tf": 1,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            0,
+            1
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": 0.0,
+          "total": 1,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Mysteriosa",
+          "cloth": 10,
+          "odds": "150/1",
+          "tf": 1,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            1,
+            1
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": -2.0,
+          "total": 1,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Right Royal Rascal",
+          "cloth": 11,
+          "odds": "20/1",
+          "tf": 2,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            0,
+            0
+          ],
+          "tr": 0,
+          "trw": [
+            2,
+            2
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 5,
+          "prof": 18.0,
+          "total": 7,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "El Dorado",
+          "cloth": 12,
+          "odds": "100/1",
+          "tf": 1,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            0,
+            0
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": -1.0,
+          "total": 1,
+          "res": null,
+          "pos": 0
+        }
+      ]
+    },
+    {
+      "time": "13:15",
+      "meeting": "Musselburgh",
+      "name": "BetGoodwin Best Odds Guaranteed Novices' Limited Handicap Hurdle",
+      "class": "5",
+      "distance": "1m 7f 124y",
+      "going": "Good to soft",
+      "n": 13,
+      "top_horse": "Luna Grace",
+      "top_total": 15,
+      "runners": [
+        {
+          "horse": "Zebra Star",
+          "cloth": 1,
+          "odds": "20/1",
+          "tf": 2,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            0,
+            1
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": -1.0,
+          "total": 2,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Junkyard Dog",
+          "cloth": 2,
+          "odds": "6/1",
+          "tf": 5,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": 4,
+          "fav": 3,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            1,
+            2
+          ],
+          "tr": 0,
+          "trw": [
+            1,
+            1
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": -3.0,
+          "total": 8,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Curious Mrs Fox",
+          "cloth": 3,
+          "odds": "4/1",
+          "tf": 4,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": 1,
+          "fav": 10,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            1,
+            1
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": -8.0,
+          "total": 14,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Luna Grace",
+          "cloth": 4,
+          "odds": "9/2",
+          "tf": 3,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": 2,
+          "fav": 7,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            0,
+            0
+          ],
+          "tr": 0,
+          "trw": [
+            2,
+            2
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 5,
+          "prof": 28.5,
+          "total": 15,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Rupert The Prince",
+          "cloth": 5,
+          "odds": "8/1",
+          "tf": 3,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": 5,
+          "fav": 0,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            0,
+            0
+          ],
+          "tr": 0,
+          "trw": [
+            2,
+            2
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 5,
+          "prof": 16.0,
+          "total": 8,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Lecanvey Lady",
+          "cloth": 6,
+          "odds": "14/1",
+          "tf": 3,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            1,
+            2
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 5,
+          "profit": 0,
+          "prof": -4.0,
+          "total": 8,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Veer",
+          "cloth": 7,
+          "odds": "5/1",
+          "tf": 3,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": 3,
+          "fav": 5,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            1,
+            1
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": -9.0,
+          "total": 8,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Cheap Sandwiches",
+          "cloth": 8,
+          "odds": "10/1",
+          "tf": 4,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            1,
+            1
+          ],
+          "tr": 0,
+          "trw": [
+            1,
+            1
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": -5.0,
+          "total": 4,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Miss Arabella",
+          "cloth": 9,
+          "odds": "25/1",
+          "tf": 2,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            0,
+            0
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": -5.0,
+          "total": 2,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Captain Ted",
+          "cloth": 10,
+          "odds": "12/1",
+          "tf": 3,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 5,
+          "jkw": [
+            3,
+            5
+          ],
+          "tr": 0,
+          "trw": [
+            1,
+            1
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 5,
+          "prof": 8.0,
+          "total": 13,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Paragon",
+          "cloth": 11,
+          "odds": "16/1",
+          "tf": 2,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            0,
+            0
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": -5.0,
+          "total": 2,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Argentum",
+          "cloth": 12,
+          "odds": "16/1",
+          "tf": 2,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            0,
+            0
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": -3.0,
+          "total": 2,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Barrakilla Vage",
+          "cloth": 13,
+          "odds": "33/1",
+          "tf": 2,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            1,
+            1
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": -6.0,
+          "total": 2,
+          "res": null,
+          "pos": 0
+        }
+      ]
+    },
+    {
+      "time": "13:25",
+      "meeting": "Ffos Las",
+      "name": "Turf Services EBF 'National Hunt' Maiden Hurdle (GBB Race)",
+      "class": "4",
+      "distance": "2m 4f",
+      "going": "Good to soft-soft in places",
+      "n": 16,
+      "top_horse": "Ink Black Heart",
+      "top_total": 32,
+      "runners": [
+        {
+          "horse": "Ink Black Heart",
+          "cloth": 1,
+          "odds": "7/1",
+          "tf": 4,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": 3,
+          "fav": 5,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 5,
+          "jkw": [
+            3,
+            13
+          ],
+          "tr": 5,
+          "trw": [
+            3,
+            18
+          ],
+          "tct": 3,
+          "tcj": 5,
+          "profit": 5,
+          "prof": 21.4,
+          "total": 32,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Minella Premier",
+          "cloth": 2,
+          "odds": "13/8",
+          "tf": 5,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": 1,
+          "fav": 10,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 3,
+          "jkw": [
+            2,
+            6
+          ],
+          "tr": 3,
+          "trw": [
+            1,
+            4
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 5,
+          "prof": 14.0,
+          "total": 26,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Litaque",
+          "cloth": 3,
+          "odds": "33/1",
+          "tf": 2,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 5,
+          "cd_kind": "dist",
+          "jk": 3,
+          "jkw": [
+            1,
+            5
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 3,
+          "profit": 0,
+          "prof": -6.0,
+          "total": 13,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Salvador Lord",
+          "cloth": 4,
+          "odds": "10/1",
+          "tf": 3,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": 5,
+          "fav": 0,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 5,
+          "jkw": [
+            4,
+            11
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            1
+          ],
+          "tct": 0,
+          "tcj": 4,
+          "profit": 0,
+          "prof": -14.3,
+          "total": 12,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Madethempay",
+          "cloth": 5,
+          "odds": "50/1",
+          "tf": 1,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            2,
+            2
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 5,
+          "tcj": 0,
+          "profit": 0,
+          "prof": -4.0,
+          "total": 6,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Karaka De Thaix",
+          "cloth": 6,
+          "odds": "25/1",
+          "tf": 4,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 5,
+          "cd_kind": "dist",
+          "jk": 3,
+          "jkw": [
+            1,
+            4
+          ],
+          "tr": 3,
+          "trw": [
+            1,
+            5
+          ],
+          "tct": 4,
+          "tcj": 0,
+          "profit": 5,
+          "prof": 7.6,
+          "total": 24,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Kappa Des Mottes",
+          "cloth": 7,
+          "odds": "14/1",
+          "tf": 3,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            0,
+            2
+          ],
+          "tr": 0,
+          "trw": [
+            2,
+            2
+          ],
+          "tct": 0,
+          "tcj": 4,
+          "profit": 5,
+          "prof": 18.0,
+          "total": 12,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Lil Fortune",
+          "cloth": 8,
+          "odds": "9/2",
+          "tf": 3,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": 2,
+          "fav": 7,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            0,
+            1
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            1
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": -3.0,
+          "total": 10,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Just For Dad",
+          "cloth": 9,
+          "odds": "8/1",
+          "tf": 3,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": 4,
+          "fav": 3,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 3,
+          "jkw": [
+            2,
+            3
+          ],
+          "tr": 0,
+          "trw": [
+            1,
+            1
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": -3.0,
+          "total": 9,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Feel No Fear",
+          "cloth": 10,
+          "odds": "10/1",
+          "tf": 3,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            0,
+            1
+          ],
+          "tr": 0,
+          "trw": [
+            1,
+            2
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 5,
+          "prof": 9.3,
+          "total": 8,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Honest John",
+          "cloth": 11,
+          "odds": "50/1",
+          "tf": 2,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 3,
+          "jkw": [
+            1,
+            3
+          ],
+          "tr": 0,
+          "trw": [
+            2,
+            2
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": -8.5,
+          "total": 5,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Seanchai",
+          "cloth": 12,
+          "odds": "12/1",
+          "tf": 3,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            0,
+            2
+          ],
+          "tr": 3,
+          "trw": [
+            2,
+            3
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 5,
+          "prof": 11.8,
+          "total": 11,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Sirgreg",
+          "cloth": 13,
+          "odds": "33/1",
+          "tf": 2,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            1,
+            1
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            2
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 5,
+          "prof": 2.0,
+          "total": 7,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "George's Maze",
+          "cloth": 14,
+          "odds": "150/1",
+          "tf": 1,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            1,
+            1
+          ],
+          "tr": 0,
+          "trw": [
+            2,
+            2
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": -8.5,
+          "total": 1,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Mybluesuedeshoes",
+          "cloth": 15,
+          "odds": "20/1",
+          "tf": 3,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            1,
+            1
+          ],
+          "tr": 0,
+          "trw": [
+            1,
+            2
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 5,
+          "prof": 9.3,
+          "total": 8,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "The Fate Of Ovilia",
+          "cloth": 16,
+          "odds": "150/1",
+          "tf": 1,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            0,
+            0
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": -6.0,
+          "total": 1,
+          "res": null,
+          "pos": 0
+        }
+      ]
+    },
+    {
+      "time": "13:55",
+      "meeting": "Ffos Las",
+      "name": "Adept GRP Cabinets Mares' Handicap Chase (GBB Race)",
+      "class": "4",
+      "distance": "2m 7f 177y",
+      "going": "Good to soft-soft in places",
+      "n": 9,
+      "top_horse": "Twistthenightaway",
+      "top_total": 30,
+      "runners": [
+        {
+          "horse": "Twistthenightaway",
+          "cloth": 1,
+          "odds": "10/1",
+          "tf": 5,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 5,
+          "jkw": [
+            3,
+            13
+          ],
+          "tr": 5,
+          "trw": [
+            3,
+            18
+          ],
+          "tct": 5,
+          "tcj": 5,
+          "profit": 5,
+          "prof": 21.4,
+          "total": 30,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Letterston Lady",
+          "cloth": 2,
+          "odds": "10/3",
+          "tf": 4,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": 1,
+          "fav": 10,
+          "cd": 3,
+          "cd_kind": "crs",
+          "jk": 5,
+          "jkw": [
+            4,
+            11
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 2,
+          "profit": 0,
+          "prof": -6.0,
+          "total": 24,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Slim Marvel",
+          "cloth": 3,
+          "odds": "4/1",
+          "tf": 3,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": 3,
+          "fav": 5,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            1,
+            2
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            1
+          ],
+          "tct": 0,
+          "tcj": 4,
+          "profit": 0,
+          "prof": -14.3,
+          "total": 12,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Minniemum",
+          "cloth": 4,
+          "odds": "10/1",
+          "tf": 2,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 5,
+          "cd_kind": "dist",
+          "jk": 3,
+          "jkw": [
+            1,
+            4
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            2
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": -6.5,
+          "total": 10,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Followango",
+          "cloth": 5,
+          "odds": "11/2",
+          "tf": 3,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": 4,
+          "fav": 3,
+          "cd": 10,
+          "cd_kind": "cd",
+          "jk": 0,
+          "jkw": [
+            0,
+            0
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": -13.0,
+          "total": 16,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Juracique",
+          "cloth": 6,
+          "odds": "25/1",
+          "tf": 2,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            0,
+            2
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            2
+          ],
+          "tct": 0,
+          "tcj": 2,
+          "profit": 5,
+          "prof": 2.0,
+          "total": 9,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Love Me",
+          "cloth": 7,
+          "odds": "8/1",
+          "tf": 3,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": 5,
+          "fav": 0,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 5,
+          "jkw": [
+            4,
+            5
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 3,
+          "profit": 0,
+          "prof": -1.0,
+          "total": 11,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Harmony Heights",
+          "cloth": 8,
+          "odds": "4/1",
+          "tf": 4,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": 2,
+          "fav": 7,
+          "cd": 5,
+          "cd_kind": "dist",
+          "jk": 3,
+          "jkw": [
+            1,
+            3
+          ],
+          "tr": 0,
+          "trw": [
+            1,
+            2
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": -19.0,
+          "total": 19,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Presenting Doy",
+          "cloth": 9,
+          "odds": "12/1",
+          "tf": 2,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 5,
+          "cd_kind": "dist",
+          "jk": 3,
+          "jkw": [
+            1,
+            3
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            1
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": -11.0,
+          "total": 10,
+          "res": null,
+          "pos": 0
+        }
+      ]
+    },
+    {
+      "time": "14:15",
+      "meeting": "Musselburgh",
+      "name": "BetGoodwin Money Back Nose Losers Handicap Hurdle",
+      "class": "5",
+      "distance": "2m 7f 180y",
+      "going": "Good to soft",
+      "n": 14,
+      "top_horse": "Benefit Ben",
+      "top_total": 23,
+      "runners": [
+        {
+          "horse": "Benefit Ben",
+          "cloth": 1,
+          "odds": "16/1",
+          "tf": 3,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 10,
+          "cd_kind": "cd",
+          "jk": 0,
+          "jkw": [
+            1,
+            2
+          ],
+          "tr": 0,
+          "trw": [
+            1,
+            1
+          ],
+          "tct": 0,
+          "tcj": 5,
+          "profit": 5,
+          "prof": 11.0,
+          "total": 23,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Scottish Dancer",
+          "cloth": 2,
+          "odds": "7/1",
+          "tf": 3,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": 3,
+          "fav": 5,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            0,
+            0
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": 0.0,
+          "total": 8,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Billable Grant",
+          "cloth": 3,
+          "odds": "3/1",
+          "tf": 3,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": 1,
+          "fav": 10,
+          "cd": 5,
+          "cd_kind": "dist",
+          "jk": 0,
+          "jkw": [
+            1,
+            2
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": -3.0,
+          "total": 18,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Local Derby",
+          "cloth": 4,
+          "odds": "7/2",
+          "tf": 5,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": 2,
+          "fav": 7,
+          "cd": 5,
+          "cd_kind": "dist",
+          "jk": 0,
+          "jkw": [
+            1,
+            1
+          ],
+          "tr": 0,
+          "trw": [
+            1,
+            1
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": -5.0,
+          "total": 17,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Anamanda",
+          "cloth": 5,
+          "odds": "12/1",
+          "tf": 4,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            0,
+            0
+          ],
+          "tr": 0,
+          "trw": [
+            2,
+            2
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 5,
+          "prof": 7.0,
+          "total": 9,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Robert d'Ores",
+          "cloth": 6,
+          "odds": "16/1",
+          "tf": 2,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 5,
+          "cd_kind": "dist",
+          "jk": 0,
+          "jkw": [
+            0,
+            0
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": -3.0,
+          "total": 7,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Jem In Em",
+          "cloth": 7,
+          "odds": "20/1",
+          "tf": 2,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            1,
+            1
+          ],
+          "tr": 0,
+          "trw": [
+            2,
+            2
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 5,
+          "prof": 28.5,
+          "total": 7,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Junior Des Mottes",
+          "cloth": 8,
+          "odds": "20/1",
+          "tf": 2,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            0,
+            1
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": 0.0,
+          "total": 2,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Reflection Of You",
+          "cloth": 9,
+          "odds": "12/1",
+          "tf": 2,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 10,
+          "cd_kind": "cd",
+          "jk": 0,
+          "jkw": [
+            0,
+            0
+          ],
+          "tr": 0,
+          "trw": [
+            2,
+            2
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 5,
+          "prof": 28.5,
+          "total": 17,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Lunar Contact",
+          "cloth": 10,
+          "odds": "20/1",
+          "tf": 2,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 5,
+          "cd_kind": "dist",
+          "jk": 0,
+          "jkw": [
+            0,
+            0
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": -5.0,
+          "total": 7,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Out On Her Own",
+          "cloth": 11,
+          "odds": "8/1",
+          "tf": 3,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": 5,
+          "fav": 0,
+          "cd": 5,
+          "cd_kind": "dist",
+          "jk": 0,
+          "jkw": [
+            0,
+            1
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": -1.0,
+          "total": 8,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Lester Mail",
+          "cloth": 12,
+          "odds": "8/1",
+          "tf": 4,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": 4,
+          "fav": 3,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            0,
+            0
+          ],
+          "tr": 0,
+          "trw": [
+            2,
+            2
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 5,
+          "prof": 7.0,
+          "total": 12,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Gone With The Tide",
+          "cloth": 13,
+          "odds": "33/1",
+          "tf": 1,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 5,
+          "cd_kind": "dist",
+          "jk": 0,
+          "jkw": [
+            2,
+            2
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": -1.0,
+          "total": 6,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Bray Dale",
+          "cloth": 14,
+          "odds": "50/1",
+          "tf": 1,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            0,
+            0
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": 0.0,
+          "total": 1,
+          "res": null,
+          "pos": 0
+        }
+      ]
+    },
+    {
+      "time": "14:25",
+      "meeting": "Ffos Las",
+      "name": "3As Leisure Novices' Limited Handicap Hurdle",
+      "class": "5",
+      "distance": "2m 4f",
+      "going": "Good to soft-soft in places",
+      "n": 15,
+      "top_horse": "Gili Island",
+      "top_total": 30,
+      "runners": [
+        {
+          "horse": "Gili Island",
+          "cloth": 1,
+          "odds": "8/1",
+          "tf": 3,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": 4,
+          "fav": 3,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 5,
+          "jkw": [
+            3,
+            13
+          ],
+          "tr": 5,
+          "trw": [
+            3,
+            18
+          ],
+          "tct": 4,
+          "tcj": 5,
+          "profit": 5,
+          "prof": 21.4,
+          "total": 30,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Neeps And Tatties",
+          "cloth": 2,
+          "odds": "4/1",
+          "tf": 3,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": 3,
+          "fav": 5,
+          "cd": 10,
+          "cd_kind": "cd",
+          "jk": 5,
+          "jkw": [
+            3,
+            4
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": -3.0,
+          "total": 23,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Nancefordshore",
+          "cloth": 3,
+          "odds": "33/1",
+          "tf": 2,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            0,
+            0
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 4,
+          "profit": 0,
+          "prof": -6.0,
+          "total": 6,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Three Zambezi's",
+          "cloth": 4,
+          "odds": "15/8",
+          "tf": 3,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": 1,
+          "fav": 10,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            1,
+            1
+          ],
+          "tr": 0,
+          "trw": [
+            2,
+            2
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": -8.5,
+          "total": 13,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Out Of Focus",
+          "cloth": 5,
+          "odds": "10/1",
+          "tf": 4,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": 5,
+          "fav": 0,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            1,
+            2
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": -13.0,
+          "total": 4,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "For Old Times Sake",
+          "cloth": 6,
+          "odds": "5/2",
+          "tf": 5,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": 2,
+          "fav": 7,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 3,
+          "jkw": [
+            1,
+            3
+          ],
+          "tr": 0,
+          "trw": [
+            2,
+            2
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": -17.5,
+          "total": 15,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Aye Over Tee",
+          "cloth": 7,
+          "odds": "33/1",
+          "tf": 4,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 3,
+          "jkw": [
+            2,
+            6
+          ],
+          "tr": 3,
+          "trw": [
+            1,
+            4
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 5,
+          "prof": 14.0,
+          "total": 15,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Myfavourite Friend",
+          "cloth": 8,
+          "odds": "66/1",
+          "tf": 2,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            0,
+            0
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 5,
+          "tcj": 0,
+          "profit": 0,
+          "prof": -4.0,
+          "total": 7,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Brisky Dancer",
+          "cloth": 9,
+          "odds": "20/1",
+          "tf": 4,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 3,
+          "jkw": [
+            2,
+            3
+          ],
+          "tr": 0,
+          "trw": [
+            1,
+            1
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": -3.0,
+          "total": 7,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Riseandcall",
+          "cloth": 10,
+          "odds": "66/1",
+          "tf": 3,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            0,
+            0
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 4,
+          "tcj": 0,
+          "profit": 0,
+          "prof": -5.0,
+          "total": 7,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Tobi Kanobee",
+          "cloth": 11,
+          "odds": "50/1",
+          "tf": 2,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            0,
+            0
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": 0.0,
+          "total": 2,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Lady Showtime",
+          "cloth": 12,
+          "odds": "66/1",
+          "tf": 1,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            0,
+            0
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": -5.0,
+          "total": 1,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Valenciaga",
+          "cloth": 13,
+          "odds": "50/1",
+          "tf": 2,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            0,
+            0
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": -1.0,
+          "total": 2,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Bath Taverness",
+          "cloth": 14,
+          "odds": "50/1",
+          "tf": 2,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            0,
+            0
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": -10.0,
+          "total": 2,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Agent Argylle",
+          "cloth": 15,
+          "odds": "16/1",
+          "tf": 4,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            1,
+            1
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": -3.0,
+          "total": 4,
+          "res": null,
+          "pos": 0
+        }
+      ]
+    },
+    {
+      "time": "14:37",
+      "meeting": "Lingfield",
+      "name": "Make The Move To Midnite Handicap",
+      "class": "6",
+      "distance": "6f 1y",
+      "going": "Standard",
+      "n": 12,
+      "top_horse": "Sir Rodneyredblood",
+      "top_total": 22,
+      "runners": [
+        {
+          "horse": "Sir Rodneyredblood",
+          "cloth": 1,
+          "odds": "12/1",
+          "tf": 2,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 10,
+          "cd_kind": "cd",
+          "jk": 5,
+          "jkw": [
+            6,
+            10
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            1
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 5,
+          "prof": 20.0,
+          "total": 22,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Twilight Madness",
+          "cloth": 2,
+          "odds": "10/1",
+          "tf": 5,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 10,
+          "cd_kind": "cd",
+          "jk": 0,
+          "jkw": [
+            1,
+            2
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            1
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 5,
+          "prof": 8.0,
+          "total": 20,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Nordic Glory",
+          "cloth": 3,
+          "odds": "25/1",
+          "tf": 2,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 10,
+          "cd_kind": "cd",
+          "jk": 0,
+          "jkw": [
+            0,
+            1
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": -7.0,
+          "total": 12,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Walking On Clouds",
+          "cloth": 4,
+          "odds": "9/2",
+          "tf": 3,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": 2,
+          "fav": 7,
+          "cd": 10,
+          "cd_kind": "cd",
+          "jk": 0,
+          "jkw": [
+            0,
+            0
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": -2.0,
+          "total": 20,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Lahina Bay",
+          "cloth": 5,
+          "odds": "16/1",
+          "tf": 2,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 10,
+          "cd_kind": "cd",
+          "jk": 0,
+          "jkw": [
+            0,
+            0
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            1
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 5,
+          "prof": 49.0,
+          "total": 17,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "My Mate Mackley",
+          "cloth": 6,
+          "odds": "7/1",
+          "tf": 4,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": 4,
+          "fav": 3,
+          "cd": 10,
+          "cd_kind": "cd",
+          "jk": 0,
+          "jkw": [
+            1,
+            1
+          ],
+          "tr": 0,
+          "trw": [
+            2,
+            2
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 5,
+          "prof": 7.0,
+          "total": 22,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Roman Spring",
+          "cloth": 7,
+          "odds": "8/1",
+          "tf": 3,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": 5,
+          "fav": 0,
+          "cd": 5,
+          "cd_kind": "dist",
+          "jk": 3,
+          "jkw": [
+            2,
+            3
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            1
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 5,
+          "prof": 49.0,
+          "total": 16,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Stock Market",
+          "cloth": 8,
+          "odds": "4/1",
+          "tf": 3,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": 1,
+          "fav": 10,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            2,
+            2
+          ],
+          "tr": 3,
+          "trw": [
+            2,
+            3
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": -21.2,
+          "total": 16,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Solid Bond",
+          "cloth": 9,
+          "odds": "12/1",
+          "tf": 3,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            0,
+            2
+          ],
+          "tr": 3,
+          "trw": [
+            2,
+            3
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": -21.2,
+          "total": 6,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Faithful Dream",
+          "cloth": 10,
+          "odds": "6/1",
+          "tf": 3,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": 3,
+          "fav": 5,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            0,
+            0
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": 0.0,
+          "total": 8,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Aleppo Pepper",
+          "cloth": 11,
+          "odds": "10/1",
+          "tf": 2,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 3,
+          "jkw": [
+            1,
+            3
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": -3.0,
+          "total": 5,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Wild Act",
+          "cloth": 12,
+          "odds": "20/1",
+          "tf": 2,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            0,
+            0
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": -2.0,
+          "total": 2,
+          "res": null,
+          "pos": 0
+        }
+      ]
+    },
+    {
+      "time": "14:45",
+      "meeting": "Musselburgh",
+      "name": "BetGoodwin The Traditional British Bookmaker Handicap Chase",
+      "class": "5",
+      "distance": "2m 7f 138y",
+      "going": "Good to soft",
+      "n": 14,
+      "top_horse": "Wearelongterm",
+      "top_total": 20,
+      "runners": [
+        {
+          "horse": "Parish Star",
+          "cloth": 1,
+          "odds": "7/1",
+          "tf": 3,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": 3,
+          "fav": 5,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            1,
+            2
+          ],
+          "tr": 0,
+          "trw": [
+            1,
+            1
+          ],
+          "tct": 0,
+          "tcj": 5,
+          "profit": 5,
+          "prof": 11.0,
+          "total": 18,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Halfway House Lad",
+          "cloth": 2,
+          "odds": "7/1",
+          "tf": 3,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": 4,
+          "fav": 3,
+          "cd": 5,
+          "cd_kind": "dist",
+          "jk": 0,
+          "jkw": [
+            0,
+            0
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": -2.0,
+          "total": 11,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Wearelongterm",
+          "cloth": 3,
+          "odds": "4/1",
+          "tf": 5,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": 1,
+          "fav": 10,
+          "cd": 5,
+          "cd_kind": "dist",
+          "jk": 0,
+          "jkw": [
+            1,
+            2
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": -1.0,
+          "total": 20,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Uptown Harry",
+          "cloth": 4,
+          "odds": "16/1",
+          "tf": 3,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 5,
+          "cd_kind": "dist",
+          "jk": 0,
+          "jkw": [
+            0,
+            0
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": 0.0,
+          "total": 8,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Dr Shirocco",
+          "cloth": 5,
+          "odds": "20/1",
+          "tf": 3,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 10,
+          "cd_kind": "cd",
+          "jk": 0,
+          "jkw": [
+            0,
+            0
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": 0.0,
+          "total": 13,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Mr Ramoon",
+          "cloth": 6,
+          "odds": "10/1",
+          "tf": 3,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            0,
+            0
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 4,
+          "profit": 0,
+          "prof": -5.0,
+          "total": 7,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Getaway Master",
+          "cloth": 7,
+          "odds": "8/1",
+          "tf": 2,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": 5,
+          "fav": 0,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 5,
+          "jkw": [
+            3,
+            5
+          ],
+          "tr": 0,
+          "trw": [
+            1,
+            2
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": -3.0,
+          "total": 7,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Steady The Ship",
+          "cloth": 8,
+          "odds": "50/1",
+          "tf": 1,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 5,
+          "cd_kind": "dist",
+          "jk": 0,
+          "jkw": [
+            0,
+            0
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": 0.0,
+          "total": 6,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Midnight Moonshine",
+          "cloth": 9,
+          "odds": "14/1",
+          "tf": 3,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 5,
+          "cd_kind": "dist",
+          "jk": 0,
+          "jkw": [
+            0,
+            1
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": -1.0,
+          "total": 8,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Burning It Up",
+          "cloth": 10,
+          "odds": "9/2",
+          "tf": 4,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": 2,
+          "fav": 7,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            0,
+            0
+          ],
+          "tr": 0,
+          "trw": [
+            2,
+            2
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 5,
+          "prof": 7.0,
+          "total": 16,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Rob Roy Macgregor",
+          "cloth": 11,
+          "odds": "10/1",
+          "tf": 4,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            0,
+            0
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": -5.0,
+          "total": 4,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Jo Arengeot Bey Aa",
+          "cloth": 12,
+          "odds": "16/1",
+          "tf": 3,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 5,
+          "cd_kind": "dist",
+          "jk": 0,
+          "jkw": [
+            1,
+            1
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": 0.0,
+          "total": 8,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Monochromix",
+          "cloth": 13,
+          "odds": "10/1",
+          "tf": 3,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            0,
+            0
+          ],
+          "tr": 0,
+          "trw": [
+            2,
+            2
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 5,
+          "prof": 28.5,
+          "total": 8,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Reliance Kid",
+          "cloth": 14,
+          "odds": "50/1",
+          "tf": 1,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            0,
+            0
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": 0.0,
+          "total": 1,
+          "res": null,
+          "pos": 0
+        }
+      ]
+    },
+    {
+      "time": "14:55",
+      "meeting": "Ffos Las",
+      "name": "Barry Murphy Racing Handicap Chase (GBB Race)",
+      "class": "4",
+      "distance": "3m 1f 60y",
+      "going": "Good to soft-soft in places",
+      "n": 14,
+      "top_horse": "House Of Habsburg",
+      "top_total": 19,
+      "runners": [
+        {
+          "horse": "Esperti",
+          "cloth": 1,
+          "odds": "50/1",
+          "tf": 2,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 3,
+          "cd_kind": "crs",
+          "jk": 0,
+          "jkw": [
+            0,
+            1
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": 0.0,
+          "total": 5,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Jolie Baie",
+          "cloth": 2,
+          "odds": "14/1",
+          "tf": 2,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 3,
+          "cd_kind": "crs",
+          "jk": 5,
+          "jkw": [
+            4,
+            5
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 5,
+          "profit": 0,
+          "prof": -1.0,
+          "total": 15,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Nambiti",
+          "cloth": 3,
+          "odds": "20/1",
+          "tf": 5,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            0,
+            2
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            2
+          ],
+          "tct": 0,
+          "tcj": 4,
+          "profit": 5,
+          "prof": 2.0,
+          "total": 14,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Hillcrest",
+          "cloth": 4,
+          "odds": "5/1",
+          "tf": 3,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": 2,
+          "fav": 7,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 3,
+          "jkw": [
+            1,
+            4
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            2
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": -6.5,
+          "total": 13,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "The Big Reveal",
+          "cloth": 5,
+          "odds": "8/1",
+          "tf": 3,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": 3,
+          "fav": 5,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            0,
+            0
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 5,
+          "profit": 0,
+          "prof": -6.0,
+          "total": 13,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "House Of Habsburg",
+          "cloth": 6,
+          "odds": "15/8",
+          "tf": 4,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": 1,
+          "fav": 10,
+          "cd": 5,
+          "cd_kind": "dist",
+          "jk": 0,
+          "jkw": [
+            1,
+            1
+          ],
+          "tr": 0,
+          "trw": [
+            2,
+            2
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": -8.5,
+          "total": 19,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Fairye Forth",
+          "cloth": 7,
+          "odds": "8/1",
+          "tf": 2,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": 4,
+          "fav": 3,
+          "cd": 3,
+          "cd_kind": "crs",
+          "jk": 5,
+          "jkw": [
+            4,
+            11
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            1
+          ],
+          "tct": 0,
+          "tcj": 4,
+          "profit": 0,
+          "prof": -14.3,
+          "total": 17,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Solar System",
+          "cloth": 8,
+          "odds": "10/1",
+          "tf": 4,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 3,
+          "jkw": [
+            1,
+            3
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            2
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 5,
+          "prof": 2.0,
+          "total": 12,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Well Dick",
+          "cloth": 9,
+          "odds": "20/1",
+          "tf": 2,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            0,
+            0
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 5,
+          "tcj": 0,
+          "profit": 0,
+          "prof": -18.0,
+          "total": 7,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Express Surprise",
+          "cloth": 10,
+          "odds": "16/1",
+          "tf": 2,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            1,
+            1
+          ],
+          "tr": 0,
+          "trw": [
+            1,
+            1
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 5,
+          "prof": 3.0,
+          "total": 7,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Patriotik",
+          "cloth": 11,
+          "odds": "10/1",
+          "tf": 4,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 3,
+          "cd_kind": "crs",
+          "jk": 0,
+          "jkw": [
+            1,
+            2
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": -13.0,
+          "total": 7,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Lord Roco",
+          "cloth": 12,
+          "odds": "150/1",
+          "tf": 1,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            0,
+            0
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": -6.0,
+          "total": 1,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Jaccours",
+          "cloth": 13,
+          "odds": "10/1",
+          "tf": 3,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": 5,
+          "fav": 0,
+          "cd": 3,
+          "cd_kind": "crs",
+          "jk": 0,
+          "jkw": [
+            1,
+            1
+          ],
+          "tr": 0,
+          "trw": [
+            1,
+            1
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 5,
+          "prof": 2.3,
+          "total": 11,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Karuma Grey",
+          "cloth": 14,
+          "odds": "33/1",
+          "tf": 1,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 3,
+          "cd_kind": "crs",
+          "jk": 0,
+          "jkw": [
+            0,
+            0
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": -6.0,
+          "total": 4,
+          "res": null,
+          "pos": 0
+        }
+      ]
+    },
+    {
+      "time": "15:15",
+      "meeting": "Musselburgh",
+      "name": "Bet Clever BetGoodwin Handicap Hurdle",
+      "class": "5",
+      "distance": "2m 3f 171y",
+      "going": "Good to soft",
+      "n": 12,
+      "top_horse": "Evenwood Sonofagun",
+      "top_total": 14,
+      "runners": [
+        {
+          "horse": "Evenwood Sonofagun",
+          "cloth": 1,
+          "odds": "5/1",
+          "tf": 4,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": 2,
+          "fav": 7,
+          "cd": 3,
+          "cd_kind": "crs",
+          "jk": 0,
+          "jkw": [
+            1,
+            1
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": -9.0,
+          "total": 14,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Watcha Snoop",
+          "cloth": 2,
+          "odds": "7/1",
+          "tf": 3,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": 5,
+          "fav": 0,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            1,
+            2
+          ],
+          "tr": 0,
+          "trw": [
+            1,
+            1
+          ],
+          "tct": 0,
+          "tcj": 5,
+          "profit": 5,
+          "prof": 11.0,
+          "total": 13,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Velvet Vulcan",
+          "cloth": 3,
+          "odds": "8/1",
+          "tf": 4,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            0,
+            1
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": -1.0,
+          "total": 4,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Hidor De Bersy",
+          "cloth": 4,
+          "odds": "6/1",
+          "tf": 2,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": 3,
+          "fav": 5,
+          "cd": 5,
+          "cd_kind": "dist",
+          "jk": 0,
+          "jkw": [
+            0,
+            0
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": 0.0,
+          "total": 12,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Karma De Cotte",
+          "cloth": 5,
+          "odds": "9/2",
+          "tf": 4,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": 1,
+          "fav": 10,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            1,
+            2
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": -3.0,
+          "total": 14,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Kinbara Firstdraft",
+          "cloth": 6,
+          "odds": "8/1",
+          "tf": 3,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 5,
+          "cd_kind": "dist",
+          "jk": 0,
+          "jkw": [
+            1,
+            1
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": 0.0,
+          "total": 8,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Half Track",
+          "cloth": 7,
+          "odds": "7/1",
+          "tf": 5,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": 4,
+          "fav": 3,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            0,
+            0
+          ],
+          "tr": 0,
+          "trw": [
+            2,
+            2
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 5,
+          "prof": 7.0,
+          "total": 13,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Big Jon",
+          "cloth": 8,
+          "odds": "12/1",
+          "tf": 3,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 5,
+          "jkw": [
+            3,
+            5
+          ],
+          "tr": 0,
+          "trw": [
+            2,
+            2
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 5,
+          "prof": 16.0,
+          "total": 13,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Dancing Fruits",
+          "cloth": 9,
+          "odds": "12/1",
+          "tf": 4,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            0,
+            0
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": -5.0,
+          "total": 4,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Jonquilla",
+          "cloth": 10,
+          "odds": "10/1",
+          "tf": 3,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            0,
+            0
+          ],
+          "tr": 0,
+          "trw": [
+            2,
+            2
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 5,
+          "prof": 16.0,
+          "total": 8,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Blazing Echo",
+          "cloth": 11,
+          "odds": "50/1",
+          "tf": 1,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            0,
+            0
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": 0.0,
+          "total": 1,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Bracing Brook",
+          "cloth": 12,
+          "odds": "50/1",
+          "tf": 1,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            0,
+            0
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": 0.0,
+          "total": 1,
+          "res": null,
+          "pos": 0
+        }
+      ]
+    },
+    {
+      "time": "15:25",
+      "meeting": "Ffos Las",
+      "name": "Golwg Gwendraeth Open NH Flat Race (GBB Race)",
+      "class": "5",
+      "distance": "1m 7f 182y",
+      "going": "Good to soft-soft in places",
+      "n": 15,
+      "top_horse": "Nothinlikehim",
+      "top_total": 37,
+      "runners": [
+        {
+          "horse": "Nothinlikehim",
+          "cloth": 1,
+          "odds": "3/1",
+          "tf": 4,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": 1,
+          "fav": 10,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 5,
+          "jkw": [
+            3,
+            13
+          ],
+          "tr": 5,
+          "trw": [
+            3,
+            18
+          ],
+          "tct": 3,
+          "tcj": 5,
+          "profit": 5,
+          "prof": 21.4,
+          "total": 37,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Forever Sam",
+          "cloth": 2,
+          "odds": "10/1",
+          "tf": 3,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            1,
+            2
+          ],
+          "tr": 3,
+          "trw": [
+            1,
+            5
+          ],
+          "tct": 4,
+          "tcj": 4,
+          "profit": 5,
+          "prof": 7.6,
+          "total": 19,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Barton Pass",
+          "cloth": 3,
+          "odds": "25/1",
+          "tf": 2,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            0,
+            0
+          ],
+          "tr": 3,
+          "trw": [
+            2,
+            3
+          ],
+          "tct": 5,
+          "tcj": 3,
+          "profit": 5,
+          "prof": 1.9,
+          "total": 18,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Road To Destiny",
+          "cloth": 4,
+          "odds": "7/2",
+          "tf": 5,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": 2,
+          "fav": 7,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 3,
+          "jkw": [
+            1,
+            4
+          ],
+          "tr": 3,
+          "trw": [
+            1,
+            5
+          ],
+          "tct": 4,
+          "tcj": 0,
+          "profit": 5,
+          "prof": 7.6,
+          "total": 27,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Top Magneto",
+          "cloth": 5,
+          "odds": "8/1",
+          "tf": 4,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 5,
+          "jkw": [
+            4,
+            11
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            1
+          ],
+          "tct": 0,
+          "tcj": 3,
+          "profit": 0,
+          "prof": -14.3,
+          "total": 12,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Fazard Rocket",
+          "cloth": 6,
+          "odds": "7/1",
+          "tf": 3,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": 5,
+          "fav": 0,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 3,
+          "jkw": [
+            2,
+            6
+          ],
+          "tr": 3,
+          "trw": [
+            1,
+            4
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 5,
+          "prof": 14.0,
+          "total": 14,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "West Of The River",
+          "cloth": 7,
+          "odds": "11/2",
+          "tf": 4,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": 3,
+          "fav": 5,
+          "cd": 5,
+          "cd_kind": "dist",
+          "jk": 0,
+          "jkw": [
+            0,
+            0
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": -9.0,
+          "total": 14,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Richmond Park",
+          "cloth": 8,
+          "odds": "33/1",
+          "tf": 3,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 5,
+          "jkw": [
+            3,
+            4
+          ],
+          "tr": 0,
+          "trw": [
+            1,
+            1
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 5,
+          "prof": 11.0,
+          "total": 13,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Just Another Month",
+          "cloth": 9,
+          "odds": "50/1",
+          "tf": 2,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 3,
+          "jkw": [
+            2,
+            3
+          ],
+          "tr": 0,
+          "trw": [
+            1,
+            1
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 5,
+          "prof": 18.0,
+          "total": 10,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Freetobe",
+          "cloth": 10,
+          "odds": "6/1",
+          "tf": 4,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": 4,
+          "fav": 3,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            0,
+            0
+          ],
+          "tr": 0,
+          "trw": [
+            1,
+            2
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": -19.0,
+          "total": 7,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Petasus",
+          "cloth": 11,
+          "odds": "33/1",
+          "tf": 3,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 3,
+          "jkw": [
+            1,
+            3
+          ],
+          "tr": 0,
+          "trw": [
+            2,
+            2
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": -17.5,
+          "total": 6,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Memphis Bel",
+          "cloth": 12,
+          "odds": "33/1",
+          "tf": 2,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            1,
+            2
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": -13.0,
+          "total": 2,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Forever Looking",
+          "cloth": 13,
+          "odds": "50/1",
+          "tf": 2,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            1,
+            1
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": -1.0,
+          "total": 2,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Mustered Chords",
+          "cloth": 14,
+          "odds": "33/1",
+          "tf": 3,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            1,
+            1
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": -7.0,
+          "total": 3,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Magna Moon",
+          "cloth": 15,
+          "odds": "50/1",
+          "tf": 2,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            0,
+            0
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": -5.0,
+          "total": 2,
+          "res": null,
+          "pos": 0
+        }
+      ]
+    },
+    {
+      "time": "17:00",
+      "meeting": "Wolverhampton",
+      "name": "AWC 1M Bonus Nursery",
+      "class": "6",
+      "distance": "1m 142y",
+      "going": "Standard",
+      "n": 13,
+      "top_horse": "Eagle Storm",
+      "top_total": 25,
+      "runners": [
+        {
+          "horse": "Eagle Storm",
+          "cloth": 1,
+          "odds": "6/4",
+          "tf": 5,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": 1,
+          "fav": 10,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            1,
+            1
+          ],
+          "tr": 5,
+          "trw": [
+            4,
+            6
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 5,
+          "prof": 20.0,
+          "total": 25,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Wild Mary's Rose",
+          "cloth": 2,
+          "odds": "10/1",
+          "tf": 3,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": 4,
+          "fav": 3,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 3,
+          "jkw": [
+            1,
+            4
+          ],
+          "tr": 3,
+          "trw": [
+            2,
+            3
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 5,
+          "prof": 14.2,
+          "total": 17,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Lopefernza",
+          "cloth": 3,
+          "odds": "5/1",
+          "tf": 3,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": 2,
+          "fav": 7,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            0,
+            1
+          ],
+          "tr": 3,
+          "trw": [
+            2,
+            4
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 5,
+          "prof": 63.0,
+          "total": 18,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Hey Dude",
+          "cloth": 4,
+          "odds": "20/1",
+          "tf": 2,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            0,
+            2
+          ],
+          "tr": 0,
+          "trw": [
+            2,
+            2
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": -1.0,
+          "total": 2,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Aminaty",
+          "cloth": 5,
+          "odds": "33/1",
+          "tf": 2,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            0,
+            0
+          ],
+          "tr": 0,
+          "trw": [
+            1,
+            2
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": -10.2,
+          "total": 2,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Sovereigns High",
+          "cloth": 6,
+          "odds": "6/1",
+          "tf": 4,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": 3,
+          "fav": 5,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            0,
+            0
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            2
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": -1.5,
+          "total": 9,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Arkenforce",
+          "cloth": 7,
+          "odds": "14/1",
+          "tf": 4,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": 5,
+          "fav": 0,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            1,
+            2
+          ],
+          "tr": 5,
+          "trw": [
+            3,
+            5
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 5,
+          "prof": 9.0,
+          "total": 14,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Passerine",
+          "cloth": 8,
+          "odds": "16/1",
+          "tf": 3,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            1,
+            2
+          ],
+          "tr": 3,
+          "trw": [
+            1,
+            3
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 5,
+          "prof": 8.5,
+          "total": 11,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Cinq Coins",
+          "cloth": 9,
+          "odds": "16/1",
+          "tf": 3,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 3,
+          "jkw": [
+            2,
+            3
+          ],
+          "tr": 0,
+          "trw": [
+            1,
+            1
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": -7.2,
+          "total": 6,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Agnes Hathaway",
+          "cloth": 10,
+          "odds": "20/1",
+          "tf": 2,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            1,
+            2
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": -3.0,
+          "total": 2,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Storm Force Ten",
+          "cloth": 11,
+          "odds": "20/1",
+          "tf": 2,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            0,
+            0
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": -4.0,
+          "total": 2,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Stansfield Dream",
+          "cloth": 12,
+          "odds": "16/1",
+          "tf": 3,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            0,
+            0
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": -3.0,
+          "total": 3,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Alice Rocks",
+          "cloth": 13,
+          "odds": "20/1",
+          "tf": 2,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            0,
+            0
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": -7.0,
+          "total": 2,
+          "res": null,
+          "pos": 0
+        }
+      ]
+    },
+    {
+      "time": "18:00",
+      "meeting": "Wolverhampton",
+      "name": "All Weather Championship 'Confined' Maiden Fillies' Stakes (GBB Race)",
+      "class": "3",
+      "distance": "7f 36y",
+      "going": "Standard",
+      "n": 10,
+      "top_horse": "Ambience",
+      "top_total": 23,
+      "runners": [
+        {
+          "horse": "Ambience",
+          "cloth": 1,
+          "odds": "11/4",
+          "tf": 5,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": 1,
+          "fav": 10,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 3,
+          "jkw": [
+            1,
+            4
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            1
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 5,
+          "prof": 2.0,
+          "total": 23,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Taaeqaa",
+          "cloth": 2,
+          "odds": "5/1",
+          "tf": 4,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": 3,
+          "fav": 5,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            1,
+            2
+          ],
+          "tr": 3,
+          "trw": [
+            0,
+            4
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 5,
+          "prof": 18.5,
+          "total": 17,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Saffron Bay",
+          "cloth": 3,
+          "odds": "7/1",
+          "tf": 3,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": 5,
+          "fav": 0,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            0,
+            0
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": -4.0,
+          "total": 3,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Angelcatcher",
+          "cloth": 4,
+          "odds": "7/2",
+          "tf": 4,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": 2,
+          "fav": 7,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            1,
+            2
+          ],
+          "tr": 0,
+          "trw": [
+            1,
+            2
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 5,
+          "prof": 5.4,
+          "total": 16,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Harpers Wonder",
+          "cloth": 5,
+          "odds": "66/1",
+          "tf": 2,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            2,
+            2
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            2
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": -2.0,
+          "total": 2,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Goldsmith Avenue",
+          "cloth": 6,
+          "odds": "150/1",
+          "tf": 2,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            0,
+            0
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": -18.0,
+          "total": 2,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Never In Question",
+          "cloth": 7,
+          "odds": "5/1",
+          "tf": 4,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": 4,
+          "fav": 3,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 3,
+          "jkw": [
+            1,
+            4
+          ],
+          "tr": 0,
+          "trw": [
+            1,
+            1
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": -13.0,
+          "total": 10,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Astral Mist",
+          "cloth": 8,
+          "odds": "14/1",
+          "tf": 3,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 3,
+          "jkw": [
+            2,
+            3
+          ],
+          "tr": 0,
+          "trw": [
+            1,
+            1
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": -18.9,
+          "total": 6,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Spell Catcher",
+          "cloth": 9,
+          "odds": "10/1",
+          "tf": 3,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            1,
+            2
+          ],
+          "tr": 3,
+          "trw": [
+            1,
+            3
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 5,
+          "prof": 8.5,
+          "total": 11,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Girl From Havana",
+          "cloth": 10,
+          "odds": "12/1",
+          "tf": 4,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            0,
+            1
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            1
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 5,
+          "prof": 1.0,
+          "total": 9,
+          "res": null,
+          "pos": 0
+        }
+      ]
+    },
+    {
+      "time": "18:30",
+      "meeting": "Wolverhampton",
+      "name": "Season 14 Finals Day - Newcastle 26th March 2027 Handicap",
+      "class": "5",
+      "distance": "7f 36y",
+      "going": "Standard",
+      "n": 12,
+      "top_horse": "Mythical Composer",
+      "top_total": 24,
+      "runners": [
+        {
+          "horse": "Mumayaz",
+          "cloth": 1,
+          "odds": "33/1",
+          "tf": 2,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 5,
+          "cd_kind": "dist",
+          "jk": 0,
+          "jkw": [
+            0,
+            0
+          ],
+          "tr": 3,
+          "trw": [
+            2,
+            3
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": -21.2,
+          "total": 10,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Follow Your Heart",
+          "cloth": 2,
+          "odds": "33/1",
+          "tf": 2,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 10,
+          "cd_kind": "cd",
+          "jk": 3,
+          "jkw": [
+            1,
+            4
+          ],
+          "tr": 0,
+          "trw": [
+            2,
+            2
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": -1.0,
+          "total": 15,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Bold Suitor",
+          "cloth": 3,
+          "odds": "20/1",
+          "tf": 3,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 10,
+          "cd_kind": "cd",
+          "jk": 0,
+          "jkw": [
+            1,
+            1
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": -4.0,
+          "total": 13,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Francesi",
+          "cloth": 4,
+          "odds": "20/1",
+          "tf": 2,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            0,
+            0
+          ],
+          "tr": 3,
+          "trw": [
+            2,
+            3
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": -21.2,
+          "total": 5,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Giorgio M",
+          "cloth": 5,
+          "odds": "6/1",
+          "tf": 3,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": 4,
+          "fav": 3,
+          "cd": 10,
+          "cd_kind": "cd",
+          "jk": 0,
+          "jkw": [
+            1,
+            2
+          ],
+          "tr": 0,
+          "trw": [
+            2,
+            2
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": -1.0,
+          "total": 16,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "This Farh",
+          "cloth": 6,
+          "odds": "6/1",
+          "tf": 3,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": 5,
+          "fav": 0,
+          "cd": 5,
+          "cd_kind": "dist",
+          "jk": 0,
+          "jkw": [
+            0,
+            0
+          ],
+          "tr": 3,
+          "trw": [
+            2,
+            4
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 5,
+          "prof": 63.0,
+          "total": 16,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "City Cyclone",
+          "cloth": 7,
+          "odds": "50/1",
+          "tf": 2,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 10,
+          "cd_kind": "cd",
+          "jk": 0,
+          "jkw": [
+            0,
+            1
+          ],
+          "tr": 3,
+          "trw": [
+            2,
+            3
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": -21.2,
+          "total": 15,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Red Hat Eagle",
+          "cloth": 8,
+          "odds": "6/1",
+          "tf": 5,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": 3,
+          "fav": 5,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            1,
+            2
+          ],
+          "tr": 5,
+          "trw": [
+            3,
+            5
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 5,
+          "prof": 9.0,
+          "total": 20,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Queue Dos",
+          "cloth": 9,
+          "odds": "4/1",
+          "tf": 3,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": 2,
+          "fav": 7,
+          "cd": 10,
+          "cd_kind": "cd",
+          "jk": 0,
+          "jkw": [
+            0,
+            0
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": -11.0,
+          "total": 20,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Mythical Composer",
+          "cloth": 10,
+          "odds": "9/4",
+          "tf": 4,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": 1,
+          "fav": 10,
+          "cd": 5,
+          "cd_kind": "dist",
+          "jk": 0,
+          "jkw": [
+            0,
+            0
+          ],
+          "tr": 0,
+          "trw": [
+            1,
+            2
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 5,
+          "prof": 8.0,
+          "total": 24,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Tea Sea",
+          "cloth": 11,
+          "odds": "8/1",
+          "tf": 2,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 10,
+          "cd_kind": "cd",
+          "jk": 0,
+          "jkw": [
+            0,
+            1
+          ],
+          "tr": 3,
+          "trw": [
+            2,
+            3
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": -21.2,
+          "total": 15,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "The Childe Of Hale",
+          "cloth": 12,
+          "odds": "25/1",
+          "tf": 3,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 5,
+          "cd_kind": "dist",
+          "jk": 0,
+          "jkw": [
+            1,
+            2
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": -14.0,
+          "total": 8,
+          "res": null,
+          "pos": 0
+        }
+      ]
+    },
+    {
+      "time": "19:00",
+      "meeting": "Wolverhampton",
+      "name": "Midnite It's Actually Pretty Good Handicap (GBBPlus Race)",
+      "class": "2",
+      "distance": "2m 120y",
+      "going": "Standard",
+      "n": 10,
+      "top_horse": "Manxman",
+      "top_total": 26,
+      "runners": [
+        {
+          "horse": "Charging Thunder",
+          "cloth": 1,
+          "odds": "7/1",
+          "tf": 3,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": 5,
+          "fav": 0,
+          "cd": 5,
+          "cd_kind": "dist",
+          "jk": 0,
+          "jkw": [
+            0,
+            0
+          ],
+          "tr": 5,
+          "trw": [
+            3,
+            6
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": -7.0,
+          "total": 13,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Manxman",
+          "cloth": 2,
+          "odds": "11/4",
+          "tf": 3,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": 1,
+          "fav": 10,
+          "cd": 5,
+          "cd_kind": "dist",
+          "jk": 0,
+          "jkw": [
+            0,
+            0
+          ],
+          "tr": 3,
+          "trw": [
+            0,
+            4
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 5,
+          "prof": 18.5,
+          "total": 26,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Sax Appeal",
+          "cloth": 3,
+          "odds": "50/1",
+          "tf": 3,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 5,
+          "cd_kind": "dist",
+          "jk": 3,
+          "jkw": [
+            1,
+            4
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": -2.0,
+          "total": 11,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Atherstone Warrior",
+          "cloth": 4,
+          "odds": "11/2",
+          "tf": 4,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": 3,
+          "fav": 5,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 3,
+          "jkw": [
+            0,
+            3
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": -1.0,
+          "total": 12,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Spartan Army",
+          "cloth": 5,
+          "odds": "33/1",
+          "tf": 2,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 5,
+          "cd_kind": "dist",
+          "jk": 0,
+          "jkw": [
+            0,
+            0
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            1
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": -11.0,
+          "total": 7,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Solarize",
+          "cloth": 6,
+          "odds": "7/1",
+          "tf": 4,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 3,
+          "cd_kind": "crs",
+          "jk": 0,
+          "jkw": [
+            1,
+            2
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": -11.0,
+          "total": 7,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Littlecote",
+          "cloth": 7,
+          "odds": "15/2",
+          "tf": 2,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            0,
+            0
+          ],
+          "tr": 0,
+          "trw": [
+            1,
+            2
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": -10.2,
+          "total": 2,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Affettuoso",
+          "cloth": 8,
+          "odds": "6/1",
+          "tf": 5,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": 4,
+          "fav": 3,
+          "cd": 10,
+          "cd_kind": "cd",
+          "jk": 0,
+          "jkw": [
+            1,
+            2
+          ],
+          "tr": 0,
+          "trw": [
+            1,
+            2
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 5,
+          "prof": 4.0,
+          "total": 23,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Tactician",
+          "cloth": 9,
+          "odds": "9/2",
+          "tf": 4,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": 2,
+          "fav": 7,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            0,
+            0
+          ],
+          "tr": 0,
+          "trw": [
+            1,
+            2
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": -10.2,
+          "total": 11,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Deira Mile",
+          "cloth": 10,
+          "odds": "20/1",
+          "tf": 2,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            0,
+            0
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": -7.0,
+          "total": 2,
+          "res": null,
+          "pos": 0
+        }
+      ]
+    },
+    {
+      "time": "19:30",
+      "meeting": "Wolverhampton",
+      "name": "Midnite Built Different Handicap",
+      "class": "3",
+      "distance": "6f 20y",
+      "going": "Standard",
+      "n": 9,
+      "top_horse": "Desert Falcon",
+      "top_total": 26,
+      "runners": [
+        {
+          "horse": "Knebworth",
+          "cloth": 1,
+          "odds": "11/2",
+          "tf": 4,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": 3,
+          "fav": 5,
+          "cd": 10,
+          "cd_kind": "cd",
+          "jk": 0,
+          "jkw": [
+            0,
+            0
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": -7.0,
+          "total": 19,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Desert Falcon",
+          "cloth": 2,
+          "odds": "9/2",
+          "tf": 4,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": 2,
+          "fav": 7,
+          "cd": 5,
+          "cd_kind": "dist",
+          "jk": 0,
+          "jkw": [
+            1,
+            1
+          ],
+          "tr": 5,
+          "trw": [
+            3,
+            3
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 5,
+          "prof": 13.0,
+          "total": 26,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Makerstoun",
+          "cloth": 3,
+          "odds": "2/1",
+          "tf": 3,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": 1,
+          "fav": 10,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            0,
+            0
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": -2.0,
+          "total": 13,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Alfa Kellenic",
+          "cloth": 4,
+          "odds": "13/2",
+          "tf": 5,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": 5,
+          "fav": 0,
+          "cd": 5,
+          "cd_kind": "dist",
+          "jk": 0,
+          "jkw": [
+            1,
+            2
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": -14.0,
+          "total": 10,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Seven Questions",
+          "cloth": 5,
+          "odds": "16/1",
+          "tf": 2,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 5,
+          "cd_kind": "dist",
+          "jk": 0,
+          "jkw": [
+            1,
+            2
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": -4.0,
+          "total": 7,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "El Bufalo",
+          "cloth": 6,
+          "odds": "8/1",
+          "tf": 3,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 3,
+          "cd_kind": "crs",
+          "jk": 0,
+          "jkw": [
+            0,
+            0
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": -5.0,
+          "total": 6,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Silent Strike",
+          "cloth": 7,
+          "odds": "11/2",
+          "tf": 3,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": 4,
+          "fav": 3,
+          "cd": 5,
+          "cd_kind": "dist",
+          "jk": 3,
+          "jkw": [
+            0,
+            3
+          ],
+          "tr": 0,
+          "trw": [
+            1,
+            2
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": -10.2,
+          "total": 14,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Paris Babe",
+          "cloth": 8,
+          "odds": "33/1",
+          "tf": 3,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 5,
+          "cd_kind": "dist",
+          "jk": 3,
+          "jkw": [
+            2,
+            3
+          ],
+          "tr": 5,
+          "trw": [
+            3,
+            6
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": -7.0,
+          "total": 16,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Jel Pepper",
+          "cloth": 9,
+          "odds": "25/1",
+          "tf": 2,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 5,
+          "cd_kind": "dist",
+          "jk": 3,
+          "jkw": [
+            1,
+            4
+          ],
+          "tr": 0,
+          "trw": [
+            1,
+            1
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": -4.7,
+          "total": 10,
+          "res": null,
+          "pos": 0
+        }
+      ]
+    },
+    {
+      "time": "20:00",
+      "meeting": "Wolverhampton",
+      "name": "AWC Season 14 Handicap",
+      "class": "6",
+      "distance": "1m 142y",
+      "going": "Standard",
+      "n": 12,
+      "top_horse": "Karakula Dancer",
+      "top_total": 30,
+      "runners": [
+        {
+          "horse": "Karakula Dancer",
+          "cloth": 1,
+          "odds": "11/4",
+          "tf": 5,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": 1,
+          "fav": 10,
+          "cd": 10,
+          "cd_kind": "cd",
+          "jk": 0,
+          "jkw": [
+            0,
+            1
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            1
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 5,
+          "prof": 11.0,
+          "total": 30,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Snaafy",
+          "cloth": 2,
+          "odds": "10/1",
+          "tf": 4,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": 5,
+          "fav": 0,
+          "cd": 10,
+          "cd_kind": "cd",
+          "jk": 3,
+          "jkw": [
+            1,
+            4
+          ],
+          "tr": 3,
+          "trw": [
+            2,
+            4
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 5,
+          "prof": 63.0,
+          "total": 25,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Aneirin's Sword",
+          "cloth": 3,
+          "odds": "33/1",
+          "tf": 2,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 10,
+          "cd_kind": "cd",
+          "jk": 0,
+          "jkw": [
+            1,
+            2
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": -4.0,
+          "total": 12,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Sorted",
+          "cloth": 4,
+          "odds": "16/1",
+          "tf": 2,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            0,
+            2
+          ],
+          "tr": 0,
+          "trw": [
+            2,
+            2
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": -1.0,
+          "total": 2,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Sunshine And Roses",
+          "cloth": 5,
+          "odds": "50/1",
+          "tf": 2,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 10,
+          "cd_kind": "cd",
+          "jk": 0,
+          "jkw": [
+            0,
+            0
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": -8.0,
+          "total": 12,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Lapidarist",
+          "cloth": 6,
+          "odds": "20/1",
+          "tf": 2,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            2,
+            2
+          ],
+          "tr": 3,
+          "trw": [
+            0,
+            3
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 5,
+          "prof": 7.6,
+          "total": 10,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Mooncoin",
+          "cloth": 7,
+          "odds": "10/3",
+          "tf": 4,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": 2,
+          "fav": 7,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 3,
+          "jkw": [
+            2,
+            3
+          ],
+          "tr": 0,
+          "trw": [
+            1,
+            1
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": -0.8,
+          "total": 14,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Bennyworth",
+          "cloth": 8,
+          "odds": "7/2",
+          "tf": 3,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": 3,
+          "fav": 5,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            0,
+            0
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": -4.0,
+          "total": 8,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Thestral",
+          "cloth": 9,
+          "odds": "14/1",
+          "tf": 3,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            0,
+            1
+          ],
+          "tr": 3,
+          "trw": [
+            2,
+            3
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": -21.2,
+          "total": 6,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "New Bay Star",
+          "cloth": 10,
+          "odds": "10/1",
+          "tf": 3,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": 4,
+          "fav": 3,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            0,
+            0
+          ],
+          "tr": 5,
+          "trw": [
+            3,
+            5
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 5,
+          "prof": 9.0,
+          "total": 16,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Metallic",
+          "cloth": 11,
+          "odds": "16/1",
+          "tf": 3,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 3,
+          "jkw": [
+            1,
+            4
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": -18.0,
+          "total": 6,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Battle Hymn",
+          "cloth": 12,
+          "odds": "16/1",
+          "tf": 3,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            0,
+            0
+          ],
+          "tr": 3,
+          "trw": [
+            0,
+            3
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 5,
+          "prof": 7.6,
+          "total": 11,
+          "res": null,
+          "pos": 0
+        }
+      ]
+    },
+    {
+      "time": "20:30",
+      "meeting": "Wolverhampton",
+      "name": "Midnite: Built For 2026 Not 2006 Handicap",
+      "class": "6",
+      "distance": "1m 4f 51y",
+      "going": "Standard",
+      "n": 11,
+      "top_horse": "Forever Perfect",
+      "top_total": 28,
+      "runners": [
+        {
+          "horse": "Forever Perfect",
+          "cloth": 1,
+          "odds": "5/1",
+          "tf": 3,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": 2,
+          "fav": 7,
+          "cd": 10,
+          "cd_kind": "cd",
+          "jk": 3,
+          "jkw": [
+            1,
+            4
+          ],
+          "tr": 0,
+          "trw": [
+            2,
+            2
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 5,
+          "prof": 16.0,
+          "total": 28,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Far Far Out",
+          "cloth": 2,
+          "odds": "15/8",
+          "tf": 4,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": 1,
+          "fav": 10,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            0,
+            1
+          ],
+          "tr": 3,
+          "trw": [
+            2,
+            3
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": -21.2,
+          "total": 17,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Timely Salute",
+          "cloth": 3,
+          "odds": "6/1",
+          "tf": 4,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": 3,
+          "fav": 5,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            0,
+            0
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": -7.0,
+          "total": 9,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Cosmic Man",
+          "cloth": 4,
+          "odds": "6/1",
+          "tf": 3,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": 4,
+          "fav": 3,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            1,
+            2
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": -3.0,
+          "total": 6,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Amrum",
+          "cloth": 5,
+          "odds": "33/1",
+          "tf": 2,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            1,
+            1
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": -18.0,
+          "total": 2,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Arouse",
+          "cloth": 6,
+          "odds": "8/1",
+          "tf": 5,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            1,
+            2
+          ],
+          "tr": 3,
+          "trw": [
+            0,
+            3
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 5,
+          "prof": 7.6,
+          "total": 13,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Baron Wagstaff",
+          "cloth": 7,
+          "odds": "8/1",
+          "tf": 3,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": 5,
+          "fav": 0,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            0,
+            0
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": -3.0,
+          "total": 3,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Galistra",
+          "cloth": 8,
+          "odds": "100/1",
+          "tf": 1,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 3,
+          "jkw": [
+            1,
+            4
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": -8.0,
+          "total": 4,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Marveling",
+          "cloth": 9,
+          "odds": "25/1",
+          "tf": 2,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            1,
+            1
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": -4.0,
+          "total": 2,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Corduroy",
+          "cloth": 10,
+          "odds": "50/1",
+          "tf": 2,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            0,
+            1
+          ],
+          "tr": 0,
+          "trw": [
+            0,
+            0
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": -4.0,
+          "total": 2,
+          "res": null,
+          "pos": 0
+        },
+        {
+          "horse": "Venturing",
+          "cloth": 11,
+          "odds": "8/1",
+          "tf": 3,
+          "rp": 0,
+          "rpr": null,
+          "fav_rank": null,
+          "fav": 0,
+          "cd": 0,
+          "cd_kind": "",
+          "jk": 0,
+          "jkw": [
+            0,
+            0
+          ],
+          "tr": 3,
+          "trw": [
+            2,
+            3
+          ],
+          "tct": 0,
+          "tcj": 0,
+          "profit": 0,
+          "prof": -21.2,
+          "total": 6,
+          "res": null,
+          "pos": 0
+        }
+      ]
+    }
+  ]
+}
