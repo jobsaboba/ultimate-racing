@@ -1,6 +1,6 @@
 {
   "date": "2026-12-07",
-  "generated": "2026-12-07T13:31:19+00:00",
+  "generated": "2026-12-07T14:01:39+00:00",
   "max": 55,
   "money": {
     "bank_start": 1.35,
@@ -38,8 +38,8 @@
         "total": 36,
         "race_time": "13:25",
         "race_meeting": "Ffos Las",
-        "res": "PENDING",
-        "pos": 0,
+        "res": "LOSE",
+        "pos": 4,
         "stake": 0.09,
         "returned": 0.0
       },
@@ -2120,8 +2120,8 @@
           "profit": 5,
           "prof": 21.4,
           "total": 36,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 4
         },
         {
           "horse": "Minella Premier",
@@ -2149,8 +2149,8 @@
           "profit": 5,
           "prof": 14.0,
           "total": 26,
-          "res": null,
-          "pos": 0
+          "res": "WIN",
+          "pos": 1
         },
         {
           "horse": "Litaque",
@@ -2178,8 +2178,8 @@
           "profit": 0,
           "prof": -6.0,
           "total": 13,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 10
         },
         {
           "horse": "Salvador Lord",
@@ -2207,7 +2207,7 @@
           "profit": 0,
           "prof": -14.3,
           "total": 12,
-          "res": null,
+          "res": "LOSE",
           "pos": 0
         },
         {
@@ -2236,8 +2236,8 @@
           "profit": 0,
           "prof": -4.0,
           "total": 6,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 12
         },
         {
           "horse": "Karaka De Thaix",
@@ -2265,8 +2265,8 @@
           "profit": 5,
           "prof": 7.6,
           "total": 26,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 8
         },
         {
           "horse": "Kappa Des Mottes",
@@ -2294,8 +2294,8 @@
           "profit": 5,
           "prof": 18.0,
           "total": 12,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 6
         },
         {
           "horse": "Lil Fortune",
@@ -2323,8 +2323,8 @@
           "profit": 0,
           "prof": -3.0,
           "total": 15,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 7
         },
         {
           "horse": "Just For Dad",
@@ -2352,8 +2352,8 @@
           "profit": 0,
           "prof": -3.0,
           "total": 9,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 3
         },
         {
           "horse": "Feel No Fear",
@@ -2381,8 +2381,8 @@
           "profit": 5,
           "prof": 9.3,
           "total": 12,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 9
         },
         {
           "horse": "Honest John",
@@ -2410,8 +2410,8 @@
           "profit": 0,
           "prof": -8.5,
           "total": 5,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 14
         },
         {
           "horse": "Seanchai",
@@ -2439,8 +2439,8 @@
           "profit": 5,
           "prof": 11.8,
           "total": 11,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 5
         },
         {
           "horse": "Sirgreg",
@@ -2468,8 +2468,8 @@
           "profit": 5,
           "prof": 2.0,
           "total": 8,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 11
         },
         {
           "horse": "George's Maze",
@@ -2497,8 +2497,8 @@
           "profit": 0,
           "prof": -8.5,
           "total": 1,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 13
         },
         {
           "horse": "Mybluesuedeshoes",
@@ -2526,8 +2526,8 @@
           "profit": 5,
           "prof": 9.3,
           "total": 11,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 2
         },
         {
           "horse": "The Fate Of Ovilia",
@@ -2555,8 +2555,8 @@
           "profit": 0,
           "prof": -6.0,
           "total": 1,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 15
         }
       ]
     },
