@@ -1,6 +1,6 @@
 {
   "date": "2026-12-07",
-  "generated": "2026-12-07T19:31:28+00:00",
+  "generated": "2026-12-07T20:01:32+00:00",
   "max": 55,
   "money": {
     "bank_start": 1.35,
@@ -126,8 +126,8 @@
         "total": 30,
         "race_time": "19:30",
         "race_meeting": "Wolverhampton",
-        "res": "PENDING",
-        "pos": 0,
+        "res": "LOSE",
+        "pos": 5,
         "stake": 0.09,
         "returned": 0.0
       },
@@ -6929,8 +6929,8 @@
           "profit": 0,
           "prof": -7.0,
           "total": 23,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 7
         },
         {
           "horse": "Desert Falcon",
@@ -6958,8 +6958,8 @@
           "profit": 5,
           "prof": 13.0,
           "total": 30,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 5
         },
         {
           "horse": "Makerstoun",
@@ -6987,8 +6987,8 @@
           "profit": 0,
           "prof": -2.0,
           "total": 15,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 3
         },
         {
           "horse": "Alfa Kellenic",
@@ -7016,8 +7016,8 @@
           "profit": 0,
           "prof": -14.0,
           "total": 15,
-          "res": null,
-          "pos": 0
+          "res": "WIN",
+          "pos": 1
         },
         {
           "horse": "Seven Questions",
@@ -7045,8 +7045,8 @@
           "profit": 0,
           "prof": -4.0,
           "total": 10,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 4
         },
         {
           "horse": "El Bufalo",
@@ -7074,8 +7074,8 @@
           "profit": 0,
           "prof": -5.0,
           "total": 10,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 9
         },
         {
           "horse": "Silent Strike",
@@ -7103,8 +7103,8 @@
           "profit": 0,
           "prof": -10.2,
           "total": 17,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 8
         },
         {
           "horse": "Paris Babe",
@@ -7132,8 +7132,8 @@
           "profit": 0,
           "prof": -7.0,
           "total": 20,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 2
         },
         {
           "horse": "Jel Pepper",
@@ -7161,8 +7161,8 @@
           "profit": 0,
           "prof": -4.7,
           "total": 13,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 6
         }
       ]
     },
