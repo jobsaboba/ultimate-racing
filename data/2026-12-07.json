@@ -1,6 +1,6 @@
 {
   "date": "2026-12-07",
-  "generated": "2026-12-07T20:31:26+00:00",
+  "generated": "2026-12-07T21:01:31+00:00",
   "max": 55,
   "money": {
     "bank_start": 1.35,
@@ -137,8 +137,8 @@
         "total": 33,
         "race_time": "20:30",
         "race_meeting": "Wolverhampton",
-        "res": "PENDING",
-        "pos": 0,
+        "res": "LOSE",
+        "pos": 9,
         "stake": 0.09,
         "returned": 0.0
       }
@@ -7564,8 +7564,8 @@
           "profit": 5,
           "prof": 16.0,
           "total": 33,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 9
         },
         {
           "horse": "Far Far Out",
@@ -7593,8 +7593,8 @@
           "profit": 0,
           "prof": -21.2,
           "total": 18,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 2
         },
         {
           "horse": "Timely Salute",
@@ -7622,8 +7622,8 @@
           "profit": 0,
           "prof": -7.0,
           "total": 11,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 7
         },
         {
           "horse": "Cosmic Man",
@@ -7651,8 +7651,8 @@
           "profit": 0,
           "prof": -3.0,
           "total": 9,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 3
         },
         {
           "horse": "Amrum",
@@ -7680,8 +7680,8 @@
           "profit": 0,
           "prof": -18.0,
           "total": 6,
-          "res": null,
-          "pos": 0
+          "res": "WIN",
+          "pos": 1
         },
         {
           "horse": "Arouse",
@@ -7709,8 +7709,8 @@
           "profit": 5,
           "prof": 7.6,
           "total": 14,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 5
         },
         {
           "horse": "Baron Wagstaff",
@@ -7738,8 +7738,8 @@
           "profit": 0,
           "prof": -3.0,
           "total": 4,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 4
         },
         {
           "horse": "Marveling",
@@ -7767,8 +7767,8 @@
           "profit": 0,
           "prof": -4.0,
           "total": 4,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 10
         },
         {
           "horse": "Corduroy",
@@ -7796,8 +7796,8 @@
           "profit": 0,
           "prof": -4.0,
           "total": 5,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 8
         },
         {
           "horse": "Venturing",
@@ -7825,8 +7825,8 @@
           "profit": 0,
           "prof": -21.2,
           "total": 10,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 6
         }
       ]
     }
