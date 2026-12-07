@@ -1,6 +1,6 @@
 {
   "date": "2026-12-07",
-  "generated": "2026-12-07T15:31:32+00:00",
+  "generated": "2026-12-07T17:31:26+00:00",
   "max": 55,
   "money": {
     "bank_start": 1.35,
@@ -5601,8 +5601,8 @@
           "profit": 5,
           "prof": 20.0,
           "total": 30,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 2
         },
         {
           "horse": "Wild Mary's Rose",
@@ -5630,8 +5630,8 @@
           "profit": 5,
           "prof": 14.2,
           "total": 17,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 7
         },
         {
           "horse": "Lopefernza",
@@ -5659,8 +5659,8 @@
           "profit": 5,
           "prof": 63.0,
           "total": 19,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 4
         },
         {
           "horse": "Hey Dude",
@@ -5688,8 +5688,8 @@
           "profit": 0,
           "prof": -1.0,
           "total": 2,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 9
         },
         {
           "horse": "Aminaty",
@@ -5717,8 +5717,8 @@
           "profit": 0,
           "prof": -10.2,
           "total": 5,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 13
         },
         {
           "horse": "Sovereigns High",
@@ -5746,8 +5746,8 @@
           "profit": 0,
           "prof": -1.5,
           "total": 11,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 3
         },
         {
           "horse": "Arkenforce",
@@ -5775,8 +5775,8 @@
           "profit": 5,
           "prof": 9.0,
           "total": 14,
-          "res": null,
-          "pos": 0
+          "res": "WIN",
+          "pos": 1
         },
         {
           "horse": "Passerine",
@@ -5804,8 +5804,8 @@
           "profit": 5,
           "prof": 8.5,
           "total": 14,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 5
         },
         {
           "horse": "Cinq Coins",
@@ -5833,8 +5833,8 @@
           "profit": 0,
           "prof": -7.2,
           "total": 8,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 12
         },
         {
           "horse": "Agnes Hathaway",
@@ -5862,8 +5862,8 @@
           "profit": 0,
           "prof": -3.0,
           "total": 2,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 10
         },
         {
           "horse": "Storm Force Ten",
@@ -5891,8 +5891,8 @@
           "profit": 0,
           "prof": -4.0,
           "total": 6,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 6
         },
         {
           "horse": "Stansfield Dream",
@@ -5920,8 +5920,8 @@
           "profit": 0,
           "prof": -3.0,
           "total": 7,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 8
         },
         {
           "horse": "Alice Rocks",
@@ -5949,8 +5949,8 @@
           "profit": 0,
           "prof": -7.0,
           "total": 2,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 11
         }
       ]
     },
