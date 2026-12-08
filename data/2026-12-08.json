@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "generated": "2026-12-08T16:01:40+00:00",
+  "generated": "2026-12-08T16:31:34+00:00",
   "max": 55,
   "money": {
     "bank_start": 0.36,
@@ -71,8 +71,8 @@
         "total": 21,
         "race_time": "16:15",
         "race_meeting": "Southwell",
-        "res": "PENDING",
-        "pos": 0,
+        "res": "LOSE",
+        "pos": 4,
         "stake": 0.03,
         "returned": 0.0
       },
@@ -4360,8 +4360,8 @@
           "profit": 0,
           "prof": -15.2,
           "total": 15,
-          "res": null,
-          "pos": 0
+          "res": "WIN",
+          "pos": 1
         },
         {
           "horse": "Fawaz",
@@ -4389,8 +4389,8 @@
           "profit": 5,
           "prof": 0.3,
           "total": 21,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 4
         },
         {
           "horse": "Pintatthepike",
@@ -4418,8 +4418,8 @@
           "profit": 5,
           "prof": 1.0,
           "total": 19,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 7
         },
         {
           "horse": "Marquis de Sade",
@@ -4447,8 +4447,8 @@
           "profit": 0,
           "prof": -2.0,
           "total": 9,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 6
         },
         {
           "horse": "Askara",
@@ -4476,8 +4476,8 @@
           "profit": 0,
           "prof": -15.0,
           "total": 10,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 2
         },
         {
           "horse": "Another Festival",
@@ -4505,8 +4505,8 @@
           "profit": 0,
           "prof": -3.0,
           "total": 6,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 3
         },
         {
           "horse": "Jr's Dream",
@@ -4534,8 +4534,8 @@
           "profit": 5,
           "prof": 16.0,
           "total": 14,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 5
         },
         {
           "horse": "Annayalla",
@@ -4563,8 +4563,8 @@
           "profit": 0,
           "prof": -2.0,
           "total": 3,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 8
         }
       ]
     },
