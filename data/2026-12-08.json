@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "generated": "2026-12-08T14:01:37+00:00",
+  "generated": "2026-12-08T14:31:33+00:00",
   "max": 55,
   "money": {
     "bank_start": 0.36,
@@ -16,7 +16,7 @@
         "total": 21,
         "race_time": "14:17",
         "race_meeting": "Fontwell",
-        "res": "PENDING",
+        "res": "LOSE",
         "pos": 0,
         "stake": 0.03,
         "returned": 0.0
@@ -1904,7 +1904,7 @@
           "profit": 0,
           "prof": -3.0,
           "total": 21,
-          "res": null,
+          "res": "LOSE",
           "pos": 0
         },
         {
@@ -1933,8 +1933,8 @@
           "profit": 0,
           "prof": -3.0,
           "total": 12,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 5
         },
         {
           "horse": "Shengai Enki",
@@ -1962,8 +1962,8 @@
           "profit": 0,
           "prof": -3.0,
           "total": 16,
-          "res": null,
-          "pos": 0
+          "res": "WIN",
+          "pos": 1
         },
         {
           "horse": "County Champs",
@@ -1991,8 +1991,8 @@
           "profit": 5,
           "prof": 4.0,
           "total": 19,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 3
         },
         {
           "horse": "Mutley Crew",
@@ -2020,8 +2020,8 @@
           "profit": 0,
           "prof": -8.0,
           "total": 13,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 2
         },
         {
           "horse": "Brave Jen",
@@ -2049,8 +2049,8 @@
           "profit": 0,
           "prof": -1.0,
           "total": 5,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 4
         },
         {
           "horse": "Hillwalk",
@@ -2078,8 +2078,8 @@
           "profit": 0,
           "prof": -19.5,
           "total": 15,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 6
         },
         {
           "horse": "Walkinthecotswolds",
@@ -2107,7 +2107,7 @@
           "profit": 5,
           "prof": 2.0,
           "total": 7,
-          "res": null,
+          "res": "LOSE",
           "pos": 0
         }
       ]
