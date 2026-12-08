@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "generated": "2026-12-08T18:01:39+00:00",
+  "generated": "2026-12-08T19:01:45+00:00",
   "max": 55,
   "money": {
     "bank_start": 0.36,
@@ -6307,8 +6307,8 @@
           "profit": 5,
           "prof": 28.3,
           "total": 33,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 5
         },
         {
           "horse": "Palms Oasis",
@@ -6336,8 +6336,8 @@
           "profit": 5,
           "prof": 0.9,
           "total": 20,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 2
         },
         {
           "horse": "Javelot",
@@ -6365,8 +6365,8 @@
           "profit": 5,
           "prof": 6.8,
           "total": 21,
-          "res": null,
-          "pos": 0
+          "res": "WIN",
+          "pos": 1
         },
         {
           "horse": "Chief Minister",
@@ -6394,8 +6394,8 @@
           "profit": 0,
           "prof": -2.8,
           "total": 6,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 10
         },
         {
           "horse": "Marhaba Ya Tayib",
@@ -6423,8 +6423,8 @@
           "profit": 5,
           "prof": 7.0,
           "total": 7,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 12
         },
         {
           "horse": "Laylaty",
@@ -6452,8 +6452,8 @@
           "profit": 0,
           "prof": -8.0,
           "total": 11,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 4
         },
         {
           "horse": "Wild Terrain",
@@ -6481,8 +6481,8 @@
           "profit": 0,
           "prof": -4.0,
           "total": 5,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 7
         },
         {
           "horse": "Diamond Blue Point",
@@ -6510,8 +6510,8 @@
           "profit": 0,
           "prof": -18.0,
           "total": 9,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 3
         },
         {
           "horse": "Artemis Star",
@@ -6539,8 +6539,8 @@
           "profit": 0,
           "prof": -4.0,
           "total": 6,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 8
         },
         {
           "horse": "First Mate",
@@ -6568,8 +6568,8 @@
           "profit": 0,
           "prof": -2.8,
           "total": 3,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 6
         },
         {
           "horse": "You're Sensational",
@@ -6597,8 +6597,8 @@
           "profit": 0,
           "prof": -7.0,
           "total": 3,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 11
         },
         {
           "horse": "Jeepers Fortune",
@@ -6626,8 +6626,8 @@
           "profit": 0,
           "prof": -11.0,
           "total": 4,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 9
         }
       ]
     },
