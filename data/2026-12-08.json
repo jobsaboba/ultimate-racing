@@ -1,13 +1,13 @@
 {
   "date": "2026-12-08",
-  "generated": "2026-12-08T16:31:34+00:00",
+  "generated": "2026-12-08T17:01:40+00:00",
   "max": 55,
   "money": {
     "bank_start": 0.36,
     "rung": 8,
     "staked": 0.36,
-    "returned": 0.0,
-    "bank_after": 0.0,
+    "returned": 0.03,
+    "bank_after": 0.03,
     "skipped": 11,
     "bets": [
       {
@@ -137,10 +137,10 @@
         "total": 37,
         "race_time": "20:30",
         "race_meeting": "Wolverhampton",
-        "res": "PENDING",
-        "pos": 0,
+        "res": "NR",
+        "pos": null,
         "stake": 0.03,
-        "returned": 0.0
+        "returned": 0.03
       }
     ]
   },
@@ -4605,8 +4605,8 @@
           "profit": 0,
           "prof": -5.0,
           "total": 13,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 7
         },
         {
           "horse": "Red Walls",
@@ -4634,8 +4634,8 @@
           "profit": 0,
           "prof": 0.0,
           "total": 12,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 3
         },
         {
           "horse": "So Grateful",
@@ -4663,8 +4663,8 @@
           "profit": 0,
           "prof": -0.5,
           "total": 11,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 8
         },
         {
           "horse": "Candy Warhol",
@@ -4692,8 +4692,8 @@
           "profit": 0,
           "prof": -0.5,
           "total": 15,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 5
         },
         {
           "horse": "A Lott Of Kane",
@@ -4721,8 +4721,8 @@
           "profit": 0,
           "prof": -3.0,
           "total": 30,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 2
         },
         {
           "horse": "Act Of Violence",
@@ -4750,8 +4750,8 @@
           "profit": 0,
           "prof": -20.2,
           "total": 11,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 4
         },
         {
           "horse": "Cosmic Clarets",
@@ -4779,8 +4779,8 @@
           "profit": 0,
           "prof": -0.5,
           "total": 14,
-          "res": null,
-          "pos": 0
+          "res": "WIN",
+          "pos": 1
         },
         {
           "horse": "Sweet Desire",
@@ -4808,8 +4808,8 @@
           "profit": 0,
           "prof": -2.0,
           "total": 11,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 6
         },
         {
           "horse": "Double Eagle",
@@ -4837,8 +4837,8 @@
           "profit": 0,
           "prof": -5.0,
           "total": 4,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 9
         }
       ]
     },
@@ -4879,8 +4879,8 @@
           "profit": 5,
           "prof": 0.9,
           "total": 19,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 4
         },
         {
           "horse": "Wadi Gg",
@@ -4908,8 +4908,8 @@
           "profit": 5,
           "prof": 6.8,
           "total": 14,
-          "res": null,
-          "pos": 0
+          "res": "WIN",
+          "pos": 1
         },
         {
           "horse": "Yatteem",
@@ -4937,8 +4937,8 @@
           "profit": 5,
           "prof": 1.0,
           "total": 14,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 2
         },
         {
           "horse": "Granite Force",
@@ -4966,8 +4966,8 @@
           "profit": 5,
           "prof": 29.0,
           "total": 14,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 5
         },
         {
           "horse": "River Kelvin",
@@ -4995,8 +4995,8 @@
           "profit": 0,
           "prof": -8.0,
           "total": 9,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 6
         },
         {
           "horse": "Young Eric",
@@ -5024,8 +5024,8 @@
           "profit": 0,
           "prof": -11.0,
           "total": 1,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 8
         },
         {
           "horse": "Zabeel Express",
@@ -5053,8 +5053,8 @@
           "profit": 0,
           "prof": -5.0,
           "total": 8,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 7
         },
         {
           "horse": "Paddy Cool",
@@ -5082,8 +5082,8 @@
           "profit": 0,
           "prof": -20.2,
           "total": 8,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 3
         }
       ]
     },
@@ -7605,39 +7605,10 @@
       "class": "6",
       "distance": "1m 4f 51y",
       "going": "Standard",
-      "n": 11,
-      "top_horse": "It's A Love Thing",
-      "top_total": 37,
+      "n": 10,
+      "top_horse": "Sea Of Charm",
+      "top_total": 23,
       "runners": [
-        {
-          "horse": "It's A Love Thing",
-          "cloth": 1,
-          "odds": "4/1",
-          "tf": 4,
-          "rp": 5,
-          "rpr": 79,
-          "fav_rank": 1,
-          "fav": 10,
-          "cd": 10,
-          "cd_kind": "cd",
-          "jk": 0,
-          "jkw": [
-            0,
-            1
-          ],
-          "tr": 3,
-          "trw": [
-            1,
-            4
-          ],
-          "tct": 0,
-          "tcj": 0,
-          "profit": 5,
-          "prof": 14.0,
-          "total": 37,
-          "res": null,
-          "pos": 0
-        },
         {
           "horse": "Sea Of Charm",
           "cloth": 2,
