@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "generated": "2026-12-08T17:01:40+00:00",
+  "generated": "2026-12-08T17:31:56+00:00",
   "max": 55,
   "money": {
     "bank_start": 0.36,
@@ -82,8 +82,8 @@
         "total": 29,
         "race_time": "17:15",
         "race_meeting": "Southwell",
-        "res": "PENDING",
-        "pos": 0,
+        "res": "PLACE",
+        "pos": 2,
         "stake": 0.03,
         "returned": 0.0
       },
@@ -5124,8 +5124,8 @@
           "profit": 0,
           "prof": -5.0,
           "total": 31,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 5
         },
         {
           "horse": "Savannah Smiles",
@@ -5153,8 +5153,8 @@
           "profit": 0,
           "prof": -8.0,
           "total": 27,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 7
         },
         {
           "horse": "Punchbowl Flyer",
@@ -5182,8 +5182,8 @@
           "profit": 0,
           "prof": -2.0,
           "total": 7,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 6
         },
         {
           "horse": "Midnight Call",
@@ -5211,8 +5211,8 @@
           "profit": 0,
           "prof": -20.2,
           "total": 21,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 8
         },
         {
           "horse": "Mister Moet",
@@ -5240,8 +5240,8 @@
           "profit": 0,
           "prof": -0.5,
           "total": 14,
-          "res": null,
-          "pos": 0
+          "res": "WIN",
+          "pos": 1
         },
         {
           "horse": "In Denial",
@@ -5269,8 +5269,8 @@
           "profit": 0,
           "prof": 0.0,
           "total": 7,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 9
         },
         {
           "horse": "Luna Beaux",
@@ -5298,8 +5298,8 @@
           "profit": 0,
           "prof": -8.0,
           "total": 18,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 2
         },
         {
           "horse": "Mr Tony",
@@ -5327,8 +5327,8 @@
           "profit": 0,
           "prof": -20.2,
           "total": 5,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 4
         },
         {
           "horse": "Nad Alshiba Snow",
@@ -5356,8 +5356,8 @@
           "profit": 0,
           "prof": -5.0,
           "total": 3,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 3
         },
         {
           "horse": "Independent Angel",
@@ -5385,8 +5385,8 @@
           "profit": 0,
           "prof": 0.0,
           "total": 2,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 10
         }
       ]
     },
@@ -5427,8 +5427,8 @@
           "profit": 5,
           "prof": 100.5,
           "total": 22,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 4
         },
         {
           "horse": "Wedyan",
@@ -5456,8 +5456,8 @@
           "profit": 0,
           "prof": -5.0,
           "total": 20,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 3
         },
         {
           "horse": "Bacha",
@@ -5485,8 +5485,8 @@
           "profit": 0,
           "prof": -18.0,
           "total": 14,
-          "res": null,
-          "pos": 0
+          "res": "WIN",
+          "pos": 1
         },
         {
           "horse": "True Charm",
@@ -5514,8 +5514,8 @@
           "profit": 5,
           "prof": 45.0,
           "total": 29,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 2
         },
         {
           "horse": "Tango Hotel",
@@ -5543,8 +5543,8 @@
           "profit": 0,
           "prof": -4.0,
           "total": 7,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 7
         },
         {
           "horse": "Green Star",
@@ -5572,8 +5572,8 @@
           "profit": 0,
           "prof": -11.0,
           "total": 4,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 5
         },
         {
           "horse": "Jolly Good Fellows",
@@ -5601,8 +5601,8 @@
           "profit": 5,
           "prof": 2.0,
           "total": 12,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 8
         },
         {
           "horse": "Cloud Summit",
@@ -5630,8 +5630,8 @@
           "profit": 0,
           "prof": -18.0,
           "total": 6,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 6
         }
       ]
     },
