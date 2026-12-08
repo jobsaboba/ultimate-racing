@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "generated": "2026-12-08T15:31:31+00:00",
+  "generated": "2026-12-08T16:01:40+00:00",
   "max": 55,
   "money": {
     "bank_start": 0.36,
@@ -60,8 +60,8 @@
         "total": 26,
         "race_time": "15:27",
         "race_meeting": "Fontwell",
-        "res": "PENDING",
-        "pos": 0,
+        "res": "LOSE",
+        "pos": 7,
         "stake": 0.03,
         "returned": 0.0
       },
@@ -3999,8 +3999,8 @@
           "profit": 0,
           "prof": -13.3,
           "total": 26,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 7
         },
         {
           "horse": "Tommy Dillion",
@@ -4028,8 +4028,8 @@
           "profit": 0,
           "prof": -1.0,
           "total": 25,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 11
         },
         {
           "horse": "Clear Storm",
@@ -4057,8 +4057,8 @@
           "profit": 0,
           "prof": -19.5,
           "total": 10,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 12
         },
         {
           "horse": "Flimsy Nosebag",
@@ -4086,8 +4086,8 @@
           "profit": 5,
           "prof": 4.5,
           "total": 13,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 8
         },
         {
           "horse": "Kotari",
@@ -4115,8 +4115,8 @@
           "profit": 5,
           "prof": 16.5,
           "total": 18,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 6
         },
         {
           "horse": "This Sway",
@@ -4144,8 +4144,8 @@
           "profit": 0,
           "prof": -8.0,
           "total": 18,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 2
         },
         {
           "horse": "Master Dunraven",
@@ -4173,8 +4173,8 @@
           "profit": 0,
           "prof": -19.5,
           "total": 6,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 4
         },
         {
           "horse": "Exactly Right",
@@ -4202,8 +4202,8 @@
           "profit": 0,
           "prof": -19.5,
           "total": 5,
-          "res": null,
-          "pos": 0
+          "res": "WIN",
+          "pos": 1
         },
         {
           "horse": "I'm Wide Awake",
@@ -4231,8 +4231,8 @@
           "profit": 0,
           "prof": -3.0,
           "total": 4,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 3
         },
         {
           "horse": "Ironed Out",
@@ -4260,8 +4260,8 @@
           "profit": 0,
           "prof": -19.0,
           "total": 3,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 9
         },
         {
           "horse": "Lake's Aventurine",
@@ -4289,8 +4289,8 @@
           "profit": 5,
           "prof": 2.0,
           "total": 7,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 5
         },
         {
           "horse": "Pacman",
@@ -4318,8 +4318,8 @@
           "profit": 0,
           "prof": 0.0,
           "total": 2,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 10
         }
       ]
     },
