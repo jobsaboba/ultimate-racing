@@ -1,13 +1,13 @@
 {
   "date": "2026-12-08",
-  "generated": "2026-12-08T19:01:45+00:00",
+  "generated": "2026-12-08T19:31:30+00:00",
   "max": 55,
   "money": {
     "bank_start": 0.36,
     "rung": 8,
     "staked": 0.36,
-    "returned": 0.03,
-    "bank_after": 0.03,
+    "returned": 0.18,
+    "bank_after": 0.18,
     "skipped": 11,
     "bets": [
       {
@@ -104,10 +104,10 @@
         "total": 31,
         "race_time": "19:00",
         "race_meeting": "Wolverhampton",
-        "res": "PENDING",
-        "pos": 0,
+        "res": "WIN",
+        "pos": 1,
         "stake": 0.03,
-        "returned": 0.0
+        "returned": 0.15
       },
       {
         "horse": "Ernie's Valentine",
@@ -6668,8 +6668,8 @@
           "profit": 5,
           "prof": 17.0,
           "total": 31,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 2
         },
         {
           "horse": "Jamie Sommers",
@@ -6697,8 +6697,8 @@
           "profit": 5,
           "prof": 63.0,
           "total": 31,
-          "res": null,
-          "pos": 0
+          "res": "WIN",
+          "pos": 1
         },
         {
           "horse": "Flyta",
@@ -6726,8 +6726,8 @@
           "profit": 0,
           "prof": 0.0,
           "total": 7,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 7
         },
         {
           "horse": "Mo Anam Chara",
@@ -6755,8 +6755,8 @@
           "profit": 5,
           "prof": 3.0,
           "total": 16,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 6
         },
         {
           "horse": "Comprador",
@@ -6784,8 +6784,8 @@
           "profit": 0,
           "prof": -13.0,
           "total": 6,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 5
         },
         {
           "horse": "Skewsby",
@@ -6813,8 +6813,8 @@
           "profit": 0,
           "prof": -0.5,
           "total": 3,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 8
         },
         {
           "horse": "Try Storm Cat",
@@ -6842,8 +6842,8 @@
           "profit": 0,
           "prof": -3.0,
           "total": 8,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 4
         },
         {
           "horse": "Kinnalargy",
@@ -6871,8 +6871,8 @@
           "profit": 5,
           "prof": 1.0,
           "total": 11,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 9
         },
         {
           "horse": "Piscean Star",
@@ -6900,8 +6900,8 @@
           "profit": 0,
           "prof": -0.5,
           "total": 7,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 10
         },
         {
           "horse": "Hallandale Beach",
@@ -6929,8 +6929,8 @@
           "profit": 0,
           "prof": -0.5,
           "total": 7,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 3
         }
       ]
     },
