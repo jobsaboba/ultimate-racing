@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "generated": "2026-12-08T14:31:33+00:00",
+  "generated": "2026-12-08T15:01:38+00:00",
   "max": 55,
   "money": {
     "bank_start": 0.36,
@@ -27,8 +27,8 @@
         "total": 34,
         "race_time": "14:30",
         "race_meeting": "Southwell",
-        "res": "PENDING",
-        "pos": 0,
+        "res": "LOSE",
+        "pos": 10,
         "stake": 0.03,
         "returned": 0.0
       },
@@ -38,7 +38,7 @@
         "total": 20,
         "race_time": "14:40",
         "race_meeting": "Punchestown",
-        "res": "PENDING",
+        "res": "LOSE",
         "pos": 0,
         "stake": 0.03,
         "returned": 0.0
@@ -2149,8 +2149,8 @@
           "profit": 0,
           "prof": -20.2,
           "total": 34,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 10
         },
         {
           "horse": "Lawmans Blis",
@@ -2178,8 +2178,8 @@
           "profit": 0,
           "prof": -3.0,
           "total": 9,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 7
         },
         {
           "horse": "Cavalry Call",
@@ -2207,8 +2207,8 @@
           "profit": 5,
           "prof": 1.2,
           "total": 26,
-          "res": null,
-          "pos": 0
+          "res": "WIN",
+          "pos": 1
         },
         {
           "horse": "Fighting Poet",
@@ -2236,8 +2236,8 @@
           "profit": 0,
           "prof": -6.0,
           "total": 2,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 9
         },
         {
           "horse": "Tiberio Force",
@@ -2265,8 +2265,8 @@
           "profit": 0,
           "prof": -3.0,
           "total": 1,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 6
         },
         {
           "horse": "Educate",
@@ -2294,8 +2294,8 @@
           "profit": 0,
           "prof": -2.0,
           "total": 8,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 12
         },
         {
           "horse": "Little Tiger",
@@ -2323,8 +2323,8 @@
           "profit": 5,
           "prof": 3.0,
           "total": 15,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 5
         },
         {
           "horse": "Masego",
@@ -2352,8 +2352,8 @@
           "profit": 0,
           "prof": -20.2,
           "total": 17,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 4
         },
         {
           "horse": "Highfield Comrade",
@@ -2381,8 +2381,8 @@
           "profit": 0,
           "prof": -9.0,
           "total": 14,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 3
         },
         {
           "horse": "Millbuie",
@@ -2410,8 +2410,8 @@
           "profit": 0,
           "prof": -10.0,
           "total": 2,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 11
         },
         {
           "horse": "Electric Bass",
@@ -2439,8 +2439,8 @@
           "profit": 0,
           "prof": -8.2,
           "total": 14,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 2
         },
         {
           "horse": "Mazza",
@@ -2468,8 +2468,8 @@
           "profit": 5,
           "prof": 7.0,
           "total": 8,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 8
         }
       ]
     },
@@ -2510,7 +2510,7 @@
           "profit": 0,
           "prof": -3.0,
           "total": 5,
-          "res": null,
+          "res": "LOSE",
           "pos": 0
         },
         {
@@ -2539,7 +2539,7 @@
           "profit": 0,
           "prof": 0.0,
           "total": 20,
-          "res": null,
+          "res": "LOSE",
           "pos": 0
         },
         {
@@ -2568,7 +2568,7 @@
           "profit": 0,
           "prof": -10.0,
           "total": 4,
-          "res": null,
+          "res": "LOSE",
           "pos": 0
         },
         {
@@ -2597,8 +2597,8 @@
           "profit": 0,
           "prof": 0.0,
           "total": 3,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 8
         },
         {
           "horse": "Kalsman",
@@ -2626,8 +2626,8 @@
           "profit": 0,
           "prof": 0.0,
           "total": 5,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 12
         },
         {
           "horse": "Aine's Lad",
@@ -2655,8 +2655,8 @@
           "profit": 0,
           "prof": -1.0,
           "total": 7,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 4
         },
         {
           "horse": "Beeverstown Boy",
@@ -2684,8 +2684,8 @@
           "profit": 0,
           "prof": -3.0,
           "total": 12,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 14
         },
         {
           "horse": "Westandtogether",
@@ -2713,8 +2713,8 @@
           "profit": 0,
           "prof": -1.0,
           "total": 8,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 10
         },
         {
           "horse": "Lummi Island",
@@ -2742,8 +2742,8 @@
           "profit": 0,
           "prof": -1.0,
           "total": 3,
-          "res": null,
-          "pos": 0
+          "res": "WIN",
+          "pos": 1
         },
         {
           "horse": "Gatehouse Boy",
@@ -2771,8 +2771,8 @@
           "profit": 5,
           "prof": 8.0,
           "total": 10,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 11
         },
         {
           "horse": "Jacenry",
@@ -2800,8 +2800,8 @@
           "profit": 0,
           "prof": -4.0,
           "total": 3,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 3
         },
         {
           "horse": "Trixaboutmaisie",
@@ -2829,8 +2829,8 @@
           "profit": 0,
           "prof": -1.0,
           "total": 4,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 9
         },
         {
           "horse": "Miss Bella Vista",
@@ -2858,8 +2858,8 @@
           "profit": 0,
           "prof": -10.0,
           "total": 7,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 5
         },
         {
           "horse": "Welcome Aboard",
@@ -2887,8 +2887,8 @@
           "profit": 0,
           "prof": -3.0,
           "total": 6,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 2
         },
         {
           "horse": "Allroadsleadtorome",
@@ -2916,8 +2916,8 @@
           "profit": 0,
           "prof": -7.0,
           "total": 2,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 13
         },
         {
           "horse": "Bridge View Star",
@@ -2945,8 +2945,8 @@
           "profit": 0,
           "prof": 0.0,
           "total": 5,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 7
         },
         {
           "horse": "Pacy Macie",
@@ -2974,8 +2974,8 @@
           "profit": 0,
           "prof": -2.0,
           "total": 4,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 6
         },
         {
           "horse": "Solar Generation",
@@ -3003,7 +3003,7 @@
           "profit": 0,
           "prof": -5.0,
           "total": 3,
-          "res": null,
+          "res": "LOSE",
           "pos": 0
         },
         {
@@ -3032,7 +3032,7 @@
           "profit": 0,
           "prof": -2.0,
           "total": 3,
-          "res": null,
+          "res": "LOSE",
           "pos": 0
         },
         {
@@ -3061,7 +3061,7 @@
           "profit": 0,
           "prof": -2.0,
           "total": 5,
-          "res": null,
+          "res": "LOSE",
           "pos": 0
         }
       ]
@@ -6638,7 +6638,7 @@
       "class": "5",
       "distance": "7f 36y",
       "going": "Standard",
-      "n": 11,
+      "n": 10,
       "top_horse": "Ridger",
       "top_total": 31,
       "runners": [
@@ -6784,35 +6784,6 @@
           "profit": 0,
           "prof": -13.0,
           "total": 6,
-          "res": null,
-          "pos": 0
-        },
-        {
-          "horse": "Uncle Nader",
-          "cloth": 7,
-          "odds": "5/1",
-          "tf": 3,
-          "rp": 0,
-          "rpr": 75,
-          "fav_rank": 3,
-          "fav": 5,
-          "cd": 0,
-          "cd_kind": "",
-          "jk": 0,
-          "jkw": [
-            0,
-            0
-          ],
-          "tr": 0,
-          "trw": [
-            0,
-            0
-          ],
-          "tct": 0,
-          "tcj": 0,
-          "profit": 0,
-          "prof": -4.0,
-          "total": 8,
           "res": null,
           "pos": 0
         },
