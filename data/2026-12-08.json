@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "generated": "2026-12-08T17:31:56+00:00",
+  "generated": "2026-12-08T18:01:39+00:00",
   "max": 55,
   "money": {
     "bank_start": 0.36,
@@ -93,8 +93,8 @@
         "total": 26,
         "race_time": "17:45",
         "race_meeting": "Southwell",
-        "res": "PENDING",
-        "pos": 0,
+        "res": "PLACE",
+        "pos": 2,
         "stake": 0.03,
         "returned": 0.0
       },
@@ -5672,8 +5672,8 @@
           "profit": 0,
           "prof": -1.0,
           "total": 20,
-          "res": null,
-          "pos": 0
+          "res": "WIN",
+          "pos": 1
         },
         {
           "horse": "Aintnostoppinusnow",
@@ -5701,8 +5701,8 @@
           "profit": 5,
           "prof": 63.0,
           "total": 14,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 2
         },
         {
           "horse": "Obsidian Bay",
@@ -5730,8 +5730,8 @@
           "profit": 5,
           "prof": 6.0,
           "total": 15,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 5
         },
         {
           "horse": "On The Queue Tee",
@@ -5759,8 +5759,8 @@
           "profit": 0,
           "prof": -12.0,
           "total": 16,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 3
         },
         {
           "horse": "Clueisinthetitle",
@@ -5788,8 +5788,8 @@
           "profit": 5,
           "prof": 7.5,
           "total": 17,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 6
         },
         {
           "horse": "Fear The Dark",
@@ -5817,8 +5817,8 @@
           "profit": 0,
           "prof": -6.0,
           "total": 12,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 4
         },
         {
           "horse": "Gizzakiss",
@@ -5846,8 +5846,8 @@
           "profit": 5,
           "prof": 0.3,
           "total": 11,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 8
         },
         {
           "horse": "Faster Love",
@@ -5875,8 +5875,8 @@
           "profit": 0,
           "prof": -5.0,
           "total": 3,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 7
         }
       ]
     },
@@ -5917,8 +5917,8 @@
           "profit": 0,
           "prof": -8.0,
           "total": 18,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 5
         },
         {
           "horse": "Holbache",
@@ -5946,8 +5946,8 @@
           "profit": 5,
           "prof": 16.0,
           "total": 17,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 13
         },
         {
           "horse": "Rye",
@@ -5975,8 +5975,8 @@
           "profit": 0,
           "prof": -20.2,
           "total": 23,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 7
         },
         {
           "horse": "Big Apple Jack",
@@ -6004,8 +6004,8 @@
           "profit": 0,
           "prof": -0.5,
           "total": 26,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 2
         },
         {
           "horse": "Simba's Pride",
@@ -6033,8 +6033,8 @@
           "profit": 5,
           "prof": 5.0,
           "total": 23,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 10
         },
         {
           "horse": "Mayo County",
@@ -6062,8 +6062,8 @@
           "profit": 5,
           "prof": 16.0,
           "total": 22,
-          "res": null,
-          "pos": 0
+          "res": "WIN",
+          "pos": 1
         },
         {
           "horse": "Iconic Times",
@@ -6091,8 +6091,8 @@
           "profit": 0,
           "prof": -2.0,
           "total": 12,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 11
         },
         {
           "horse": "Night Mission",
@@ -6120,8 +6120,8 @@
           "profit": 5,
           "prof": 29.0,
           "total": 18,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 8
         },
         {
           "horse": "Alshimali",
@@ -6149,8 +6149,8 @@
           "profit": 0,
           "prof": -20.2,
           "total": 9,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 6
         },
         {
           "horse": "Saeculamation",
@@ -6178,8 +6178,8 @@
           "profit": 0,
           "prof": -9.0,
           "total": 8,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 4
         },
         {
           "horse": "Lorr's Girl",
@@ -6207,8 +6207,8 @@
           "profit": 0,
           "prof": -8.0,
           "total": 3,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 9
         },
         {
           "horse": "Staniel Cay",
@@ -6236,8 +6236,8 @@
           "profit": 0,
           "prof": -10.0,
           "total": 11,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 3
         },
         {
           "horse": "Kilfrush Blue",
@@ -6265,8 +6265,8 @@
           "profit": 5,
           "prof": 20.0,
           "total": 6,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 12
         }
       ]
     },
