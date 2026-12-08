@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "generated": "2026-12-08T13:01:33+00:00",
+  "generated": "2026-12-08T13:31:44+00:00",
   "max": 55,
   "money": {
     "bank_start": 0.36,
@@ -431,8 +431,8 @@
           "profit": 5,
           "prof": 2.7,
           "total": 28,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 3
         },
         {
           "horse": "Porthill",
@@ -460,7 +460,7 @@
           "profit": 5,
           "prof": 2.7,
           "total": 31,
-          "res": null,
+          "res": "LOSE",
           "pos": 0
         },
         {
@@ -489,8 +489,8 @@
           "profit": 0,
           "prof": -43.0,
           "total": 9,
-          "res": null,
-          "pos": 0
+          "res": "WIN",
+          "pos": 1
         },
         {
           "horse": "Tamara Jane",
@@ -518,8 +518,8 @@
           "profit": 0,
           "prof": -1.0,
           "total": 3,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 5
         },
         {
           "horse": "West To Capri",
@@ -547,8 +547,8 @@
           "profit": 5,
           "prof": 12.5,
           "total": 6,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 10
         },
         {
           "horse": "Dooks",
@@ -576,8 +576,8 @@
           "profit": 0,
           "prof": -43.0,
           "total": 8,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 8
         },
         {
           "horse": "Easily Distracted",
@@ -605,8 +605,8 @@
           "profit": 0,
           "prof": -5.0,
           "total": 2,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 7
         },
         {
           "horse": "Port Mor",
@@ -634,7 +634,7 @@
           "profit": 0,
           "prof": -3.0,
           "total": 1,
-          "res": null,
+          "res": "LOSE",
           "pos": 0
         },
         {
@@ -663,8 +663,8 @@
           "profit": 0,
           "prof": -9.0,
           "total": 2,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 2
         },
         {
           "horse": "Banada Breeze",
@@ -692,8 +692,8 @@
           "profit": 0,
           "prof": -1.0,
           "total": 5,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 6
         },
         {
           "horse": "Devonshire Bridge",
@@ -721,8 +721,8 @@
           "profit": 0,
           "prof": -2.0,
           "total": 2,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 11
         },
         {
           "horse": "Irragh",
@@ -750,8 +750,8 @@
           "profit": 0,
           "prof": -43.0,
           "total": 4,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 4
         },
         {
           "horse": "Dusty Mills",
@@ -779,8 +779,8 @@
           "profit": 0,
           "prof": -1.0,
           "total": 2,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 13
         },
         {
           "horse": "Blueys Unicorse",
@@ -808,8 +808,8 @@
           "profit": 0,
           "prof": -1.0,
           "total": 3,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 9
         },
         {
           "horse": "No Loose Ends",
@@ -837,8 +837,8 @@
           "profit": 5,
           "prof": 8.0,
           "total": 6,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 12
         }
       ]
     },
@@ -879,7 +879,7 @@
           "profit": 5,
           "prof": 3.0,
           "total": 18,
-          "res": null,
+          "res": "LOSE",
           "pos": 0
         },
         {
@@ -908,8 +908,8 @@
           "profit": 0,
           "prof": -3.0,
           "total": 11,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 4
         },
         {
           "horse": "Amaysmont",
@@ -937,7 +937,7 @@
           "profit": 0,
           "prof": -12.0,
           "total": 11,
-          "res": null,
+          "res": "LOSE",
           "pos": 0
         },
         {
@@ -966,7 +966,7 @@
           "profit": 5,
           "prof": 29.0,
           "total": 29,
-          "res": null,
+          "res": "LOSE",
           "pos": 0
         },
         {
@@ -995,7 +995,7 @@
           "profit": 0,
           "prof": -2.0,
           "total": 13,
-          "res": null,
+          "res": "LOSE",
           "pos": 0
         },
         {
@@ -1024,7 +1024,7 @@
           "profit": 5,
           "prof": 16.5,
           "total": 26,
-          "res": null,
+          "res": "LOSE",
           "pos": 0
         },
         {
@@ -1053,8 +1053,8 @@
           "profit": 0,
           "prof": -1.8,
           "total": 30,
-          "res": null,
-          "pos": 0
+          "res": "WIN",
+          "pos": 1
         },
         {
           "horse": "Wrist Art",
@@ -1082,7 +1082,7 @@
           "profit": 0,
           "prof": -13.3,
           "total": 9,
-          "res": null,
+          "res": "LOSE",
           "pos": 0
         },
         {
@@ -1111,7 +1111,7 @@
           "profit": 0,
           "prof": -7.5,
           "total": 12,
-          "res": null,
+          "res": "LOSE",
           "pos": 0
         },
         {
@@ -1140,8 +1140,8 @@
           "profit": 0,
           "prof": -4.0,
           "total": 5,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 3
         },
         {
           "horse": "Gwen's Girl",
@@ -1169,7 +1169,7 @@
           "profit": 0,
           "prof": -15.0,
           "total": 2,
-          "res": null,
+          "res": "LOSE",
           "pos": 0
         },
         {
@@ -1198,8 +1198,8 @@
           "profit": 0,
           "prof": -6.0,
           "total": 9,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 2
         },
         {
           "horse": "The New Bay Pearl",
@@ -1227,7 +1227,7 @@
           "profit": 0,
           "prof": -3.0,
           "total": 5,
-          "res": null,
+          "res": "LOSE",
           "pos": 0
         },
         {
@@ -1256,7 +1256,7 @@
           "profit": 5,
           "prof": 7.0,
           "total": 7,
-          "res": null,
+          "res": "LOSE",
           "pos": 0
         }
       ]
