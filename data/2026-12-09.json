@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "generated": "2026-12-09T20:32:05+00:00",
+  "generated": "2026-12-09T21:01:54+00:00",
   "max": 55,
   "money": {
     "bank_start": 0.03,
@@ -137,8 +137,8 @@
         "total": 29,
         "race_time": "20:30",
         "race_meeting": "Kempton",
-        "res": "PENDING",
-        "pos": 0,
+        "res": "LOSE",
+        "pos": 5,
         "stake": 0.01,
         "returned": 0.0
       }
@@ -9901,8 +9901,8 @@
           "profit": 5,
           "prof": 14.0,
           "total": 29,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 5
         },
         {
           "horse": "Enough Already",
@@ -9930,8 +9930,8 @@
           "profit": 0,
           "prof": -3.1,
           "total": 2,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 7
         },
         {
           "horse": "Midnight's Dream",
@@ -9959,8 +9959,8 @@
           "profit": 0,
           "prof": -4.0,
           "total": 23,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 3
         },
         {
           "horse": "Tactical Plan",
@@ -9988,8 +9988,8 @@
           "profit": 5,
           "prof": 13.8,
           "total": 19,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 4
         },
         {
           "horse": "Hint Of The Jungle",
@@ -10017,8 +10017,8 @@
           "profit": 0,
           "prof": -6.0,
           "total": 17,
-          "res": null,
-          "pos": 0
+          "res": "WIN",
+          "pos": 1
         },
         {
           "horse": "Ararat",
@@ -10046,8 +10046,8 @@
           "profit": 0,
           "prof": -3.0,
           "total": 12,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 9
         },
         {
           "horse": "Up The Anti",
@@ -10075,8 +10075,8 @@
           "profit": 0,
           "prof": -27.5,
           "total": 9,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 8
         },
         {
           "horse": "Middleton View",
@@ -10104,8 +10104,8 @@
           "profit": 0,
           "prof": -5.7,
           "total": 8,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 2
         },
         {
           "horse": "Hello Humphrey",
@@ -10133,8 +10133,8 @@
           "profit": 0,
           "prof": -1.0,
           "total": 2,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 10
         },
         {
           "horse": "Zoulette",
@@ -10162,8 +10162,8 @@
           "profit": 5,
           "prof": 19.0,
           "total": 12,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 11
         },
         {
           "horse": "Mass For Kathleen",
@@ -10191,8 +10191,8 @@
           "profit": 0,
           "prof": -5.5,
           "total": 2,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 6
         }
       ]
     }
