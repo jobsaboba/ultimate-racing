@@ -1,25 +1,25 @@
 {
   "date": "2026-12-09",
-  "generated": "2026-12-09T20:01:57+00:00",
+  "generated": "2026-12-09T20:32:05+00:00",
   "max": 55,
   "money": {
     "bank_start": 0.03,
     "rung": 9,
-    "staked": 0.16,
-    "returned": 0.08,
+    "staked": 0.12,
+    "returned": 0.04,
     "bank_after": -0.05,
-    "skipped": 14,
+    "skipped": 18,
     "bets": [
       {
-        "horse": "Halpha Soleil",
-        "odds": "3/1",
-        "total": 24,
+        "horse": "Party In The Park",
+        "odds": "5/1",
+        "total": 28,
         "race_time": "13:31",
         "race_meeting": "Hexham",
-        "res": "NR",
-        "pos": null,
+        "res": "PLACE",
+        "pos": 3,
         "stake": 0.01,
-        "returned": 0.01
+        "returned": 0.0
       },
       {
         "horse": "Two And Two",
@@ -77,28 +77,6 @@
         "returned": 0.0
       },
       {
-        "horse": "Palmezzano",
-        "odds": "8/1",
-        "total": 23,
-        "race_time": "15:00",
-        "race_meeting": "Dundalk",
-        "res": "PLACE",
-        "pos": 2,
-        "stake": 0.01,
-        "returned": 0.0
-      },
-      {
-        "horse": "Alidam",
-        "odds": "3/1",
-        "total": 29,
-        "race_time": "15:06",
-        "race_meeting": "Hexham",
-        "res": "NR",
-        "pos": null,
-        "stake": 0.01,
-        "returned": 0.01
-      },
-      {
         "horse": "Metallo",
         "odds": "9/2",
         "total": 18,
@@ -143,17 +121,6 @@
         "returned": 0.0
       },
       {
-        "horse": "Hastily",
-        "odds": "5/1",
-        "total": 20,
-        "race_time": "18:45",
-        "race_meeting": "Dundalk",
-        "res": "LOSE",
-        "pos": 7,
-        "stake": 0.01,
-        "returned": 0.0
-      },
-      {
         "horse": "Boatswain",
         "odds": "4/1",
         "total": 34,
@@ -165,26 +132,15 @@
         "returned": 0.0
       },
       {
-        "horse": "Generous Rascal",
-        "odds": "7/2",
+        "horse": "My Boy Harry",
+        "odds": "6/1",
         "total": 29,
-        "race_time": "20:00",
-        "race_meeting": "Kempton",
-        "res": "NR",
-        "pos": null,
-        "stake": 0.01,
-        "returned": 0.01
-      },
-      {
-        "horse": "Cooramook",
-        "odds": "7/2",
-        "total": 27,
         "race_time": "20:30",
         "race_meeting": "Kempton",
-        "res": "NR",
-        "pos": null,
+        "res": "PENDING",
+        "pos": 0,
         "stake": 0.01,
-        "returned": 0.01
+        "returned": 0.0
       }
     ]
   },
@@ -9613,8 +9569,8 @@
           "profit": 0,
           "prof": -10.0,
           "total": 12,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 11
         },
         {
           "horse": "Silky Robin",
@@ -9642,8 +9598,8 @@
           "profit": 0,
           "prof": -2.0,
           "total": 21,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 7
         },
         {
           "horse": "Brazen Idol",
@@ -9671,8 +9627,8 @@
           "profit": 0,
           "prof": -3.0,
           "total": 23,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 2
         },
         {
           "horse": "Twirler",
@@ -9700,8 +9656,8 @@
           "profit": 0,
           "prof": -5.0,
           "total": 10,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 4
         },
         {
           "horse": "Invincible Speed",
@@ -9729,8 +9685,8 @@
           "profit": 5,
           "prof": 8.0,
           "total": 22,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 8
         },
         {
           "horse": "Go On My Son",
@@ -9758,8 +9714,8 @@
           "profit": 0,
           "prof": 0.0,
           "total": 24,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 5
         },
         {
           "horse": "Thecoffeepoddotco",
@@ -9787,8 +9743,8 @@
           "profit": 0,
           "prof": -4.0,
           "total": 6,
-          "res": null,
-          "pos": 0
+          "res": "WIN",
+          "pos": 1
         },
         {
           "horse": "Nzuri",
@@ -9816,8 +9772,8 @@
           "profit": 5,
           "prof": 17.0,
           "total": 13,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 9
         },
         {
           "horse": "Pints In Peace",
@@ -9845,8 +9801,8 @@
           "profit": 0,
           "prof": -3.1,
           "total": 1,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 10
         },
         {
           "horse": "Lieutenant Kije",
@@ -9874,8 +9830,8 @@
           "profit": 0,
           "prof": -1.0,
           "total": 8,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 3
         },
         {
           "horse": "Marianne Mozart",
@@ -9903,8 +9859,8 @@
           "profit": 0,
           "prof": -4.0,
           "total": 15,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 6
         }
       ]
     },
