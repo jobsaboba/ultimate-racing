@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "generated": "2026-12-09T13:01:40+00:00",
+  "generated": "2026-12-09T13:31:29+00:00",
   "max": 55,
   "money": {
     "bank_start": 0.03,
@@ -1529,8 +1529,8 @@
           "profit": 0,
           "prof": -1.0,
           "total": 22,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 13
         },
         {
           "horse": "Eighty Eight",
@@ -1558,8 +1558,8 @@
           "profit": 0,
           "prof": -13.3,
           "total": 23,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 2
         },
         {
           "horse": "Beachborough Girl",
@@ -1587,8 +1587,8 @@
           "profit": 0,
           "prof": 0.0,
           "total": 6,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 12
         },
         {
           "horse": "Liberty Bird",
@@ -1616,8 +1616,8 @@
           "profit": 0,
           "prof": -3.0,
           "total": 4,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 7
         },
         {
           "horse": "Pure Theory",
@@ -1645,8 +1645,8 @@
           "profit": 0,
           "prof": 0.0,
           "total": 6,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 4
         },
         {
           "horse": "Sporty Socks",
@@ -1674,8 +1674,8 @@
           "profit": 5,
           "prof": 2.0,
           "total": 10,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 6
         },
         {
           "horse": "Soy Loco",
@@ -1703,8 +1703,8 @@
           "profit": 0,
           "prof": -3.0,
           "total": 5,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 10
         },
         {
           "horse": "Perzaaneh",
@@ -1732,8 +1732,8 @@
           "profit": 5,
           "prof": 18.0,
           "total": 15,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 5
         },
         {
           "horse": "Alembic",
@@ -1761,8 +1761,8 @@
           "profit": 0,
           "prof": -2.0,
           "total": 10,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 3
         },
         {
           "horse": "Katalyst",
@@ -1790,8 +1790,8 @@
           "profit": 0,
           "prof": -4.0,
           "total": 6,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 8
         },
         {
           "horse": "Goldfinder",
@@ -1819,8 +1819,8 @@
           "profit": 5,
           "prof": 18.0,
           "total": 15,
-          "res": null,
-          "pos": 0
+          "res": "WIN",
+          "pos": 1
         },
         {
           "horse": "Private Project",
@@ -1848,8 +1848,8 @@
           "profit": 0,
           "prof": -1.0,
           "total": 11,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 11
         },
         {
           "horse": "Opal Rose",
@@ -1877,8 +1877,8 @@
           "profit": 0,
           "prof": -5.0,
           "total": 1,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 9
         }
       ]
     },
