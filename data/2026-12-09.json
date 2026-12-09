@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "generated": "2026-12-09T19:01:59+00:00",
+  "generated": "2026-12-09T19:32:38+00:00",
   "max": 55,
   "money": {
     "bank_start": 0.03,
@@ -8978,8 +8978,8 @@
           "profit": 5,
           "prof": 15.0,
           "total": 33,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 2
         },
         {
           "horse": "Tyrrhenian Sea",
@@ -9007,8 +9007,8 @@
           "profit": 0,
           "prof": -1.1,
           "total": 21,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 8
         },
         {
           "horse": "The Lost King",
@@ -9036,8 +9036,8 @@
           "profit": 0,
           "prof": -13.6,
           "total": 21,
-          "res": null,
-          "pos": 0
+          "res": "WIN",
+          "pos": 1
         },
         {
           "horse": "Ebt's Guard",
@@ -9065,8 +9065,8 @@
           "profit": 0,
           "prof": -4.0,
           "total": 8,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 3
         },
         {
           "horse": "Palmar Bay",
@@ -9094,8 +9094,8 @@
           "profit": 0,
           "prof": -2.5,
           "total": 2,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 7
         },
         {
           "horse": "Room Service",
@@ -9123,8 +9123,8 @@
           "profit": 0,
           "prof": -5.0,
           "total": 6,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 6
         },
         {
           "horse": "Seacruiser",
@@ -9152,8 +9152,8 @@
           "profit": 0,
           "prof": -2.5,
           "total": 10,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 4
         },
         {
           "horse": "Beaujon",
@@ -9181,8 +9181,8 @@
           "profit": 0,
           "prof": -1.0,
           "total": 7,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 5
         }
       ]
     },
