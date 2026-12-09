@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "generated": "2026-12-09T14:31:42+00:00",
+  "generated": "2026-12-09T15:01:46+00:00",
   "max": 55,
   "money": {
     "bank_start": 0.03,
@@ -60,8 +60,8 @@
         "total": 28,
         "race_time": "14:36",
         "race_meeting": "Hexham",
-        "res": "PENDING",
-        "pos": 0,
+        "res": "LOSE",
+        "pos": 6,
         "stake": 0.01,
         "returned": 0.0
       },
@@ -71,8 +71,8 @@
         "total": 39,
         "race_time": "14:54",
         "race_meeting": "Lingfield",
-        "res": "PENDING",
-        "pos": 0,
+        "res": "PLACE",
+        "pos": 3,
         "stake": 0.01,
         "returned": 0.0
       },
@@ -3131,8 +3131,8 @@
           "profit": 5,
           "prof": 5.0,
           "total": 21,
-          "res": null,
-          "pos": 0
+          "res": "WIN",
+          "pos": 1
         },
         {
           "horse": "Shoeshine Boy",
@@ -3160,8 +3160,8 @@
           "profit": 0,
           "prof": -5.0,
           "total": 16,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 7
         },
         {
           "horse": "Fearless Dragon",
@@ -3189,7 +3189,7 @@
           "profit": 5,
           "prof": 9.0,
           "total": 24,
-          "res": null,
+          "res": "LOSE",
           "pos": 0
         },
         {
@@ -3218,8 +3218,8 @@
           "profit": 5,
           "prof": 8.0,
           "total": 28,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 6
         },
         {
           "horse": "King Berry",
@@ -3247,8 +3247,8 @@
           "profit": 0,
           "prof": -10.0,
           "total": 19,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 5
         },
         {
           "horse": "Raceview Road",
@@ -3276,8 +3276,8 @@
           "profit": 0,
           "prof": -5.0,
           "total": 5,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 2
         },
         {
           "horse": "Pure Sirloin",
@@ -3305,8 +3305,8 @@
           "profit": 0,
           "prof": -1.0,
           "total": 6,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 4
         },
         {
           "horse": "Solway Primrose",
@@ -3334,7 +3334,7 @@
           "profit": 0,
           "prof": -1.0,
           "total": 11,
-          "res": null,
+          "res": "LOSE",
           "pos": 0
         },
         {
@@ -3363,8 +3363,8 @@
           "profit": 0,
           "prof": -16.0,
           "total": 8,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 3
         },
         {
           "horse": "Credit Union",
@@ -3392,8 +3392,8 @@
           "profit": 0,
           "prof": -5.0,
           "total": 3,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 8
         }
       ]
     },
@@ -3434,8 +3434,8 @@
           "profit": 5,
           "prof": 28.0,
           "total": 39,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 3
         },
         {
           "horse": "Supreme King",
@@ -3463,8 +3463,8 @@
           "profit": 0,
           "prof": -14.0,
           "total": 15,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 4
         },
         {
           "horse": "Seven Questions",
@@ -3492,8 +3492,8 @@
           "profit": 0,
           "prof": -4.0,
           "total": 8,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 2
         },
         {
           "horse": "Logi Bear",
@@ -3521,7 +3521,7 @@
           "profit": 0,
           "prof": -1.7,
           "total": 24,
-          "res": null,
+          "res": "LOSE",
           "pos": 0
         },
         {
@@ -3550,7 +3550,7 @@
           "profit": 0,
           "prof": -10.0,
           "total": 8,
-          "res": null,
+          "res": "LOSE",
           "pos": 0
         },
         {
@@ -3579,8 +3579,8 @@
           "profit": 0,
           "prof": -9.2,
           "total": 20,
-          "res": null,
-          "pos": 0
+          "res": "WIN",
+          "pos": 1
         },
         {
           "horse": "Tenbob Tommy",
@@ -3608,7 +3608,7 @@
           "profit": 0,
           "prof": -1.0,
           "total": 16,
-          "res": null,
+          "res": "LOSE",
           "pos": 0
         },
         {
@@ -3637,7 +3637,7 @@
           "profit": 0,
           "prof": -2.0,
           "total": 15,
-          "res": null,
+          "res": "LOSE",
           "pos": 0
         },
         {
@@ -3666,7 +3666,7 @@
           "profit": 0,
           "prof": -2.0,
           "total": 1,
-          "res": null,
+          "res": "LOSE",
           "pos": 0
         }
       ]
