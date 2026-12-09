@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "generated": "2026-12-09T15:32:03+00:00",
+  "generated": "2026-12-09T16:01:45+00:00",
   "max": 55,
   "money": {
     "bank_start": 0.03,
@@ -104,8 +104,8 @@
         "total": 18,
         "race_time": "15:24",
         "race_meeting": "Lingfield",
-        "res": "PENDING",
-        "pos": 0,
+        "res": "PLACE",
+        "pos": 3,
         "stake": 0.01,
         "returned": 0.0
       },
@@ -4256,8 +4256,8 @@
           "profit": 0,
           "prof": -6.0,
           "total": 3,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 11
         },
         {
           "horse": "Epictetus",
@@ -4285,8 +4285,8 @@
           "profit": 0,
           "prof": -5.0,
           "total": 11,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 4
         },
         {
           "horse": "Sir Edward Lear",
@@ -4314,8 +4314,8 @@
           "profit": 0,
           "prof": -13.3,
           "total": 14,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 2
         },
         {
           "horse": "Jack Sparowe",
@@ -4343,8 +4343,8 @@
           "profit": 0,
           "prof": -1.7,
           "total": 11,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 9
         },
         {
           "horse": "Metallo",
@@ -4372,8 +4372,8 @@
           "profit": 0,
           "prof": -1.7,
           "total": 18,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 3
         },
         {
           "horse": "Moonlight Warrior",
@@ -4401,8 +4401,8 @@
           "profit": 0,
           "prof": -13.6,
           "total": 3,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 12
         },
         {
           "horse": "King's Hand",
@@ -4430,8 +4430,8 @@
           "profit": 0,
           "prof": -4.0,
           "total": 14,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 8
         },
         {
           "horse": "Caledonian",
@@ -4459,8 +4459,8 @@
           "profit": 0,
           "prof": -9.4,
           "total": 7,
-          "res": null,
-          "pos": 0
+          "res": "WIN",
+          "pos": 1
         },
         {
           "horse": "Druids Glen",
@@ -4488,8 +4488,8 @@
           "profit": 0,
           "prof": 0.0,
           "total": 14,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 10
         },
         {
           "horse": "Rogue Exile",
@@ -4517,8 +4517,8 @@
           "profit": 0,
           "prof": -9.2,
           "total": 2,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 6
         },
         {
           "horse": "Salvezza",
@@ -4546,8 +4546,8 @@
           "profit": 0,
           "prof": -14.0,
           "total": 6,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 5
         },
         {
           "horse": "Wind Summer",
@@ -4575,8 +4575,8 @@
           "profit": 0,
           "prof": -2.0,
           "total": 8,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 7
         }
       ]
     },
@@ -4617,8 +4617,8 @@
           "profit": 0,
           "prof": -3.0,
           "total": 18,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 8
         },
         {
           "horse": "Montevetro",
@@ -4646,8 +4646,8 @@
           "profit": 5,
           "prof": 3.2,
           "total": 24,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 4
         },
         {
           "horse": "Wegotogether",
@@ -4675,8 +4675,8 @@
           "profit": 0,
           "prof": -29.4,
           "total": 6,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 5
         },
         {
           "horse": "Real Petite",
@@ -4704,8 +4704,8 @@
           "profit": 0,
           "prof": -6.0,
           "total": 14,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 6
         },
         {
           "horse": "Syosset",
@@ -4733,8 +4733,8 @@
           "profit": 0,
           "prof": -6.0,
           "total": 10,
-          "res": null,
-          "pos": 0
+          "res": "WIN",
+          "pos": 1
         },
         {
           "horse": "Local Lad",
@@ -4762,8 +4762,8 @@
           "profit": 0,
           "prof": -11.0,
           "total": 10,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 9
         },
         {
           "horse": "Suerte",
@@ -4791,8 +4791,8 @@
           "profit": 5,
           "prof": 6.0,
           "total": 8,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 7
         },
         {
           "horse": "John La Bear",
@@ -4820,8 +4820,8 @@
           "profit": 5,
           "prof": 3.0,
           "total": 10,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 2
         },
         {
           "horse": "Ginnos Oasis",
@@ -4849,8 +4849,8 @@
           "profit": 0,
           "prof": -2.0,
           "total": 2,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 10
         },
         {
           "horse": "Rosanella",
@@ -4878,8 +4878,8 @@
           "profit": 0,
           "prof": -1.0,
           "total": 2,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 13
         },
         {
           "horse": "Captain Ciano",
@@ -4907,8 +4907,8 @@
           "profit": 0,
           "prof": -1.0,
           "total": 5,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 3
         },
         {
           "horse": "Jess Abi",
@@ -4936,8 +4936,8 @@
           "profit": 0,
           "prof": -9.0,
           "total": 2,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 12
         },
         {
           "horse": "Brigids Charm",
@@ -4965,8 +4965,8 @@
           "profit": 0,
           "prof": -9.0,
           "total": 3,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 11
         }
       ]
     },
