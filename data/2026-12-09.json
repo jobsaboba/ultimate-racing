@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "generated": "2026-12-09T16:32:11+00:00",
+  "generated": "2026-12-09T17:01:44+00:00",
   "max": 55,
   "money": {
     "bank_start": 0.03,
@@ -126,8 +126,8 @@
         "total": 31,
         "race_time": "16:30",
         "race_meeting": "Kempton",
-        "res": "PENDING",
-        "pos": 0,
+        "res": "PLACE",
+        "pos": 2,
         "stake": 0.01,
         "returned": 0.0
       },
@@ -5368,8 +5368,8 @@
           "profit": 0,
           "prof": -27.5,
           "total": 31,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 2
         },
         {
           "horse": "Harlington",
@@ -5397,8 +5397,8 @@
           "profit": 0,
           "prof": -3.0,
           "total": 13,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 4
         },
         {
           "horse": "Letmebetheboss",
@@ -5426,8 +5426,8 @@
           "profit": 0,
           "prof": -27.5,
           "total": 10,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 7
         },
         {
           "horse": "Thisonesforyou",
@@ -5455,8 +5455,8 @@
           "profit": 5,
           "prof": 12.1,
           "total": 23,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 6
         },
         {
           "horse": "Maywedance",
@@ -5484,8 +5484,8 @@
           "profit": 0,
           "prof": -4.0,
           "total": 16,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 5
         },
         {
           "horse": "Champion Lawman",
@@ -5513,8 +5513,8 @@
           "profit": 0,
           "prof": -4.0,
           "total": 9,
-          "res": null,
-          "pos": 0
+          "res": "WIN",
+          "pos": 1
         },
         {
           "horse": "Boogie Inthejungle",
@@ -5542,8 +5542,8 @@
           "profit": 0,
           "prof": -3.0,
           "total": 8,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 3
         },
         {
           "horse": "Masterofperfection",
@@ -5571,8 +5571,8 @@
           "profit": 5,
           "prof": 7.0,
           "total": 11,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 8
         }
       ]
     },
@@ -5613,8 +5613,8 @@
           "profit": 5,
           "prof": 12.2,
           "total": 11,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 6
         },
         {
           "horse": "Miss Cashman Hooke",
@@ -5642,8 +5642,8 @@
           "profit": 5,
           "prof": 1.0,
           "total": 25,
-          "res": null,
-          "pos": 0
+          "res": "WIN",
+          "pos": 1
         },
         {
           "horse": "Legal Binding",
@@ -5671,8 +5671,8 @@
           "profit": 0,
           "prof": -16.5,
           "total": 10,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 4
         },
         {
           "horse": "Lavolta",
@@ -5700,8 +5700,8 @@
           "profit": 0,
           "prof": -1.4,
           "total": 8,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 3
         },
         {
           "horse": "Beauxvarus",
@@ -5729,8 +5729,8 @@
           "profit": 0,
           "prof": -25.8,
           "total": 9,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 8
         },
         {
           "horse": "Chesham",
@@ -5758,8 +5758,8 @@
           "profit": 5,
           "prof": 1.0,
           "total": 12,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 9
         },
         {
           "horse": "Emmas Glory",
@@ -5787,8 +5787,8 @@
           "profit": 5,
           "prof": 2.5,
           "total": 7,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 5
         },
         {
           "horse": "Arddin",
@@ -5816,8 +5816,8 @@
           "profit": 0,
           "prof": -16.5,
           "total": 2,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 10
         },
         {
           "horse": "Eclipsing Moon",
@@ -5845,8 +5845,8 @@
           "profit": 0,
           "prof": -3.0,
           "total": 6,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 7
         },
         {
           "horse": "Big City Girl",
@@ -5874,8 +5874,8 @@
           "profit": 5,
           "prof": 1.0,
           "total": 6,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 2
         },
         {
           "horse": "Tumbling Tammy",
@@ -5903,8 +5903,8 @@
           "profit": 5,
           "prof": 5.0,
           "total": 7,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 13
         },
         {
           "horse": "Bridal Queen",
@@ -5932,8 +5932,8 @@
           "profit": 0,
           "prof": -1.0,
           "total": 6,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 11
         },
         {
           "horse": "Whiptail",
@@ -5961,8 +5961,8 @@
           "profit": 0,
           "prof": -25.8,
           "total": 8,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 12
         },
         {
           "horse": "Fire In The Air",
@@ -5990,8 +5990,8 @@
           "profit": 0,
           "prof": -16.5,
           "total": 2,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 14
         }
       ]
     },
