@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "generated": "2026-12-09T18:32:13+00:00",
+  "generated": "2026-12-09T19:01:59+00:00",
   "max": 55,
   "money": {
     "bank_start": 0.03,
@@ -148,8 +148,8 @@
         "total": 20,
         "race_time": "18:45",
         "race_meeting": "Dundalk",
-        "res": "PENDING",
-        "pos": 0,
+        "res": "LOSE",
+        "pos": 7,
         "stake": 0.01,
         "returned": 0.0
       },
@@ -8256,8 +8256,8 @@
           "profit": 5,
           "prof": 15.0,
           "total": 33,
-          "res": null,
-          "pos": 0
+          "res": "WIN",
+          "pos": 1
         },
         {
           "horse": "Rough Guess",
@@ -8285,8 +8285,8 @@
           "profit": 0,
           "prof": -13.6,
           "total": 15,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 3
         },
         {
           "horse": "Imperial Power",
@@ -8314,8 +8314,8 @@
           "profit": 0,
           "prof": -7.0,
           "total": 7,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 6
         },
         {
           "horse": "Saturn Star",
@@ -8343,8 +8343,8 @@
           "profit": 0,
           "prof": -2.5,
           "total": 8,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 4
         },
         {
           "horse": "Sea Fortress",
@@ -8372,8 +8372,8 @@
           "profit": 0,
           "prof": -6.0,
           "total": 17,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 2
         },
         {
           "horse": "Tymber",
@@ -8401,8 +8401,8 @@
           "profit": 0,
           "prof": -7.0,
           "total": 7,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 9
         },
         {
           "horse": "Changing Times",
@@ -8430,8 +8430,8 @@
           "profit": 0,
           "prof": -1.0,
           "total": 2,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 7
         },
         {
           "horse": "Golden Shamra",
@@ -8459,8 +8459,8 @@
           "profit": 0,
           "prof": 0.0,
           "total": 2,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 10
         },
         {
           "horse": "Greenhurst",
@@ -8488,8 +8488,8 @@
           "profit": 5,
           "prof": 7.0,
           "total": 11,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 5
         },
         {
           "horse": "Champagne Poetry",
@@ -8517,8 +8517,8 @@
           "profit": 0,
           "prof": -12.5,
           "total": 4,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 8
         }
       ]
     },
@@ -8559,8 +8559,8 @@
           "profit": 0,
           "prof": -3.0,
           "total": 20,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 7
         },
         {
           "horse": "Macadam's Rock",
@@ -8588,8 +8588,8 @@
           "profit": 5,
           "prof": 6.0,
           "total": 21,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 10
         },
         {
           "horse": "Alex Belardo",
@@ -8617,8 +8617,8 @@
           "profit": 0,
           "prof": -6.0,
           "total": 11,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 8
         },
         {
           "horse": "Pallatine Hills",
@@ -8646,8 +8646,8 @@
           "profit": 0,
           "prof": -3.0,
           "total": 16,
-          "res": null,
-          "pos": 0
+          "res": "WIN",
+          "pos": 1
         },
         {
           "horse": "Liamo",
@@ -8675,8 +8675,8 @@
           "profit": 0,
           "prof": -5.0,
           "total": 12,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 3
         },
         {
           "horse": "Hooves Your Daddy",
@@ -8704,8 +8704,8 @@
           "profit": 0,
           "prof": -1.0,
           "total": 9,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 2
         },
         {
           "horse": "Akashaa",
@@ -8733,8 +8733,8 @@
           "profit": 5,
           "prof": 1.0,
           "total": 18,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 5
         },
         {
           "horse": "Leannespour",
@@ -8762,8 +8762,8 @@
           "profit": 0,
           "prof": -4.0,
           "total": 8,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 12
         },
         {
           "horse": "Elly Bay",
@@ -8791,8 +8791,8 @@
           "profit": 0,
           "prof": -1.0,
           "total": 6,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 13
         },
         {
           "horse": "Sayonara",
@@ -8820,8 +8820,8 @@
           "profit": 0,
           "prof": -8.0,
           "total": 6,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 4
         },
         {
           "horse": "Aughlish",
@@ -8849,8 +8849,8 @@
           "profit": 0,
           "prof": -10.0,
           "total": 3,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 6
         },
         {
           "horse": "Willofthepeople",
@@ -8878,8 +8878,8 @@
           "profit": 0,
           "prof": -6.0,
           "total": 4,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 14
         },
         {
           "horse": "Call The Cavalry",
@@ -8907,8 +8907,8 @@
           "profit": 0,
           "prof": -1.0,
           "total": 6,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 9
         },
         {
           "horse": "Prince Andorra",
@@ -8936,8 +8936,8 @@
           "profit": 0,
           "prof": -10.0,
           "total": 4,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 11
         }
       ]
     },
