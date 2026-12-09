@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "generated": "2026-12-09T16:01:45+00:00",
+  "generated": "2026-12-09T16:32:11+00:00",
   "max": 55,
   "money": {
     "bank_start": 0.03,
@@ -115,8 +115,8 @@
         "total": 24,
         "race_time": "16:10",
         "race_meeting": "Dundalk",
-        "res": "PENDING",
-        "pos": 0,
+        "res": "PLACE",
+        "pos": 2,
         "stake": 0.01,
         "returned": 0.0
       },
@@ -5007,8 +5007,8 @@
           "profit": 0,
           "prof": 0.0,
           "total": 12,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 8
         },
         {
           "horse": "Kartayaz",
@@ -5036,8 +5036,8 @@
           "profit": 0,
           "prof": -1.0,
           "total": 15,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 7
         },
         {
           "horse": "Goldsmith",
@@ -5065,8 +5065,8 @@
           "profit": 0,
           "prof": -1.0,
           "total": 2,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 9
         },
         {
           "horse": "Robot Rock",
@@ -5094,8 +5094,8 @@
           "profit": 0,
           "prof": -8.0,
           "total": 16,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 6
         },
         {
           "horse": "Onyeisi",
@@ -5123,8 +5123,8 @@
           "profit": 5,
           "prof": 22.0,
           "total": 12,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 5
         },
         {
           "horse": "Waystar",
@@ -5152,8 +5152,8 @@
           "profit": 0,
           "prof": -6.0,
           "total": 5,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 12
         },
         {
           "horse": "Captain Hanley",
@@ -5181,8 +5181,8 @@
           "profit": 0,
           "prof": 0.0,
           "total": 7,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 3
         },
         {
           "horse": "Tempted Angel",
@@ -5210,8 +5210,8 @@
           "profit": 0,
           "prof": -9.0,
           "total": 24,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 2
         },
         {
           "horse": "Legato",
@@ -5239,8 +5239,8 @@
           "profit": 5,
           "prof": 10.0,
           "total": 7,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 4
         },
         {
           "horse": "Kayamite",
@@ -5268,8 +5268,8 @@
           "profit": 0,
           "prof": -1.0,
           "total": 4,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 10
         },
         {
           "horse": "Hoover Dam",
@@ -5297,8 +5297,8 @@
           "profit": 0,
           "prof": -2.0,
           "total": 3,
-          "res": null,
-          "pos": 0
+          "res": "WIN",
+          "pos": 1
         },
         {
           "horse": "Hydream",
@@ -5326,8 +5326,8 @@
           "profit": 0,
           "prof": -1.0,
           "total": 2,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 11
         }
       ]
     },
