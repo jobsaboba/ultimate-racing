@@ -1,6 +1,6 @@
 {
   "date": "2026-12-10",
-  "generated": "2026-12-10T13:31:42+00:00",
+  "generated": "2026-12-10T14:01:43+00:00",
   "max": 55,
   "money": {
     "bank_start": -0.05,
@@ -2486,8 +2486,8 @@
           "profit": 0,
           "prof": -8.6,
           "total": 20,
-          "res": null,
-          "pos": 0
+          "res": "WIN",
+          "pos": 1
         },
         {
           "horse": "Louie The Legend",
@@ -2515,8 +2515,8 @@
           "profit": 0,
           "prof": -1.0,
           "total": 8,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 3
         },
         {
           "horse": "Jerseygeordie",
@@ -2544,8 +2544,8 @@
           "profit": 0,
           "prof": -17.2,
           "total": 15,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 7
         },
         {
           "horse": "Devon Dude",
@@ -2573,7 +2573,7 @@
           "profit": 0,
           "prof": -20.0,
           "total": 8,
-          "res": null,
+          "res": "LOSE",
           "pos": 0
         },
         {
@@ -2602,8 +2602,8 @@
           "profit": 0,
           "prof": -1.0,
           "total": 6,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 5
         },
         {
           "horse": "Thepassingcyclone",
@@ -2631,8 +2631,8 @@
           "profit": 0,
           "prof": -1.0,
           "total": 9,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 2
         },
         {
           "horse": "Future Times",
@@ -2660,8 +2660,8 @@
           "profit": 0,
           "prof": -1.0,
           "total": 3,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 4
         },
         {
           "horse": "Freddie Fleetfoot",
@@ -2689,8 +2689,8 @@
           "profit": 0,
           "prof": -3.0,
           "total": 5,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 6
         }
       ]
     },
