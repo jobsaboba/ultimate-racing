@@ -1,6 +1,6 @@
 {
   "date": "2026-12-10",
-  "generated": "2026-12-10T19:31:42+00:00",
+  "generated": "2026-12-10T20:01:47+00:00",
   "max": 55,
   "money": {
     "bank_start": -0.05,
@@ -8,7 +8,7 @@
     "staked": 0.0,
     "returned": 0.0,
     "bank_after": -0.05,
-    "skipped": 8,
+    "skipped": 9,
     "bets": [
       {
         "horse": "Millstatt Abbey",
@@ -38,17 +38,6 @@
         "total": 27,
         "race_time": "12:45",
         "race_meeting": "Newcastle",
-        "res": "WIN",
-        "pos": 1,
-        "stake": 0.0,
-        "returned": 0.0
-      },
-      {
-        "horse": "Little Patience",
-        "odds": "10/3",
-        "total": 18,
-        "race_time": "12:55",
-        "race_meeting": "Warwick",
         "res": "WIN",
         "pos": 1,
         "stake": 0.0,
@@ -99,13 +88,13 @@
         "returned": 0.0
       },
       {
-        "horse": "Drumlee Jet",
-        "odds": "4/1",
+        "horse": "Iceman Harry",
+        "odds": "7/2",
         "total": 19,
         "race_time": "15:25",
         "race_meeting": "Warwick",
-        "res": "LOSE",
-        "pos": 5,
+        "res": "PLACE",
+        "pos": 2,
         "stake": 0.0,
         "returned": 0.0
       },
@@ -6109,8 +6098,8 @@
           "profit": 5,
           "prof": 18.0,
           "total": 27,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 5
         },
         {
           "horse": "All You Can Be",
@@ -6138,8 +6127,8 @@
           "profit": 5,
           "prof": 3.0,
           "total": 21,
-          "res": null,
-          "pos": 0
+          "res": "WIN",
+          "pos": 1
         },
         {
           "horse": "Lean D'aislingean",
@@ -6167,8 +6156,8 @@
           "profit": 0,
           "prof": -8.0,
           "total": 7,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 2
         },
         {
           "horse": "Nada Two",
@@ -6196,8 +6185,8 @@
           "profit": 0,
           "prof": -5.0,
           "total": 7,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 3
         },
         {
           "horse": "Allthemcs",
@@ -6225,8 +6214,8 @@
           "profit": 0,
           "prof": -10.0,
           "total": 3,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 8
         },
         {
           "horse": "Annie Sioux",
@@ -6254,8 +6243,8 @@
           "profit": 0,
           "prof": -7.0,
           "total": 2,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 4
         },
         {
           "horse": "Micro Flame",
@@ -6283,8 +6272,8 @@
           "profit": 0,
           "prof": -10.0,
           "total": 4,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 9
         },
         {
           "horse": "Crack O'nine",
@@ -6312,8 +6301,8 @@
           "profit": 0,
           "prof": -7.0,
           "total": 1,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 7
         },
         {
           "horse": "Quipster",
@@ -6341,8 +6330,8 @@
           "profit": 0,
           "prof": -6.0,
           "total": 6,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 6
         }
       ]
     },
