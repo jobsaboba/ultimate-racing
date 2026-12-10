@@ -1,6 +1,6 @@
 {
   "date": "2026-12-10",
-  "generated": "2026-12-10T14:01:43+00:00",
+  "generated": "2026-12-10T14:31:33+00:00",
   "max": 55,
   "money": {
     "bank_start": -0.05,
@@ -2731,8 +2731,8 @@
           "profit": 5,
           "prof": 7.0,
           "total": 30,
-          "res": null,
-          "pos": 0
+          "res": "WIN",
+          "pos": 1
         },
         {
           "horse": "El Gavilan",
@@ -2760,8 +2760,8 @@
           "profit": 0,
           "prof": -16.4,
           "total": 23,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 6
         },
         {
           "horse": "Vanilla Dancer",
@@ -2789,8 +2789,8 @@
           "profit": 5,
           "prof": 7.0,
           "total": 18,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 8
         },
         {
           "horse": "Double Digits",
@@ -2818,8 +2818,8 @@
           "profit": 0,
           "prof": -3.0,
           "total": 14,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 5
         },
         {
           "horse": "Just Call Me Lucy",
@@ -2847,8 +2847,8 @@
           "profit": 0,
           "prof": -9.0,
           "total": 10,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 4
         },
         {
           "horse": "Glen Road",
@@ -2876,8 +2876,8 @@
           "profit": 0,
           "prof": -6.8,
           "total": 3,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 3
         },
         {
           "horse": "Largy Meadow",
@@ -2905,8 +2905,8 @@
           "profit": 0,
           "prof": -6.0,
           "total": 5,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 2
         },
         {
           "horse": "Flaming Norman",
@@ -2934,8 +2934,8 @@
           "profit": 5,
           "prof": 7.0,
           "total": 9,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 7
         }
       ]
     },
