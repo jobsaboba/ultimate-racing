@@ -1,6 +1,6 @@
 {
   "date": "2026-12-10",
-  "generated": "2026-12-10T15:31:52+00:00",
+  "generated": "2026-12-10T16:02:16+00:00",
   "max": 55,
   "money": {
     "bank_start": -0.05,
@@ -104,8 +104,8 @@
         "total": 19,
         "race_time": "15:25",
         "race_meeting": "Warwick",
-        "res": "PENDING",
-        "pos": 0,
+        "res": "LOSE",
+        "pos": 5,
         "stake": 0.0,
         "returned": 0.0
       },
@@ -4665,8 +4665,8 @@
           "profit": 0,
           "prof": -16.4,
           "total": 12,
-          "res": null,
-          "pos": 0
+          "res": "WIN",
+          "pos": 1
         },
         {
           "horse": "Iceman Harry",
@@ -4694,8 +4694,8 @@
           "profit": 0,
           "prof": -8.0,
           "total": 19,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 2
         },
         {
           "horse": "Magimax",
@@ -4723,8 +4723,8 @@
           "profit": 0,
           "prof": -12.0,
           "total": 8,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 8
         },
         {
           "horse": "Milford Road",
@@ -4752,8 +4752,8 @@
           "profit": 0,
           "prof": -18.0,
           "total": 6,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 4
         },
         {
           "horse": "Dewk",
@@ -4781,8 +4781,8 @@
           "profit": 0,
           "prof": -2.5,
           "total": 3,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 3
         },
         {
           "horse": "Drumlee Jet",
@@ -4810,8 +4810,8 @@
           "profit": 5,
           "prof": 3.6,
           "total": 19,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 5
         },
         {
           "horse": "Whispering Waves",
@@ -4839,8 +4839,8 @@
           "profit": 0,
           "prof": -6.0,
           "total": 2,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 6
         },
         {
           "horse": "G'day Yeats",
@@ -4868,8 +4868,8 @@
           "profit": 0,
           "prof": -1.0,
           "total": 2,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 15
         },
         {
           "horse": "Yorgunnabestella",
@@ -4897,8 +4897,8 @@
           "profit": 0,
           "prof": 0.0,
           "total": 2,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 14
         },
         {
           "horse": "Frontara",
@@ -4926,8 +4926,8 @@
           "profit": 0,
           "prof": -1.0,
           "total": 2,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 12
         },
         {
           "horse": "Tir Chonaill Chief",
@@ -4955,8 +4955,8 @@
           "profit": 5,
           "prof": 5.1,
           "total": 12,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 9
         },
         {
           "horse": "Hillsyde Hope",
@@ -4984,8 +4984,8 @@
           "profit": 0,
           "prof": -4.0,
           "total": 3,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 7
         },
         {
           "horse": "Givemeyourword",
@@ -5013,8 +5013,8 @@
           "profit": 0,
           "prof": -16.0,
           "total": 6,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 10
         },
         {
           "horse": "Mr Toffee",
@@ -5042,8 +5042,8 @@
           "profit": 0,
           "prof": -6.0,
           "total": 2,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 13
         },
         {
           "horse": "It's Luna Sea",
@@ -5071,8 +5071,8 @@
           "profit": 0,
           "prof": -5.0,
           "total": 4,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 11
         }
       ]
     },
