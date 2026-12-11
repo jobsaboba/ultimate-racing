@@ -1,6 +1,6 @@
 {
   "date": "2026-12-11",
-  "generated": "2026-12-11T19:01:17+00:00",
+  "generated": "2026-12-11T19:31:21+00:00",
   "max": 55,
   "money": {
     "bank_start": -0.05,
@@ -104,8 +104,8 @@
         "total": 26,
         "race_time": "19:15",
         "race_meeting": "Dundalk",
-        "res": "PENDING",
-        "pos": 0,
+        "res": "PLACE",
+        "pos": 2,
         "stake": 0.0,
         "returned": 0.0
       },
@@ -5703,8 +5703,8 @@
           "profit": 5,
           "prof": 19.0,
           "total": 27,
-          "res": null,
-          "pos": 0
+          "res": "WIN",
+          "pos": 1
         },
         {
           "horse": "Aloisi Star",
@@ -5732,8 +5732,8 @@
           "profit": 5,
           "prof": 8.4,
           "total": 11,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 5
         },
         {
           "horse": "Azayna",
@@ -5761,8 +5761,8 @@
           "profit": 0,
           "prof": -6.0,
           "total": 9,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 6
         },
         {
           "horse": "Lady Franklin",
@@ -5790,8 +5790,8 @@
           "profit": 0,
           "prof": -5.1,
           "total": 12,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 3
         },
         {
           "horse": "Saxy Lass",
@@ -5819,8 +5819,8 @@
           "profit": 5,
           "prof": 0.5,
           "total": 12,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 7
         },
         {
           "horse": "Tootgarook",
@@ -5848,8 +5848,8 @@
           "profit": 0,
           "prof": -9.0,
           "total": 4,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 2
         },
         {
           "horse": "Florist",
@@ -5877,8 +5877,8 @@
           "profit": 0,
           "prof": -7.0,
           "total": 6,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 4
         },
         {
           "horse": "Monk Fryston",
@@ -5906,8 +5906,8 @@
           "profit": 5,
           "prof": 15.5,
           "total": 7,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 8
         },
         {
           "horse": "Banner Babe",
@@ -5935,8 +5935,8 @@
           "profit": 0,
           "prof": -12.5,
           "total": 6,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 9
         }
       ]
     },
@@ -5977,8 +5977,8 @@
           "profit": 0,
           "prof": -6.0,
           "total": 20,
-          "res": null,
-          "pos": 0
+          "res": "WIN",
+          "pos": 1
         },
         {
           "horse": "Ravishing",
@@ -6006,8 +6006,8 @@
           "profit": 5,
           "prof": 17.2,
           "total": 24,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 11
         },
         {
           "horse": "Brise Fraiche",
@@ -6035,8 +6035,8 @@
           "profit": 5,
           "prof": 25.5,
           "total": 26,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 2
         },
         {
           "horse": "Jackandthefox",
@@ -6064,8 +6064,8 @@
           "profit": 0,
           "prof": 0.0,
           "total": 2,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 7
         },
         {
           "horse": "Bell's Soldier",
@@ -6093,8 +6093,8 @@
           "profit": 0,
           "prof": -6.0,
           "total": 1,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 10
         },
         {
           "horse": "Alandownunder",
@@ -6122,8 +6122,8 @@
           "profit": 0,
           "prof": -3.0,
           "total": 2,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 12
         },
         {
           "horse": "Transatlantico",
@@ -6151,8 +6151,8 @@
           "profit": 0,
           "prof": -8.5,
           "total": 5,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 4
         },
         {
           "horse": "Cleasai",
@@ -6180,8 +6180,8 @@
           "profit": 0,
           "prof": -1.0,
           "total": 2,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 5
         },
         {
           "horse": "Rock Of The Daw",
@@ -6209,8 +6209,8 @@
           "profit": 5,
           "prof": 8.0,
           "total": 6,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 9
         },
         {
           "horse": "Tourin",
@@ -6238,8 +6238,8 @@
           "profit": 0,
           "prof": -1.0,
           "total": 9,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 8
         },
         {
           "horse": "Divine Blue",
@@ -6267,8 +6267,8 @@
           "profit": 5,
           "prof": 2.5,
           "total": 8,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 3
         },
         {
           "horse": "Inishmot Duke",
@@ -6296,8 +6296,8 @@
           "profit": 0,
           "prof": -7.0,
           "total": 2,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 6
         },
         {
           "horse": "Bugsy Siegel",
@@ -6325,8 +6325,8 @@
           "profit": 0,
           "prof": -4.0,
           "total": 8,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 13
         }
       ]
     },
