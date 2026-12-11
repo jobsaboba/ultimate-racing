@@ -1,6 +1,6 @@
 {
   "date": "2026-12-11",
-  "generated": "2026-12-11T14:31:21+00:00",
+  "generated": "2026-12-11T15:01:12+00:00",
   "max": 55,
   "money": {
     "bank_start": -0.05,
@@ -27,7 +27,7 @@
         "total": 28,
         "race_time": "14:45",
         "race_meeting": "Bangor-on-Dee",
-        "res": "PENDING",
+        "res": "LOSE",
         "pos": 0,
         "stake": 0.0,
         "returned": 0.0
@@ -2051,8 +2051,8 @@
           "profit": 0,
           "prof": -1.0,
           "total": 24,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 7
         },
         {
           "horse": "Tradecraft",
@@ -2080,8 +2080,8 @@
           "profit": 5,
           "prof": 18.0,
           "total": 12,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 6
         },
         {
           "horse": "Static",
@@ -2109,8 +2109,8 @@
           "profit": 0,
           "prof": -14.0,
           "total": 16,
-          "res": null,
-          "pos": 0
+          "res": "WIN",
+          "pos": 1
         },
         {
           "horse": "Eddie My Eagle",
@@ -2138,8 +2138,8 @@
           "profit": 5,
           "prof": 9.0,
           "total": 13,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 4
         },
         {
           "horse": "Sauvignon",
@@ -2167,8 +2167,8 @@
           "profit": 0,
           "prof": -19.4,
           "total": 18,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 8
         },
         {
           "horse": "Ito Ditto",
@@ -2196,8 +2196,8 @@
           "profit": 0,
           "prof": 0.0,
           "total": 6,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 2
         },
         {
           "horse": "Lancelot Allen",
@@ -2225,7 +2225,7 @@
           "profit": 5,
           "prof": 0.5,
           "total": 28,
-          "res": null,
+          "res": "LOSE",
           "pos": 0
         },
         {
@@ -2254,8 +2254,8 @@
           "profit": 0,
           "prof": -14.0,
           "total": 8,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 5
         },
         {
           "horse": "Le Yacht",
@@ -2283,8 +2283,8 @@
           "profit": 5,
           "prof": 1.0,
           "total": 20,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 9
         },
         {
           "horse": "Hurlyburly",
@@ -2312,8 +2312,8 @@
           "profit": 0,
           "prof": -2.0,
           "total": 5,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 3
         }
       ]
     },
