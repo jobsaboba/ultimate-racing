@@ -1,6 +1,6 @@
 {
   "date": "2026-12-11",
-  "generated": "2026-12-11T13:01:23+00:00",
+  "generated": "2026-12-11T13:31:14+00:00",
   "max": 55,
   "money": {
     "bank_start": -0.05,
@@ -1171,8 +1171,8 @@
           "profit": 0,
           "prof": -1.0,
           "total": 23,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 2
         },
         {
           "horse": "Dj Pete",
@@ -1200,7 +1200,7 @@
           "profit": 0,
           "prof": -5.0,
           "total": 17,
-          "res": null,
+          "res": "LOSE",
           "pos": 0
         },
         {
@@ -1229,7 +1229,7 @@
           "profit": 5,
           "prof": 4.0,
           "total": 8,
-          "res": null,
+          "res": "LOSE",
           "pos": 0
         },
         {
@@ -1258,8 +1258,8 @@
           "profit": 0,
           "prof": -11.0,
           "total": 10,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 5
         },
         {
           "horse": "Anariza",
@@ -1287,8 +1287,8 @@
           "profit": 0,
           "prof": -19.0,
           "total": 9,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 3
         },
         {
           "horse": "Blue Sky Dreaming",
@@ -1316,8 +1316,8 @@
           "profit": 0,
           "prof": -12.0,
           "total": 8,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 6
         },
         {
           "horse": "Fortified Fortune",
@@ -1345,7 +1345,7 @@
           "profit": 0,
           "prof": -5.5,
           "total": 3,
-          "res": null,
+          "res": "LOSE",
           "pos": 0
         },
         {
@@ -1374,8 +1374,8 @@
           "profit": 5,
           "prof": 2.0,
           "total": 8,
-          "res": null,
-          "pos": 0
+          "res": "WIN",
+          "pos": 1
         },
         {
           "horse": "Jukebox King",
@@ -1403,7 +1403,7 @@
           "profit": 5,
           "prof": 2.0,
           "total": 10,
-          "res": null,
+          "res": "LOSE",
           "pos": 0
         },
         {
@@ -1432,8 +1432,8 @@
           "profit": 0,
           "prof": 0.0,
           "total": 10,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 4
         }
       ]
     },
