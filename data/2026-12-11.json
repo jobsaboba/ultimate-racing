@@ -1,6 +1,6 @@
 {
   "date": "2026-12-11",
-  "generated": "2026-12-11T18:31:13+00:00",
+  "generated": "2026-12-11T19:01:17+00:00",
   "max": 55,
   "money": {
     "bank_start": -0.05,
@@ -82,8 +82,8 @@
         "total": 36,
         "race_time": "18:30",
         "race_meeting": "Southwell",
-        "res": "PENDING",
-        "pos": 0,
+        "res": "PLACE",
+        "pos": 2,
         "stake": 0.0,
         "returned": 0.0
       },
@@ -93,8 +93,8 @@
         "total": 25,
         "race_time": "18:45",
         "race_meeting": "Dundalk",
-        "res": "PENDING",
-        "pos": 0,
+        "res": "LOSE",
+        "pos": 7,
         "stake": 0.0,
         "returned": 0.0
       },
@@ -4923,8 +4923,8 @@
           "profit": 5,
           "prof": 25.5,
           "total": 32,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 3
         },
         {
           "horse": "Mr Fustic",
@@ -4952,8 +4952,8 @@
           "profit": 0,
           "prof": -2.0,
           "total": 24,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 5
         },
         {
           "horse": "Keats House",
@@ -4981,8 +4981,8 @@
           "profit": 5,
           "prof": 0.5,
           "total": 36,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 2
         },
         {
           "horse": "Spent All Me Money",
@@ -5010,8 +5010,8 @@
           "profit": 0,
           "prof": -11.0,
           "total": 20,
-          "res": null,
-          "pos": 0
+          "res": "WIN",
+          "pos": 1
         },
         {
           "horse": "Assessment",
@@ -5039,8 +5039,8 @@
           "profit": 0,
           "prof": -3.0,
           "total": 11,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 12
         },
         {
           "horse": "We've Got This",
@@ -5068,8 +5068,8 @@
           "profit": 5,
           "prof": 15.5,
           "total": 12,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 7
         },
         {
           "horse": "Sovereign Class",
@@ -5097,8 +5097,8 @@
           "profit": 0,
           "prof": 0.0,
           "total": 5,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 10
         },
         {
           "horse": "Rua Mor",
@@ -5126,8 +5126,8 @@
           "profit": 0,
           "prof": -2.5,
           "total": 2,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 6
         },
         {
           "horse": "Teggy Lasso",
@@ -5155,8 +5155,8 @@
           "profit": 5,
           "prof": 15.0,
           "total": 14,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 8
         },
         {
           "horse": "Nakatomi",
@@ -5184,8 +5184,8 @@
           "profit": 0,
           "prof": -8.0,
           "total": 5,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 4
         },
         {
           "horse": "Montpellier Green",
@@ -5213,8 +5213,8 @@
           "profit": 5,
           "prof": 2.2,
           "total": 8,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 11
         },
         {
           "horse": "Big Alex Walmsley",
@@ -5242,8 +5242,8 @@
           "profit": 0,
           "prof": 0.0,
           "total": 3,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 9
         }
       ]
     },
@@ -5284,8 +5284,8 @@
           "profit": 5,
           "prof": 0.2,
           "total": 24,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 5
         },
         {
           "horse": "Secret Vega",
@@ -5313,8 +5313,8 @@
           "profit": 5,
           "prof": 0.2,
           "total": 8,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 6
         },
         {
           "horse": "Who's Liby",
@@ -5342,8 +5342,8 @@
           "profit": 5,
           "prof": 10.0,
           "total": 25,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 7
         },
         {
           "horse": "Thosegirlsdontplay",
@@ -5371,8 +5371,8 @@
           "profit": 5,
           "prof": 25.5,
           "total": 22,
-          "res": null,
-          "pos": 0
+          "res": "WIN",
+          "pos": 1
         },
         {
           "horse": "Guana Dynasty",
@@ -5400,8 +5400,8 @@
           "profit": 0,
           "prof": -1.0,
           "total": 5,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 10
         },
         {
           "horse": "Jade Fox",
@@ -5429,8 +5429,8 @@
           "profit": 0,
           "prof": -28.4,
           "total": 11,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 2
         },
         {
           "horse": "Amorcito",
@@ -5458,8 +5458,8 @@
           "profit": 0,
           "prof": -28.4,
           "total": 3,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 9
         },
         {
           "horse": "Mount Pinatubo",
@@ -5487,8 +5487,8 @@
           "profit": 0,
           "prof": -2.0,
           "total": 3,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 4
         },
         {
           "horse": "Recanati",
@@ -5516,8 +5516,8 @@
           "profit": 0,
           "prof": -8.5,
           "total": 2,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 11
         },
         {
           "horse": "Faymiss",
@@ -5545,8 +5545,8 @@
           "profit": 0,
           "prof": -1.0,
           "total": 5,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 13
         },
         {
           "horse": "Pop It Pebbles",
@@ -5574,8 +5574,8 @@
           "profit": 0,
           "prof": -6.0,
           "total": 2,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 8
         },
         {
           "horse": "Liverpool Girl",
@@ -5603,8 +5603,8 @@
           "profit": 0,
           "prof": 0.0,
           "total": 2,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 3
         },
         {
           "horse": "Court Date",
@@ -5632,8 +5632,8 @@
           "profit": 0,
           "prof": -6.0,
           "total": 2,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 12
         },
         {
           "horse": "Tumbling Tammy",
@@ -5661,8 +5661,8 @@
           "profit": 5,
           "prof": 4.0,
           "total": 6,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 14
         }
       ]
     },
