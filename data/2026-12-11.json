@@ -1,6 +1,6 @@
 {
   "date": "2026-12-11",
-  "generated": "2026-12-11T15:31:20+00:00",
+  "generated": "2026-12-11T16:01:18+00:00",
   "max": 55,
   "money": {
     "bank_start": -0.05,
@@ -3205,8 +3205,8 @@
           "profit": 0,
           "prof": -19.4,
           "total": 30,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 2
         },
         {
           "horse": "Ace Of Spades",
@@ -3234,8 +3234,8 @@
           "profit": 0,
           "prof": -19.4,
           "total": 17,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 9
         },
         {
           "horse": "Sir Galahad",
@@ -3263,8 +3263,8 @@
           "profit": 0,
           "prof": -5.4,
           "total": 18,
-          "res": null,
-          "pos": 0
+          "res": "WIN",
+          "pos": 1
         },
         {
           "horse": "Walden",
@@ -3292,8 +3292,8 @@
           "profit": 5,
           "prof": 0.8,
           "total": 25,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 3
         },
         {
           "horse": "Horaces Pearl",
@@ -3321,8 +3321,8 @@
           "profit": 0,
           "prof": -17.0,
           "total": 14,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 4
         },
         {
           "horse": "Act Of Authority",
@@ -3350,8 +3350,8 @@
           "profit": 0,
           "prof": -5.4,
           "total": 14,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 7
         },
         {
           "horse": "Grand Conqueror",
@@ -3379,8 +3379,8 @@
           "profit": 0,
           "prof": -17.5,
           "total": 13,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 5
         },
         {
           "horse": "French Ship",
@@ -3408,8 +3408,8 @@
           "profit": 5,
           "prof": 2.0,
           "total": 16,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 6
         },
         {
           "horse": "Mount Anglesby",
@@ -3437,7 +3437,7 @@
           "profit": 0,
           "prof": -3.0,
           "total": 10,
-          "res": null,
+          "res": "LOSE",
           "pos": 0
         },
         {
@@ -3466,8 +3466,8 @@
           "profit": 0,
           "prof": -6.0,
           "total": 11,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 8
         },
         {
           "horse": "Moon Rocket",
@@ -3495,8 +3495,8 @@
           "profit": 5,
           "prof": 2.0,
           "total": 15,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 10
         }
       ]
     },
