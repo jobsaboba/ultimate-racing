@@ -1,6 +1,6 @@
 {
   "date": "2026-12-12",
-  "generated": "2026-12-12T16:01:58+00:00",
+  "generated": "2026-12-12T16:31:49+00:00",
   "max": 55,
   "money": {
     "bank_start": -0.05,
@@ -93,8 +93,8 @@
         "total": 26,
         "race_time": "16:15",
         "race_meeting": "Newcastle",
-        "res": "PENDING",
-        "pos": 0,
+        "res": "LOSE",
+        "pos": 6,
         "stake": 0.0,
         "returned": 0.0
       },
@@ -7707,8 +7707,8 @@
           "profit": 5,
           "prof": 6.0,
           "total": 10,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 7
         },
         {
           "horse": "Time And Effort",
@@ -7736,8 +7736,8 @@
           "profit": 5,
           "prof": 14.2,
           "total": 26,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 6
         },
         {
           "horse": "Marralyn",
@@ -7765,8 +7765,8 @@
           "profit": 5,
           "prof": 21.2,
           "total": 22,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 3
         },
         {
           "horse": "Mollisha",
@@ -7794,8 +7794,8 @@
           "profit": 0,
           "prof": -6.0,
           "total": 20,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 2
         },
         {
           "horse": "Suenicora Star",
@@ -7823,8 +7823,8 @@
           "profit": 0,
           "prof": -6.0,
           "total": 6,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 8
         },
         {
           "horse": "Mystic Unicorn",
@@ -7852,8 +7852,8 @@
           "profit": 5,
           "prof": 7.0,
           "total": 14,
-          "res": null,
-          "pos": 0
+          "res": "WIN",
+          "pos": 1
         },
         {
           "horse": "Aurora Valkyrie",
@@ -7881,8 +7881,8 @@
           "profit": 0,
           "prof": -1.0,
           "total": 5,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 3
         },
         {
           "horse": "Justice Time",
@@ -7910,8 +7910,8 @@
           "profit": 0,
           "prof": -6.0,
           "total": 3,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 5
         }
       ]
     },
