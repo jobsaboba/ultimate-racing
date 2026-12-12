@@ -1,6 +1,6 @@
 {
   "date": "2026-12-12",
-  "generated": "2026-12-12T18:32:11+00:00",
+  "generated": "2026-12-12T19:01:56+00:00",
   "max": 55,
   "money": {
     "bank_start": -0.05,
@@ -137,8 +137,8 @@
         "total": 35,
         "race_time": "18:45",
         "race_meeting": "Newcastle",
-        "res": "PENDING",
-        "pos": 0,
+        "res": "LOSE",
+        "pos": 7,
         "stake": 0.0,
         "returned": 0.0
       },
@@ -9077,8 +9077,8 @@
           "profit": 5,
           "prof": 17.0,
           "total": 14,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 9
         },
         {
           "horse": "Credit Forgedd It",
@@ -9106,8 +9106,8 @@
           "profit": 0,
           "prof": -29.0,
           "total": 23,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 5
         },
         {
           "horse": "Zipwire",
@@ -9135,8 +9135,8 @@
           "profit": 0,
           "prof": -9.0,
           "total": 15,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 7
         },
         {
           "horse": "Ubetterseethis",
@@ -9164,8 +9164,8 @@
           "profit": 5,
           "prof": 4.5,
           "total": 16,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 3
         },
         {
           "horse": "Palliser",
@@ -9193,8 +9193,8 @@
           "profit": 0,
           "prof": -2.0,
           "total": 15,
-          "res": null,
-          "pos": 0
+          "res": "WIN",
+          "pos": 1
         },
         {
           "horse": "Anton Mauve",
@@ -9222,8 +9222,8 @@
           "profit": 0,
           "prof": -9.0,
           "total": 7,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 2
         },
         {
           "horse": "Akrivos",
@@ -9251,8 +9251,8 @@
           "profit": 5,
           "prof": 2.2,
           "total": 9,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 8
         },
         {
           "horse": "Q T Pie",
@@ -9280,8 +9280,8 @@
           "profit": 0,
           "prof": -2.0,
           "total": 3,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 4
         },
         {
           "horse": "Aerial Silk",
@@ -9309,8 +9309,8 @@
           "profit": 5,
           "prof": 1.0,
           "total": 8,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 6
         }
       ]
     },
@@ -9351,8 +9351,8 @@
           "profit": 5,
           "prof": 12.0,
           "total": 35,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 7
         },
         {
           "horse": "Grand Traverse",
@@ -9380,8 +9380,8 @@
           "profit": 5,
           "prof": 4.5,
           "total": 21,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 5
         },
         {
           "horse": "Beale Street",
@@ -9409,8 +9409,8 @@
           "profit": 0,
           "prof": -8.0,
           "total": 19,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 3
         },
         {
           "horse": "Yes I'm Mali",
@@ -9438,8 +9438,8 @@
           "profit": 0,
           "prof": 0.0,
           "total": 13,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 4
         },
         {
           "horse": "Diligent Resdev",
@@ -9467,8 +9467,8 @@
           "profit": 0,
           "prof": -3.5,
           "total": 28,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 8
         },
         {
           "horse": "Hunky Dory",
@@ -9496,8 +9496,8 @@
           "profit": 0,
           "prof": 0.0,
           "total": 11,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 6
         },
         {
           "horse": "Wicket Keeper",
@@ -9525,8 +9525,8 @@
           "profit": 0,
           "prof": -11.0,
           "total": 8,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 9
         },
         {
           "horse": "Zain Primus",
@@ -9554,8 +9554,8 @@
           "profit": 0,
           "prof": -11.0,
           "total": 13,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 2
         },
         {
           "horse": "Saffron Dandy",
@@ -9583,8 +9583,8 @@
           "profit": 5,
           "prof": 6.2,
           "total": 18,
-          "res": null,
-          "pos": 0
+          "res": "WIN",
+          "pos": 1
         }
       ]
     },
