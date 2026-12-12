@@ -1,6 +1,6 @@
 {
   "date": "2026-12-12",
-  "generated": "2026-12-12T15:31:39+00:00",
+  "generated": "2026-12-12T16:01:58+00:00",
   "max": 55,
   "money": {
     "bank_start": -0.05,
@@ -82,8 +82,8 @@
         "total": 21,
         "race_time": "15:35",
         "race_meeting": "Cheltenham",
-        "res": "PENDING",
-        "pos": 0,
+        "res": "LOSE",
+        "pos": 4,
         "stake": 0.0,
         "returned": 0.0
       },
@@ -7130,8 +7130,8 @@
           "profit": 0,
           "prof": -1.2,
           "total": 14,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 8
         },
         {
           "horse": "Nibras Rainbow",
@@ -7159,8 +7159,8 @@
           "profit": 0,
           "prof": -4.0,
           "total": 7,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 3
         },
         {
           "horse": "Oxford Circus",
@@ -7188,8 +7188,8 @@
           "profit": 0,
           "prof": -2.8,
           "total": 22,
-          "res": null,
-          "pos": 0
+          "res": "WIN",
+          "pos": 1
         },
         {
           "horse": "Coilltedudeisback",
@@ -7217,8 +7217,8 @@
           "profit": 5,
           "prof": 7.0,
           "total": 31,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 5
         },
         {
           "horse": "Pulsar Star",
@@ -7246,8 +7246,8 @@
           "profit": 0,
           "prof": -2.0,
           "total": 9,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 2
         },
         {
           "horse": "Squiffy",
@@ -7275,8 +7275,8 @@
           "profit": 0,
           "prof": -4.0,
           "total": 12,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 7
         },
         {
           "horse": "Naples",
@@ -7304,8 +7304,8 @@
           "profit": 0,
           "prof": -4.0,
           "total": 1,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 4
         },
         {
           "horse": "All About George",
@@ -7333,8 +7333,8 @@
           "profit": 0,
           "prof": -3.0,
           "total": 2,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 6
         }
       ]
     },
@@ -7375,8 +7375,8 @@
           "profit": 0,
           "prof": -30.7,
           "total": 20,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 6
         },
         {
           "horse": "Charisma Cat",
@@ -7404,8 +7404,8 @@
           "profit": 0,
           "prof": -13.0,
           "total": 17,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 2
         },
         {
           "horse": "Rialannah",
@@ -7433,8 +7433,8 @@
           "profit": 5,
           "prof": 6.0,
           "total": 21,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 3
         },
         {
           "horse": "Highland Crystal",
@@ -7462,8 +7462,8 @@
           "profit": 0,
           "prof": -35.0,
           "total": 21,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 4
         },
         {
           "horse": "Siog Geal",
@@ -7491,8 +7491,8 @@
           "profit": 0,
           "prof": -18.0,
           "total": 15,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 5
         },
         {
           "horse": "Analiese",
@@ -7520,8 +7520,8 @@
           "profit": 0,
           "prof": -6.0,
           "total": 13,
-          "res": null,
-          "pos": 0
+          "res": "WIN",
+          "pos": 1
         },
         {
           "horse": "Queenie St Clair",
@@ -7549,8 +7549,8 @@
           "profit": 0,
           "prof": -5.0,
           "total": 3,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 8
         },
         {
           "horse": "Hornica",
@@ -7578,8 +7578,8 @@
           "profit": 0,
           "prof": -7.0,
           "total": 16,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 9
         },
         {
           "horse": "Railway Bell",
@@ -7607,8 +7607,8 @@
           "profit": 0,
           "prof": -18.0,
           "total": 6,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 7
         },
         {
           "horse": "Manganese",
@@ -7636,8 +7636,8 @@
           "profit": 0,
           "prof": -12.0,
           "total": 2,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 10
         },
         {
           "horse": "Springs A Girl",
@@ -7665,8 +7665,8 @@
           "profit": 0,
           "prof": -7.0,
           "total": 3,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 11
         }
       ]
     },
