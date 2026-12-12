@@ -1,6 +1,6 @@
 {
   "date": "2026-12-12",
-  "generated": "2026-12-12T19:31:39+00:00",
+  "generated": "2026-12-12T20:01:36+00:00",
   "max": 55,
   "money": {
     "bank_start": -0.05,
@@ -44,24 +44,24 @@
         "returned": 0.0
       },
       {
-        "horse": "Juke Box Rock",
-        "odds": "5/1",
+        "horse": "Where Are You Now",
+        "odds": "4/1",
         "total": 19,
         "race_time": "14:10",
         "race_meeting": "Fairyhouse",
-        "res": "LOSE",
-        "pos": 0,
+        "res": "PLACE",
+        "pos": 3,
         "stake": 0.0,
         "returned": 0.0
       },
       {
-        "horse": "Ballinaboola Gold",
-        "odds": "10/3",
-        "total": 19,
+        "horse": "Johnny Cakes",
+        "odds": "9/2",
+        "total": 24,
         "race_time": "14:47",
         "race_meeting": "Fairyhouse",
-        "res": "NR",
-        "pos": null,
+        "res": "WIN",
+        "pos": 1,
         "stake": 0.0,
         "returned": 0.0
       },
@@ -99,13 +99,13 @@
         "returned": 0.0
       },
       {
-        "horse": "Al Lazzaz",
-        "odds": "6/1",
+        "horse": "Ordnance",
+        "odds": "9/2",
         "total": 25,
         "race_time": "16:45",
         "race_meeting": "Newcastle",
-        "res": "LOSE",
-        "pos": 4,
+        "res": "WIN",
+        "pos": 1,
         "stake": 0.0,
         "returned": 0.0
       },
