@@ -1,6 +1,6 @@
 {
   "date": "2026-12-12",
-  "generated": "2026-12-12T19:01:56+00:00",
+  "generated": "2026-12-12T19:31:39+00:00",
   "max": 55,
   "money": {
     "bank_start": -0.05,
@@ -148,8 +148,8 @@
         "total": 29,
         "race_time": "19:15",
         "race_meeting": "Newcastle",
-        "res": "PENDING",
-        "pos": 0,
+        "res": "LOSE",
+        "pos": 4,
         "stake": 0.0,
         "returned": 0.0
       }
@@ -9625,8 +9625,8 @@
           "profit": 5,
           "prof": 14.2,
           "total": 29,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 4
         },
         {
           "horse": "Enola Grey",
@@ -9654,8 +9654,8 @@
           "profit": 0,
           "prof": -1.8,
           "total": 25,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 2
         },
         {
           "horse": "Asian Journey",
@@ -9683,8 +9683,8 @@
           "profit": 0,
           "prof": -2.5,
           "total": 27,
-          "res": null,
-          "pos": 0
+          "res": "WIN",
+          "pos": 1
         },
         {
           "horse": "Signcastle City",
@@ -9712,8 +9712,8 @@
           "profit": 5,
           "prof": 6.2,
           "total": 22,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 3
         },
         {
           "horse": "Supreme Dancer",
@@ -9741,8 +9741,8 @@
           "profit": 0,
           "prof": -9.0,
           "total": 14,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 9
         },
         {
           "horse": "Be Frank",
@@ -9770,8 +9770,8 @@
           "profit": 5,
           "prof": 2.2,
           "total": 19,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 6
         },
         {
           "horse": "Ardaddy",
@@ -9799,8 +9799,8 @@
           "profit": 5,
           "prof": 12.0,
           "total": 14,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 5
         },
         {
           "horse": "Sanafi Zabeel",
@@ -9828,8 +9828,8 @@
           "profit": 0,
           "prof": -12.0,
           "total": 9,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 8
         },
         {
           "horse": "Archangel Josepi",
@@ -9857,8 +9857,8 @@
           "profit": 0,
           "prof": -7.0,
           "total": 5,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 7
         }
       ]
     }
