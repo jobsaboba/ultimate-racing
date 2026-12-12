@@ -1,6 +1,6 @@
 {
   "date": "2026-12-12",
-  "generated": "2026-12-12T17:31:45+00:00",
+  "generated": "2026-12-12T18:01:38+00:00",
   "max": 55,
   "money": {
     "bank_start": -0.05,
@@ -8500,8 +8500,8 @@
           "profit": 5,
           "prof": 12.0,
           "total": 38,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 3
         },
         {
           "horse": "Bomb Squad",
@@ -8529,8 +8529,8 @@
           "profit": 0,
           "prof": -8.0,
           "total": 16,
-          "res": null,
-          "pos": 0
+          "res": "WIN",
+          "pos": 1
         },
         {
           "horse": "Beauzon",
@@ -8558,8 +8558,8 @@
           "profit": 5,
           "prof": 2.2,
           "total": 10,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 8
         },
         {
           "horse": "Tactical Plan",
@@ -8587,8 +8587,8 @@
           "profit": 0,
           "prof": -1.2,
           "total": 18,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 4
         },
         {
           "horse": "Bad Habits",
@@ -8616,8 +8616,8 @@
           "profit": 0,
           "prof": -12.0,
           "total": 18,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 2
         },
         {
           "horse": "Kit Gabriel",
@@ -8645,8 +8645,8 @@
           "profit": 0,
           "prof": -4.0,
           "total": 12,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 10
         },
         {
           "horse": "Edmond Halley",
@@ -8674,8 +8674,8 @@
           "profit": 5,
           "prof": 17.0,
           "total": 16,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 9
         },
         {
           "horse": "Lady Delila",
@@ -8703,8 +8703,8 @@
           "profit": 5,
           "prof": 14.2,
           "total": 26,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 6
         },
         {
           "horse": "Cooramook",
@@ -8732,8 +8732,8 @@
           "profit": 5,
           "prof": 11.0,
           "total": 25,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 7
         },
         {
           "horse": "Wish This",
@@ -8761,8 +8761,8 @@
           "profit": 0,
           "prof": -8.0,
           "total": 10,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 5
         }
       ]
     },
