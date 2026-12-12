@@ -1,6 +1,6 @@
 {
   "date": "2026-12-12",
-  "generated": "2026-12-12T16:31:49+00:00",
+  "generated": "2026-12-12T17:01:41+00:00",
   "max": 55,
   "money": {
     "bank_start": -0.05,
@@ -104,8 +104,8 @@
         "total": 25,
         "race_time": "16:45",
         "race_meeting": "Newcastle",
-        "res": "PENDING",
-        "pos": 0,
+        "res": "LOSE",
+        "pos": 4,
         "stake": 0.0,
         "returned": 0.0
       },
@@ -7952,8 +7952,8 @@
           "profit": 0,
           "prof": -6.1,
           "total": 12,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 3
         },
         {
           "horse": "Ordnance",
@@ -7981,8 +7981,8 @@
           "profit": 0,
           "prof": -4.6,
           "total": 25,
-          "res": null,
-          "pos": 0
+          "res": "WIN",
+          "pos": 1
         },
         {
           "horse": "Harewood",
@@ -8010,8 +8010,8 @@
           "profit": 5,
           "prof": 17.0,
           "total": 8,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 7
         },
         {
           "horse": "Al Lazzaz",
@@ -8039,8 +8039,8 @@
           "profit": 5,
           "prof": 6.2,
           "total": 25,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 4
         },
         {
           "horse": "Diablesa",
@@ -8068,8 +8068,8 @@
           "profit": 5,
           "prof": 20.0,
           "total": 15,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 2
         },
         {
           "horse": "Helvellyn",
@@ -8097,8 +8097,8 @@
           "profit": 5,
           "prof": 20.0,
           "total": 12,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 8
         },
         {
           "horse": "Sede Vacante",
@@ -8126,8 +8126,8 @@
           "profit": 0,
           "prof": -2.6,
           "total": 5,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 5
         },
         {
           "horse": "Baysline",
@@ -8155,8 +8155,8 @@
           "profit": 0,
           "prof": -5.5,
           "total": 7,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 6
         }
       ]
     },
