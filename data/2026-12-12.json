@@ -1,6 +1,6 @@
 {
   "date": "2026-12-12",
-  "generated": "2026-12-12T18:01:38+00:00",
+  "generated": "2026-12-12T18:32:11+00:00",
   "max": 55,
   "money": {
     "bank_start": -0.05,
@@ -126,8 +126,8 @@
         "total": 26,
         "race_time": "18:15",
         "race_meeting": "Newcastle",
-        "res": "PENDING",
-        "pos": 0,
+        "res": "LOSE",
+        "pos": 7,
         "stake": 0.0,
         "returned": 0.0
       },
@@ -8803,8 +8803,8 @@
           "profit": 5,
           "prof": 6.2,
           "total": 26,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 7
         },
         {
           "horse": "Sugar Baby",
@@ -8832,8 +8832,8 @@
           "profit": 0,
           "prof": -2.0,
           "total": 13,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 2
         },
         {
           "horse": "Hover On The Wind",
@@ -8861,8 +8861,8 @@
           "profit": 0,
           "prof": -3.0,
           "total": 12,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 6
         },
         {
           "horse": "Justmyluck",
@@ -8890,8 +8890,8 @@
           "profit": 0,
           "prof": 0.0,
           "total": 24,
-          "res": null,
-          "pos": 0
+          "res": "WIN",
+          "pos": 1
         },
         {
           "horse": "Go Victor",
@@ -8919,8 +8919,8 @@
           "profit": 0,
           "prof": -5.0,
           "total": 16,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 3
         },
         {
           "horse": "Wen Moon",
@@ -8948,8 +8948,8 @@
           "profit": 0,
           "prof": 0.0,
           "total": 10,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 5
         },
         {
           "horse": "Lion's House",
@@ -8977,8 +8977,8 @@
           "profit": 0,
           "prof": 0.0,
           "total": 20,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 4
         },
         {
           "horse": "Bonnie's Boy",
@@ -9006,8 +9006,8 @@
           "profit": 0,
           "prof": -9.0,
           "total": 17,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 8
         },
         {
           "horse": "Slot",
@@ -9035,8 +9035,8 @@
           "profit": 0,
           "prof": -11.0,
           "total": 7,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 9
         }
       ]
     },
