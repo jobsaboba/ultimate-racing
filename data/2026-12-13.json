@@ -1,6 +1,6 @@
 {
   "date": "2026-12-13",
-  "generated": "2026-12-13T14:31:03+00:00",
+  "generated": "2026-12-13T15:01:06+00:00",
   "max": 55,
   "money": {
     "bank_start": -0.05,
@@ -93,8 +93,8 @@
         "total": 28,
         "race_time": "14:43",
         "race_meeting": "Carlisle",
-        "res": "PENDING",
-        "pos": 0,
+        "res": "LOSE",
+        "pos": 5,
         "stake": 0.0,
         "returned": 0.0
       },
@@ -104,7 +104,7 @@
         "total": 25,
         "race_time": "14:52",
         "race_meeting": "Navan",
-        "res": "PENDING",
+        "res": "LOSE",
         "pos": 0,
         "stake": 0.0,
         "returned": 0.0
@@ -5018,8 +5018,8 @@
           "profit": 0,
           "prof": -6.0,
           "total": 23,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 4
         },
         {
           "horse": "No Regrets",
@@ -5047,8 +5047,8 @@
           "profit": 0,
           "prof": -4.0,
           "total": 18,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 7
         },
         {
           "horse": "Super Citizen",
@@ -5076,8 +5076,8 @@
           "profit": 5,
           "prof": 4.0,
           "total": 28,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 5
         },
         {
           "horse": "Wasdell Dundalk",
@@ -5105,7 +5105,7 @@
           "profit": 0,
           "prof": -4.0,
           "total": 8,
-          "res": null,
+          "res": "LOSE",
           "pos": 0
         },
         {
@@ -5134,8 +5134,8 @@
           "profit": 0,
           "prof": -3.0,
           "total": 11,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 8
         },
         {
           "horse": "Jet Light",
@@ -5163,8 +5163,8 @@
           "profit": 5,
           "prof": 18.0,
           "total": 8,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 3
         },
         {
           "horse": "Cave Hill",
@@ -5192,8 +5192,8 @@
           "profit": 0,
           "prof": -2.0,
           "total": 10,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 2
         },
         {
           "horse": "I See The Sea",
@@ -5221,7 +5221,7 @@
           "profit": 0,
           "prof": 0.0,
           "total": 10,
-          "res": null,
+          "res": "LOSE",
           "pos": 0
         },
         {
@@ -5250,8 +5250,8 @@
           "profit": 5,
           "prof": 13.0,
           "total": 15,
-          "res": null,
-          "pos": 0
+          "res": "WIN",
+          "pos": 1
         },
         {
           "horse": "Redeeming Love",
@@ -5279,8 +5279,8 @@
           "profit": 0,
           "prof": -11.0,
           "total": 4,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 6
         },
         {
           "horse": "Malayalam",
@@ -5308,8 +5308,8 @@
           "profit": 5,
           "prof": 25.5,
           "total": 8,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 9
         }
       ]
     },
@@ -5350,7 +5350,7 @@
           "profit": 0,
           "prof": -15.0,
           "total": 25,
-          "res": null,
+          "res": "LOSE",
           "pos": 0
         },
         {
@@ -5379,7 +5379,7 @@
           "profit": 0,
           "prof": -8.0,
           "total": 12,
-          "res": null,
+          "res": "LOSE",
           "pos": 0
         },
         {
@@ -5408,7 +5408,7 @@
           "profit": 0,
           "prof": 0.0,
           "total": 3,
-          "res": null,
+          "res": "LOSE",
           "pos": 0
         },
         {
@@ -5437,7 +5437,7 @@
           "profit": 0,
           "prof": -7.0,
           "total": 20,
-          "res": null,
+          "res": "LOSE",
           "pos": 0
         },
         {
@@ -5466,7 +5466,7 @@
           "profit": 0,
           "prof": -1.0,
           "total": 13,
-          "res": null,
+          "res": "LOSE",
           "pos": 0
         },
         {
@@ -5495,7 +5495,7 @@
           "profit": 0,
           "prof": -15.0,
           "total": 14,
-          "res": null,
+          "res": "LOSE",
           "pos": 0
         },
         {
@@ -5524,7 +5524,7 @@
           "profit": 0,
           "prof": -7.0,
           "total": 9,
-          "res": null,
+          "res": "LOSE",
           "pos": 0
         },
         {
@@ -5553,7 +5553,7 @@
           "profit": 0,
           "prof": -3.0,
           "total": 14,
-          "res": null,
+          "res": "LOSE",
           "pos": 0
         },
         {
@@ -5582,7 +5582,7 @@
           "profit": 5,
           "prof": 6.5,
           "total": 14,
-          "res": null,
+          "res": "LOSE",
           "pos": 0
         },
         {
@@ -5611,7 +5611,7 @@
           "profit": 5,
           "prof": 8.0,
           "total": 8,
-          "res": null,
+          "res": "LOSE",
           "pos": 0
         },
         {
@@ -5640,7 +5640,7 @@
           "profit": 0,
           "prof": -30.4,
           "total": 9,
-          "res": null,
+          "res": "LOSE",
           "pos": 0
         },
         {
@@ -5669,7 +5669,7 @@
           "profit": 0,
           "prof": -3.0,
           "total": 7,
-          "res": null,
+          "res": "LOSE",
           "pos": 0
         },
         {
@@ -5698,7 +5698,7 @@
           "profit": 0,
           "prof": -1.0,
           "total": 5,
-          "res": null,
+          "res": "LOSE",
           "pos": 0
         }
       ]
