@@ -1,6 +1,6 @@
 {
   "date": "2026-12-14",
-  "generated": "2026-12-14T13:31:22+00:00",
+  "generated": "2026-12-14T14:01:21+00:00",
   "max": 55,
   "money": {
     "bank_start": -0.05,
@@ -8,7 +8,7 @@
     "staked": 0.0,
     "returned": 0.0,
     "bank_after": -0.05,
-    "skipped": 9,
+    "skipped": 8,
     "bets": [
       {
         "horse": "Marnier",
@@ -27,8 +27,8 @@
         "total": 27,
         "race_time": "13:42",
         "race_meeting": "Lingfield",
-        "res": "PENDING",
-        "pos": 0,
+        "res": "WIN",
+        "pos": 1,
         "stake": 0.0,
         "returned": 0.0
       },
@@ -71,8 +71,8 @@
         "total": 30,
         "race_time": "14:50",
         "race_meeting": "Naas",
-        "res": "PENDING",
-        "pos": 0,
+        "res": "NR",
+        "pos": null,
         "stake": 0.0,
         "returned": 0.0
       },
@@ -2686,251 +2686,6 @@
       ]
     },
     {
-      "time": "13:30",
-      "meeting": "Plumpton",
-      "name": "Kalm Club Christmas Maiden Hurdle (GBB Race)",
-      "class": "4",
-      "distance": "2m 4f 116y",
-      "going": "Good-good to soft in places",
-      "n": 8,
-      "top_horse": "Meetmebythelake",
-      "top_total": 30,
-      "runners": [
-        {
-          "horse": "Treasure Born",
-          "cloth": 1,
-          "odds": "6/1",
-          "tf": 4,
-          "rp": 0,
-          "rpr": null,
-          "fav_rank": 3,
-          "fav": 5,
-          "cd": 0,
-          "cd_kind": "",
-          "jk": 3,
-          "jkw": [
-            1,
-            5
-          ],
-          "tr": 3,
-          "trw": [
-            1,
-            3
-          ],
-          "tct": 5,
-          "tcj": 0,
-          "profit": 5,
-          "prof": 8.6,
-          "total": 25,
-          "res": null,
-          "pos": 0
-        },
-        {
-          "horse": "Meetmebythelake",
-          "cloth": 2,
-          "odds": "6/5",
-          "tf": 5,
-          "rp": 0,
-          "rpr": null,
-          "fav_rank": 1,
-          "fav": 10,
-          "cd": 0,
-          "cd_kind": "",
-          "jk": 5,
-          "jkw": [
-            5,
-            8
-          ],
-          "tr": 5,
-          "trw": [
-            6,
-            9
-          ],
-          "tct": 0,
-          "tcj": 5,
-          "profit": 0,
-          "prof": -34.5,
-          "total": 30,
-          "res": null,
-          "pos": 0
-        },
-        {
-          "horse": "Fine Tuning",
-          "cloth": 3,
-          "odds": "7/4",
-          "tf": 4,
-          "rp": 5,
-          "rpr": 119,
-          "fav_rank": 2,
-          "fav": 7,
-          "cd": 0,
-          "cd_kind": "",
-          "jk": 0,
-          "jkw": [
-            0,
-            0
-          ],
-          "tr": 3,
-          "trw": [
-            1,
-            3
-          ],
-          "tct": 4,
-          "tcj": 0,
-          "profit": 0,
-          "prof": -2.7,
-          "total": 23,
-          "res": null,
-          "pos": 0
-        },
-        {
-          "horse": "Thats Where Its At",
-          "cloth": 4,
-          "odds": "16/1",
-          "tf": 3,
-          "rp": 0,
-          "rpr": null,
-          "fav_rank": 5,
-          "fav": 0,
-          "cd": 0,
-          "cd_kind": "",
-          "jk": 0,
-          "jkw": [
-            2,
-            2
-          ],
-          "tr": 0,
-          "trw": [
-            1,
-            1
-          ],
-          "tct": 0,
-          "tcj": 0,
-          "profit": 5,
-          "prof": 1.0,
-          "total": 8,
-          "res": null,
-          "pos": 0
-        },
-        {
-          "horse": "Alfred Spero",
-          "cloth": 5,
-          "odds": "50/1",
-          "tf": 1,
-          "rp": 4,
-          "rpr": 94,
-          "fav_rank": null,
-          "fav": 0,
-          "cd": 0,
-          "cd_kind": "",
-          "jk": 0,
-          "jkw": [
-            1,
-            2
-          ],
-          "tr": 0,
-          "trw": [
-            0,
-            0
-          ],
-          "tct": 0,
-          "tcj": 4,
-          "profit": 0,
-          "prof": -1.0,
-          "total": 9,
-          "res": null,
-          "pos": 0
-        },
-        {
-          "horse": "War Officer",
-          "cloth": 6,
-          "odds": "14/1",
-          "tf": 3,
-          "rp": 0,
-          "rpr": null,
-          "fav_rank": 4,
-          "fav": 3,
-          "cd": 0,
-          "cd_kind": "",
-          "jk": 0,
-          "jkw": [
-            0,
-            1
-          ],
-          "tr": 0,
-          "trw": [
-            0,
-            0
-          ],
-          "tct": 0,
-          "tcj": 0,
-          "profit": 0,
-          "prof": -6.0,
-          "total": 6,
-          "res": null,
-          "pos": 0
-        },
-        {
-          "horse": "Dance Again",
-          "cloth": 7,
-          "odds": "66/1",
-          "tf": 2,
-          "rp": 0,
-          "rpr": null,
-          "fav_rank": null,
-          "fav": 0,
-          "cd": 0,
-          "cd_kind": "",
-          "jk": 3,
-          "jkw": [
-            1,
-            3
-          ],
-          "tr": 0,
-          "trw": [
-            0,
-            0
-          ],
-          "tct": 0,
-          "tcj": 0,
-          "profit": 0,
-          "prof": -4.0,
-          "total": 5,
-          "res": null,
-          "pos": 0
-        },
-        {
-          "horse": "Back In Fashion",
-          "cloth": 8,
-          "odds": "20/1",
-          "tf": 2,
-          "rp": 0,
-          "rpr": null,
-          "fav_rank": null,
-          "fav": 0,
-          "cd": 0,
-          "cd_kind": "",
-          "jk": 0,
-          "jkw": [
-            0,
-            0
-          ],
-          "tr": 0,
-          "trw": [
-            0,
-            0
-          ],
-          "tct": 0,
-          "tcj": 0,
-          "profit": 0,
-          "prof": -2.0,
-          "total": 2,
-          "res": null,
-          "pos": 0
-        }
-      ]
-    },
-    {
       "time": "13:42",
       "meeting": "Lingfield",
       "name": "Midnite: Built For 2026 Not 2006 Handicap",
@@ -2967,8 +2722,8 @@
           "profit": 0,
           "prof": -12.0,
           "total": 15,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 8
         },
         {
           "horse": "Poke The Bear",
@@ -2996,8 +2751,8 @@
           "profit": 5,
           "prof": 10.0,
           "total": 22,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 9
         },
         {
           "horse": "Thundering Breeze",
@@ -3025,8 +2780,8 @@
           "profit": 5,
           "prof": 16.5,
           "total": 27,
-          "res": null,
-          "pos": 0
+          "res": "WIN",
+          "pos": 1
         },
         {
           "horse": "Blue Samuna",
@@ -3054,8 +2809,8 @@
           "profit": 0,
           "prof": -3.7,
           "total": 24,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 2
         },
         {
           "horse": "Shielas Well",
@@ -3083,8 +2838,8 @@
           "profit": 0,
           "prof": -0.8,
           "total": 9,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 2
         },
         {
           "horse": "Muy Muy Loco",
@@ -3112,8 +2867,8 @@
           "profit": 0,
           "prof": -7.0,
           "total": 12,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 11
         },
         {
           "horse": "Celtic Spirit",
@@ -3141,8 +2896,8 @@
           "profit": 0,
           "prof": -1.0,
           "total": 5,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 4
         },
         {
           "horse": "Coilltedudeisback",
@@ -3170,8 +2925,8 @@
           "profit": 5,
           "prof": 13.0,
           "total": 13,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 12
         },
         {
           "horse": "Bennyworth",
@@ -3199,8 +2954,8 @@
           "profit": 5,
           "prof": 9.0,
           "total": 14,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 13
         },
         {
           "horse": "Infantry Officer",
@@ -3228,8 +2983,8 @@
           "profit": 0,
           "prof": -29.0,
           "total": 5,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 7
         },
         {
           "horse": "Herstmonceux",
@@ -3257,8 +3012,8 @@
           "profit": 5,
           "prof": 7.0,
           "total": 9,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 5
         },
         {
           "horse": "Invigorated",
@@ -3286,8 +3041,8 @@
           "profit": 0,
           "prof": -2.0,
           "total": 1,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 14
         },
         {
           "horse": "Maith Mar Or",
@@ -3315,8 +3070,8 @@
           "profit": 0,
           "prof": -1.0,
           "total": 2,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 6
         },
         {
           "horse": "Gatlinburg",
@@ -3344,8 +3099,8 @@
           "profit": 0,
           "prof": -8.0,
           "total": 4,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 10
         }
       ]
     },
@@ -3386,7 +3141,7 @@
           "profit": 0,
           "prof": -2.0,
           "total": 17,
-          "res": null,
+          "res": "LOSE",
           "pos": 0
         },
         {
@@ -3415,8 +3170,8 @@
           "profit": 0,
           "prof": -19.2,
           "total": 23,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 2
         },
         {
           "horse": "Marble Hill",
@@ -3444,7 +3199,7 @@
           "profit": 0,
           "prof": -37.4,
           "total": 10,
-          "res": null,
+          "res": "LOSE",
           "pos": 0
         },
         {
@@ -3473,7 +3228,7 @@
           "profit": 0,
           "prof": -8.5,
           "total": 7,
-          "res": null,
+          "res": "LOSE",
           "pos": 0
         },
         {
@@ -3502,8 +3257,8 @@
           "profit": 0,
           "prof": -5.0,
           "total": 10,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 4
         },
         {
           "horse": "Mon Sheriffe",
@@ -3531,7 +3286,7 @@
           "profit": 0,
           "prof": 0.0,
           "total": 2,
-          "res": null,
+          "res": "LOSE",
           "pos": 0
         },
         {
@@ -3560,8 +3315,8 @@
           "profit": 5,
           "prof": 9.0,
           "total": 7,
-          "res": null,
-          "pos": 0
+          "res": "WIN",
+          "pos": 1
         },
         {
           "horse": "Back In Favour",
@@ -3589,7 +3344,7 @@
           "profit": 0,
           "prof": -2.0,
           "total": 2,
-          "res": null,
+          "res": "LOSE",
           "pos": 0
         },
         {
@@ -3618,7 +3373,7 @@
           "profit": 0,
           "prof": -15.0,
           "total": 3,
-          "res": null,
+          "res": "LOSE",
           "pos": 0
         },
         {
@@ -3647,7 +3402,7 @@
           "profit": 0,
           "prof": -3.0,
           "total": 2,
-          "res": null,
+          "res": "LOSE",
           "pos": 0
         },
         {
@@ -3676,8 +3431,8 @@
           "profit": 0,
           "prof": -1.0,
           "total": 8,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 3
         }
       ]
     },
@@ -5219,39 +4974,10 @@
       "class": "",
       "distance": "2m",
       "going": "Yielding-good to yielding in places on hurdle course",
-      "n": 20,
-      "top_horse": "Kirsca De Thaix",
-      "top_total": 30,
+      "n": 19,
+      "top_horse": "Royale Walk",
+      "top_total": 24,
       "runners": [
-        {
-          "horse": "Kirsca De Thaix",
-          "cloth": 1,
-          "odds": "5/1",
-          "tf": 4,
-          "rp": 0,
-          "rpr": null,
-          "fav_rank": 4,
-          "fav": 3,
-          "cd": 5,
-          "cd_kind": "dist",
-          "jk": 0,
-          "jkw": [
-            1,
-            2
-          ],
-          "tr": 3,
-          "trw": [
-            1,
-            6
-          ],
-          "tct": 5,
-          "tcj": 5,
-          "profit": 5,
-          "prof": 3.9,
-          "total": 30,
-          "res": null,
-          "pos": 0
-        },
         {
           "horse": "Latosca Du Houx",
           "cloth": 2,
