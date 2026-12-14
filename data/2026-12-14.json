@@ -1,6 +1,6 @@
 {
   "date": "2026-12-14",
-  "generated": "2026-12-14T17:31:25+00:00",
+  "generated": "2026-12-14T18:01:25+00:00",
   "max": 55,
   "money": {
     "bank_start": -0.05,
@@ -126,8 +126,8 @@
         "total": 22,
         "race_time": "17:30",
         "race_meeting": "Wolverhampton",
-        "res": "PENDING",
-        "pos": 0,
+        "res": "PLACE",
+        "pos": 3,
         "stake": 0.0,
         "returned": 0.0
       },
@@ -6867,8 +6867,8 @@
           "profit": 0,
           "prof": -0.5,
           "total": 15,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 4
         },
         {
           "horse": "Grinanbearit",
@@ -6896,8 +6896,8 @@
           "profit": 0,
           "prof": -5.0,
           "total": 20,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 2
         },
         {
           "horse": "Puzzle Head",
@@ -6925,8 +6925,8 @@
           "profit": 0,
           "prof": -3.7,
           "total": 12,
-          "res": null,
-          "pos": 0
+          "res": "WIN",
+          "pos": 1
         },
         {
           "horse": "Rock Show",
@@ -6954,8 +6954,8 @@
           "profit": 0,
           "prof": -1.5,
           "total": 4,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 5
         },
         {
           "horse": "Star Run",
@@ -6983,8 +6983,8 @@
           "profit": 5,
           "prof": 0.9,
           "total": 22,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 3
         },
         {
           "horse": "Big Richard",
@@ -7012,8 +7012,8 @@
           "profit": 5,
           "prof": 13.5,
           "total": 7,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 7
         },
         {
           "horse": "Tizeye",
@@ -7041,8 +7041,8 @@
           "profit": 0,
           "prof": -10.0,
           "total": 2,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 8
         },
         {
           "horse": "Prince Billy",
@@ -7070,8 +7070,8 @@
           "profit": 0,
           "prof": -6.0,
           "total": 3,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 6
         }
       ]
     },
