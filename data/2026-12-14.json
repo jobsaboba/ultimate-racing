@@ -1,6 +1,6 @@
 {
   "date": "2026-12-14",
-  "generated": "2026-12-14T18:31:18+00:00",
+  "generated": "2026-12-14T19:01:27+00:00",
   "max": 55,
   "money": {
     "bank_start": -0.05,
@@ -148,8 +148,8 @@
         "total": 29,
         "race_time": "18:30",
         "race_meeting": "Wolverhampton",
-        "res": "PENDING",
-        "pos": 0,
+        "res": "PLACE",
+        "pos": 2,
         "stake": 0.0,
         "returned": 0.0
       },
@@ -7386,8 +7386,8 @@
           "profit": 5,
           "prof": 2.0,
           "total": 29,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 3
         },
         {
           "horse": "Landlordtothestars",
@@ -7415,8 +7415,8 @@
           "profit": 0,
           "prof": -5.0,
           "total": 21,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 4
         },
         {
           "horse": "Freddie's Star",
@@ -7444,8 +7444,8 @@
           "profit": 0,
           "prof": -5.2,
           "total": 27,
-          "res": null,
-          "pos": 0
+          "res": "WIN",
+          "pos": 1
         },
         {
           "horse": "King Of Chaos",
@@ -7473,8 +7473,8 @@
           "profit": 5,
           "prof": 20.3,
           "total": 24,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 8
         },
         {
           "horse": "Azure Zain",
@@ -7502,8 +7502,8 @@
           "profit": 0,
           "prof": -4.2,
           "total": 29,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 2
         },
         {
           "horse": "Addarella",
@@ -7531,8 +7531,8 @@
           "profit": 5,
           "prof": 43.5,
           "total": 27,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 7
         },
         {
           "horse": "Bear Rock",
@@ -7560,8 +7560,8 @@
           "profit": 0,
           "prof": -1.0,
           "total": 10,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 6
         },
         {
           "horse": "Here I Bow",
@@ -7589,8 +7589,8 @@
           "profit": 0,
           "prof": -5.5,
           "total": 1,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 5
         }
       ]
     },
