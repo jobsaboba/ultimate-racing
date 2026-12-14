@@ -1,6 +1,6 @@
 {
   "date": "2026-12-14",
-  "generated": "2026-12-14T18:01:25+00:00",
+  "generated": "2026-12-14T18:31:18+00:00",
   "max": 55,
   "money": {
     "bank_start": -0.05,
@@ -137,8 +137,8 @@
         "total": 20,
         "race_time": "18:00",
         "race_meeting": "Wolverhampton",
-        "res": "PENDING",
-        "pos": 0,
+        "res": "PLACE",
+        "pos": 2,
         "stake": 0.0,
         "returned": 0.0
       },
@@ -7112,8 +7112,8 @@
           "profit": 5,
           "prof": 5.8,
           "total": 14,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 7
         },
         {
           "horse": "Butterfly Beach",
@@ -7141,8 +7141,8 @@
           "profit": 5,
           "prof": 21.2,
           "total": 20,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 2
         },
         {
           "horse": "Gombey Rhythm",
@@ -7170,8 +7170,8 @@
           "profit": 0,
           "prof": -2.0,
           "total": 14,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 5
         },
         {
           "horse": "Astronette",
@@ -7199,8 +7199,8 @@
           "profit": 0,
           "prof": -3.0,
           "total": 20,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 6
         },
         {
           "horse": "Nando Tornado",
@@ -7228,8 +7228,8 @@
           "profit": 0,
           "prof": -4.0,
           "total": 5,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 3
         },
         {
           "horse": "Two Steps Twice",
@@ -7257,8 +7257,8 @@
           "profit": 0,
           "prof": -2.0,
           "total": 3,
-          "res": null,
-          "pos": 0
+          "res": "WIN",
+          "pos": 1
         },
         {
           "horse": "Valor's Call",
@@ -7286,8 +7286,8 @@
           "profit": 0,
           "prof": -2.0,
           "total": 1,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 8
         },
         {
           "horse": "Sing Hallelujah",
@@ -7315,8 +7315,8 @@
           "profit": 0,
           "prof": -1.0,
           "total": 7,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 4
         },
         {
           "horse": "Spruces Due",
@@ -7344,8 +7344,8 @@
           "profit": 0,
           "prof": -1.0,
           "total": 1,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 9
         }
       ]
     },
