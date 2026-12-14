@@ -1,6 +1,6 @@
 {
   "date": "2026-12-14",
-  "generated": "2026-12-14T19:01:27+00:00",
+  "generated": "2026-12-14T19:31:21+00:00",
   "max": 55,
   "money": {
     "bank_start": -0.05,
@@ -159,8 +159,8 @@
         "total": 29,
         "race_time": "19:00",
         "race_meeting": "Wolverhampton",
-        "res": "PENDING",
-        "pos": 0,
+        "res": "LOSE",
+        "pos": 6,
         "stake": 0.0,
         "returned": 0.0
       }
@@ -7631,8 +7631,8 @@
           "profit": 0,
           "prof": -1.0,
           "total": 19,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 2
         },
         {
           "horse": "Let's Go Hugo",
@@ -7660,8 +7660,8 @@
           "profit": 0,
           "prof": -3.0,
           "total": 17,
-          "res": null,
-          "pos": 0
+          "res": "WIN",
+          "pos": 1
         },
         {
           "horse": "Far Too Fizzy",
@@ -7689,8 +7689,8 @@
           "profit": 5,
           "prof": 33.0,
           "total": 19,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 4
         },
         {
           "horse": "Kipp Kelly",
@@ -7718,8 +7718,8 @@
           "profit": 0,
           "prof": -1.0,
           "total": 29,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 6
         },
         {
           "horse": "Macanudo",
@@ -7747,8 +7747,8 @@
           "profit": 0,
           "prof": -0.8,
           "total": 23,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 3
         },
         {
           "horse": "Rye",
@@ -7776,8 +7776,8 @@
           "profit": 0,
           "prof": -29.0,
           "total": 14,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 5
         },
         {
           "horse": "Brave Empire",
@@ -7805,8 +7805,8 @@
           "profit": 5,
           "prof": 13.5,
           "total": 15,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 7
         },
         {
           "horse": "Powernap",
@@ -7834,8 +7834,8 @@
           "profit": 0,
           "prof": -2.0,
           "total": 16,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 8
         }
       ]
     },
