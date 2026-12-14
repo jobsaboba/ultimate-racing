@@ -1,6 +1,6 @@
 {
   "date": "2026-12-14",
-  "generated": "2026-12-14T19:31:21+00:00",
+  "generated": "2026-12-14T20:01:34+00:00",
   "max": 55,
   "money": {
     "bank_start": -0.05,
@@ -8,7 +8,7 @@
     "staked": 0.0,
     "returned": 0.0,
     "bank_after": -0.05,
-    "skipped": 8,
+    "skipped": 10,
     "bets": [
       {
         "horse": "Marnier",
@@ -29,17 +29,6 @@
         "race_meeting": "Lingfield",
         "res": "WIN",
         "pos": 1,
-        "stake": 0.0,
-        "returned": 0.0
-      },
-      {
-        "horse": "Alashos",
-        "odds": "9/2",
-        "total": 27,
-        "race_time": "14:12",
-        "race_meeting": "Lingfield",
-        "res": "LOSE",
-        "pos": 12,
         "stake": 0.0,
         "returned": 0.0
       },
@@ -66,13 +55,13 @@
         "returned": 0.0
       },
       {
-        "horse": "Kirsca De Thaix",
-        "odds": "5/1",
-        "total": 30,
+        "horse": "Royale Walk",
+        "odds": "7/2",
+        "total": 24,
         "race_time": "14:50",
         "race_meeting": "Naas",
-        "res": "NR",
-        "pos": null,
+        "res": "WIN",
+        "pos": 1,
         "stake": 0.0,
         "returned": 0.0
       },
@@ -88,9 +77,9 @@
         "returned": 0.0
       },
       {
-        "horse": "Gamigin",
-        "odds": "3/1",
-        "total": 18,
+        "horse": "Marelly",
+        "odds": "4/1",
+        "total": 20,
         "race_time": "15:20",
         "race_meeting": "Naas",
         "res": "LOSE",
@@ -128,17 +117,6 @@
         "race_meeting": "Wolverhampton",
         "res": "PLACE",
         "pos": 3,
-        "stake": 0.0,
-        "returned": 0.0
-      },
-      {
-        "horse": "Butterfly Beach",
-        "odds": "11/2",
-        "total": 20,
-        "race_time": "18:00",
-        "race_meeting": "Wolverhampton",
-        "res": "PLACE",
-        "pos": 2,
         "stake": 0.0,
         "returned": 0.0
       },
