@@ -1,6 +1,6 @@
 {
   "date": "2026-12-14",
-  "generated": "2026-12-14T15:01:18+00:00",
+  "generated": "2026-12-14T15:31:24+00:00",
   "max": 55,
   "money": {
     "bank_start": -0.05,
@@ -82,8 +82,8 @@
         "total": 31,
         "race_time": "15:12",
         "race_meeting": "Lingfield",
-        "res": "PENDING",
-        "pos": 0,
+        "res": "LOSE",
+        "pos": 5,
         "stake": 0.0,
         "returned": 0.0
       },
@@ -93,7 +93,7 @@
         "total": 18,
         "race_time": "15:20",
         "race_meeting": "Naas",
-        "res": "PENDING",
+        "res": "LOSE",
         "pos": 0,
         "stake": 0.0,
         "returned": 0.0
@@ -5568,8 +5568,8 @@
           "profit": 0,
           "prof": -4.0,
           "total": 22,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 8
         },
         {
           "horse": "Union Island",
@@ -5597,8 +5597,8 @@
           "profit": 5,
           "prof": 18.0,
           "total": 27,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 11
         },
         {
           "horse": "Dandy Khan",
@@ -5626,8 +5626,8 @@
           "profit": 5,
           "prof": 9.0,
           "total": 30,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 4
         },
         {
           "horse": "Lili Marleen",
@@ -5655,8 +5655,8 @@
           "profit": 0,
           "prof": -0.5,
           "total": 16,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 7
         },
         {
           "horse": "Way To Dubai",
@@ -5684,8 +5684,8 @@
           "profit": 5,
           "prof": 12.0,
           "total": 31,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 5
         },
         {
           "horse": "Berning Hot",
@@ -5713,8 +5713,8 @@
           "profit": 0,
           "prof": -8.0,
           "total": 6,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 3
         },
         {
           "horse": "Dalmally",
@@ -5742,8 +5742,8 @@
           "profit": 0,
           "prof": -2.0,
           "total": 10,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 10
         },
         {
           "horse": "Tilsworth Max",
@@ -5771,8 +5771,8 @@
           "profit": 0,
           "prof": -4.0,
           "total": 8,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 6
         },
         {
           "horse": "Upsomdowns",
@@ -5800,8 +5800,8 @@
           "profit": 0,
           "prof": -2.0,
           "total": 14,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 2
         },
         {
           "horse": "Ernie Mccrew",
@@ -5829,8 +5829,8 @@
           "profit": 0,
           "prof": -10.0,
           "total": 12,
-          "res": null,
-          "pos": 0
+          "res": "WIN",
+          "pos": 1
         },
         {
           "horse": "Rokuni",
@@ -5858,8 +5858,8 @@
           "profit": 0,
           "prof": -1.0,
           "total": 1,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 9
         }
       ]
     },
@@ -5900,7 +5900,7 @@
           "profit": 0,
           "prof": -6.0,
           "total": 18,
-          "res": null,
+          "res": "LOSE",
           "pos": 0
         },
         {
@@ -5929,7 +5929,7 @@
           "profit": 0,
           "prof": -2.0,
           "total": 8,
-          "res": null,
+          "res": "LOSE",
           "pos": 0
         },
         {
@@ -5958,7 +5958,7 @@
           "profit": 0,
           "prof": -2.0,
           "total": 17,
-          "res": null,
+          "res": "LOSE",
           "pos": 0
         },
         {
@@ -5987,7 +5987,7 @@
           "profit": 0,
           "prof": -2.5,
           "total": 20,
-          "res": null,
+          "res": "LOSE",
           "pos": 0
         },
         {
@@ -6016,8 +6016,8 @@
           "profit": 0,
           "prof": -2.5,
           "total": 10,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 4
         },
         {
           "horse": "Pavilion End",
@@ -6045,7 +6045,7 @@
           "profit": 0,
           "prof": -3.0,
           "total": 4,
-          "res": null,
+          "res": "LOSE",
           "pos": 0
         },
         {
@@ -6074,7 +6074,7 @@
           "profit": 0,
           "prof": -2.0,
           "total": 6,
-          "res": null,
+          "res": "LOSE",
           "pos": 0
         },
         {
@@ -6103,8 +6103,8 @@
           "profit": 0,
           "prof": -3.0,
           "total": 4,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 3
         },
         {
           "horse": "Better Times",
@@ -6132,8 +6132,8 @@
           "profit": 0,
           "prof": -3.0,
           "total": 7,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 2
         },
         {
           "horse": "Cry Before Dawn",
@@ -6161,7 +6161,7 @@
           "profit": 0,
           "prof": -6.0,
           "total": 7,
-          "res": null,
+          "res": "LOSE",
           "pos": 0
         },
         {
@@ -6190,8 +6190,8 @@
           "profit": 0,
           "prof": -2.0,
           "total": 3,
-          "res": null,
-          "pos": 0
+          "res": "WIN",
+          "pos": 1
         },
         {
           "horse": "Man Down",
@@ -6219,7 +6219,7 @@
           "profit": 0,
           "prof": 0.0,
           "total": 4,
-          "res": null,
+          "res": "LOSE",
           "pos": 0
         }
       ]
