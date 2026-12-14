@@ -1,6 +1,6 @@
 {
   "date": "2026-12-14",
-  "generated": "2026-12-14T20:01:34+00:00",
+  "generated": "2026-12-14T21:01:21+00:00",
   "max": 55,
   "money": {
     "bank_start": -0.05,
@@ -7854,8 +7854,8 @@
           "profit": 5,
           "prof": 10.0,
           "total": 28,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 4
         },
         {
           "horse": "Galahad Threepwood",
@@ -7883,8 +7883,8 @@
           "profit": 0,
           "prof": -10.0,
           "total": 12,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 2
         },
         {
           "horse": "Fleurman",
@@ -7912,8 +7912,8 @@
           "profit": 5,
           "prof": 9.2,
           "total": 23,
-          "res": null,
-          "pos": 0
+          "res": "WIN",
+          "pos": 1
         },
         {
           "horse": "Fram Castle",
@@ -7941,8 +7941,8 @@
           "profit": 0,
           "prof": -5.0,
           "total": 3,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 6
         },
         {
           "horse": "Free World",
@@ -7970,8 +7970,8 @@
           "profit": 0,
           "prof": -9.0,
           "total": 19,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 5
         },
         {
           "horse": "Sun Lord",
@@ -7999,8 +7999,8 @@
           "profit": 0,
           "prof": -12.0,
           "total": 1,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 3
         },
         {
           "horse": "Crackergee",
@@ -8028,8 +8028,8 @@
           "profit": 0,
           "prof": -3.7,
           "total": 15,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 7
         },
         {
           "horse": "Storm On Jura",
@@ -8057,8 +8057,8 @@
           "profit": 0,
           "prof": -15.0,
           "total": 10,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 8
         },
         {
           "horse": "Naval Command",
@@ -8086,8 +8086,8 @@
           "profit": 5,
           "prof": 64.0,
           "total": 13,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 9
         }
       ]
     }
