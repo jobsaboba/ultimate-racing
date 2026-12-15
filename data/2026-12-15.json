@@ -1,6 +1,6 @@
 {
   "date": "2026-12-15",
-  "generated": "2026-12-15T17:30:51+00:00",
+  "generated": "2026-12-15T18:00:42+00:00",
   "max": 55,
   "money": {
     "bank_start": -0.05,
@@ -441,8 +441,8 @@
           "profit": 5,
           "prof": 34.0,
           "total": 23,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 4
         },
         {
           "horse": "Holy Roman Star",
@@ -470,8 +470,8 @@
           "profit": 5,
           "prof": 8.0,
           "total": 20,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 6
         },
         {
           "horse": "Mashooga",
@@ -499,8 +499,8 @@
           "profit": 0,
           "prof": 0.0,
           "total": 10,
-          "res": null,
-          "pos": 0
+          "res": "WIN",
+          "pos": 1
         },
         {
           "horse": "True Heart",
@@ -528,8 +528,8 @@
           "profit": 5,
           "prof": 12.5,
           "total": 13,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 3
         },
         {
           "horse": "Amorance",
@@ -557,8 +557,8 @@
           "profit": 0,
           "prof": -1.4,
           "total": 7,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 5
         },
         {
           "horse": "Black Magician",
@@ -586,8 +586,8 @@
           "profit": 0,
           "prof": -5.0,
           "total": 2,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 2
         },
         {
           "horse": "Atina Superiore",
@@ -615,8 +615,8 @@
           "profit": 0,
           "prof": -2.0,
           "total": 2,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 7
         },
         {
           "horse": "Mega Puzzle",
@@ -644,8 +644,8 @@
           "profit": 0,
           "prof": -4.0,
           "total": 6,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 8
         }
       ]
     },
