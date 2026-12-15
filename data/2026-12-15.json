@@ -1,6 +1,6 @@
 {
   "date": "2026-12-15",
-  "generated": "2026-12-15T05:55:08+00:00",
+  "generated": "2026-12-15T13:00:40+00:00",
   "max": 55,
   "money": {
     "bank_start": -0.05,
@@ -1623,7 +1623,7 @@
       "class": "6",
       "distance": "6f 20y",
       "going": "Standard",
-      "n": 12,
+      "n": 11,
       "top_horse": "Mister Moet",
       "top_total": 32,
       "runners": [
@@ -1945,35 +1945,6 @@
           "total": 7,
           "res": null,
           "pos": 0
-        },
-        {
-          "horse": "Penny's Spirit",
-          "cloth": 12,
-          "odds": "14/1",
-          "tf": 3,
-          "rp": 0,
-          "rpr": null,
-          "fav_rank": null,
-          "fav": 0,
-          "cd": 0,
-          "cd_kind": "",
-          "jk": 0,
-          "jkw": [
-            0,
-            0
-          ],
-          "tr": 0,
-          "trw": [
-            0,
-            0
-          ],
-          "tct": 0,
-          "tcj": 0,
-          "profit": 0,
-          "prof": -2.0,
-          "total": 3,
-          "res": null,
-          "pos": 0
         }
       ]
     },
@@ -1984,7 +1955,7 @@
       "class": "6",
       "distance": "1m 142y",
       "going": "Standard",
-      "n": 13,
+      "n": 12,
       "top_horse": "King Of Speed",
       "top_total": 38,
       "runners": [
@@ -2217,35 +2188,6 @@
           "profit": 0,
           "prof": -2.0,
           "total": 16,
-          "res": null,
-          "pos": 0
-        },
-        {
-          "horse": "African Spirit",
-          "cloth": 9,
-          "odds": "15/2",
-          "tf": 3,
-          "rp": 0,
-          "rpr": null,
-          "fav_rank": 5,
-          "fav": 0,
-          "cd": 10,
-          "cd_kind": "cd",
-          "jk": 0,
-          "jkw": [
-            0,
-            0
-          ],
-          "tr": 0,
-          "trw": [
-            1,
-            2
-          ],
-          "tct": 0,
-          "tcj": 0,
-          "profit": 5,
-          "prof": 0.2,
-          "total": 18,
           "res": null,
           "pos": 0
         },
