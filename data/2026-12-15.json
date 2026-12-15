@@ -1,6 +1,6 @@
 {
   "date": "2026-12-15",
-  "generated": "2026-12-15T20:30:45+00:00",
+  "generated": "2026-12-15T21:00:48+00:00",
   "max": 55,
   "money": {
     "bank_start": -0.05,
@@ -2317,8 +2317,8 @@
           "profit": 5,
           "prof": 9.2,
           "total": 30,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 2
         },
         {
           "horse": "Virtual Hug",
@@ -2346,8 +2346,8 @@
           "profit": 0,
           "prof": -4.0,
           "total": 18,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 3
         },
         {
           "horse": "Imola",
@@ -2375,8 +2375,8 @@
           "profit": 0,
           "prof": -7.0,
           "total": 14,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 7
         },
         {
           "horse": "Bluenose Belle",
@@ -2404,8 +2404,8 @@
           "profit": 0,
           "prof": -6.0,
           "total": 3,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 10
         },
         {
           "horse": "Far Far Out",
@@ -2433,8 +2433,8 @@
           "profit": 0,
           "prof": -26.2,
           "total": 14,
-          "res": null,
-          "pos": 0
+          "res": "WIN",
+          "pos": 1
         },
         {
           "horse": "Late Claim",
@@ -2462,8 +2462,8 @@
           "profit": 5,
           "prof": 4.0,
           "total": 8,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 6
         },
         {
           "horse": "Pseudonym",
@@ -2491,8 +2491,8 @@
           "profit": 5,
           "prof": 23.2,
           "total": 8,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 9
         },
         {
           "horse": "Sevenkingsmustdie",
@@ -2520,8 +2520,8 @@
           "profit": 0,
           "prof": -15.0,
           "total": 19,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 4
         },
         {
           "horse": "Blazing Gaden",
@@ -2549,8 +2549,8 @@
           "profit": 0,
           "prof": -5.0,
           "total": 3,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 8
         },
         {
           "horse": "Five Moons",
@@ -2578,8 +2578,8 @@
           "profit": 0,
           "prof": -7.0,
           "total": 3,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 5
         }
       ]
     }
