@@ -1,6 +1,6 @@
 {
   "date": "2026-12-15",
-  "generated": "2026-12-15T18:00:42+00:00",
+  "generated": "2026-12-15T18:30:51+00:00",
   "max": 55,
   "money": {
     "bank_start": -0.05,
@@ -27,8 +27,8 @@
         "total": 23,
         "race_time": "18:00",
         "race_meeting": "Wolverhampton",
-        "res": "PENDING",
-        "pos": 0,
+        "res": "LOSE",
+        "pos": 4,
         "stake": 0.0,
         "returned": 0.0
       },
@@ -686,8 +686,8 @@
           "profit": 0,
           "prof": -2.0,
           "total": 23,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 4
         },
         {
           "horse": "Ribble Emperor",
@@ -715,8 +715,8 @@
           "profit": 5,
           "prof": 11.0,
           "total": 23,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 5
         },
         {
           "horse": "Good Karma",
@@ -744,8 +744,8 @@
           "profit": 0,
           "prof": -1.0,
           "total": 19,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 3
         },
         {
           "horse": "Mighty Vega",
@@ -773,8 +773,8 @@
           "profit": 5,
           "prof": 45.5,
           "total": 22,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 2
         },
         {
           "horse": "Slack Bob",
@@ -802,8 +802,8 @@
           "profit": 0,
           "prof": -2.0,
           "total": 11,
-          "res": null,
-          "pos": 0
+          "res": "WIN",
+          "pos": 1
         },
         {
           "horse": "Foothold",
@@ -831,8 +831,8 @@
           "profit": 5,
           "prof": 5.0,
           "total": 10,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 9
         },
         {
           "horse": "Reader",
@@ -860,8 +860,8 @@
           "profit": 5,
           "prof": 5.0,
           "total": 11,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 10
         },
         {
           "horse": "Get An Attitude",
@@ -889,8 +889,8 @@
           "profit": 0,
           "prof": -4.0,
           "total": 8,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 7
         },
         {
           "horse": "Sapphire Steps",
@@ -918,8 +918,8 @@
           "profit": 0,
           "prof": -9.0,
           "total": 3,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 6
         },
         {
           "horse": "Banner Beauty",
@@ -947,8 +947,8 @@
           "profit": 0,
           "prof": -26.2,
           "total": 6,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 8
         }
       ]
     },
