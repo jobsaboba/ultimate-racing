@@ -1,6 +1,6 @@
 {
   "date": "2026-12-15",
-  "generated": "2026-12-15T19:00:45+00:00",
+  "generated": "2026-12-15T19:30:45+00:00",
   "max": 55,
   "money": {
     "bank_start": -0.05,
@@ -38,8 +38,8 @@
         "total": 27,
         "race_time": "19:00",
         "race_meeting": "Wolverhampton",
-        "res": "PENDING",
-        "pos": 0,
+        "res": "LOSE",
+        "pos": 10,
         "stake": 0.0,
         "returned": 0.0
       },
@@ -1321,8 +1321,8 @@
           "profit": 5,
           "prof": 4.0,
           "total": 18,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 2
         },
         {
           "horse": "Cloch Nua",
@@ -1350,8 +1350,8 @@
           "profit": 0,
           "prof": -3.0,
           "total": 7,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 7
         },
         {
           "horse": "Macs Dilemma",
@@ -1379,8 +1379,8 @@
           "profit": 0,
           "prof": -4.0,
           "total": 12,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 9
         },
         {
           "horse": "On Key",
@@ -1408,8 +1408,8 @@
           "profit": 5,
           "prof": 45.5,
           "total": 27,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 10
         },
         {
           "horse": "Mister Sky Blue",
@@ -1437,8 +1437,8 @@
           "profit": 0,
           "prof": -2.8,
           "total": 11,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 4
         },
         {
           "horse": "Barry The Worm",
@@ -1466,8 +1466,8 @@
           "profit": 0,
           "prof": -2.0,
           "total": 25,
-          "res": null,
-          "pos": 0
+          "res": "WIN",
+          "pos": 1
         },
         {
           "horse": "Able Astra",
@@ -1495,8 +1495,8 @@
           "profit": 0,
           "prof": 0.0,
           "total": 12,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 5
         },
         {
           "horse": "Toy Soldier",
@@ -1524,8 +1524,8 @@
           "profit": 5,
           "prof": 24.5,
           "total": 12,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 3
         },
         {
           "horse": "Park Lane Penny",
@@ -1553,8 +1553,8 @@
           "profit": 5,
           "prof": 12.5,
           "total": 15,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 8
         },
         {
           "horse": "Spirited Dancer",
@@ -1582,8 +1582,8 @@
           "profit": 0,
           "prof": -26.2,
           "total": 6,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 6
         },
         {
           "horse": "Elemma",
@@ -1611,8 +1611,8 @@
           "profit": 0,
           "prof": -6.2,
           "total": 2,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 11
         }
       ]
     },
@@ -1623,7 +1623,7 @@
       "class": "6",
       "distance": "6f 20y",
       "going": "Standard",
-      "n": 11,
+      "n": 10,
       "top_horse": "Mister Moet",
       "top_total": 32,
       "runners": [
@@ -1769,35 +1769,6 @@
           "profit": 5,
           "prof": 45.5,
           "total": 32,
-          "res": null,
-          "pos": 0
-        },
-        {
-          "horse": "Havana Joy",
-          "cloth": 6,
-          "odds": "20/1",
-          "tf": 2,
-          "rp": 0,
-          "rpr": null,
-          "fav_rank": null,
-          "fav": 0,
-          "cd": 0,
-          "cd_kind": "",
-          "jk": 0,
-          "jkw": [
-            0,
-            1
-          ],
-          "tr": 0,
-          "trw": [
-            1,
-            2
-          ],
-          "tct": 0,
-          "tcj": 0,
-          "profit": 5,
-          "prof": 5.8,
-          "total": 7,
           "res": null,
           "pos": 0
         },
