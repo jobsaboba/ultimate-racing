@@ -1,6 +1,6 @@
 {
   "date": "2026-12-15",
-  "generated": "2026-12-15T20:00:52+00:00",
+  "generated": "2026-12-15T20:30:45+00:00",
   "max": 55,
   "money": {
     "bank_start": -0.05,
@@ -60,8 +60,8 @@
         "total": 38,
         "race_time": "20:00",
         "race_meeting": "Wolverhampton",
-        "res": "PENDING",
-        "pos": 0,
+        "res": "PLACE",
+        "pos": 3,
         "stake": 0.0,
         "returned": 0.0
       }
@@ -1956,8 +1956,8 @@
           "profit": 5,
           "prof": 11.0,
           "total": 38,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 3
         },
         {
           "horse": "Book Of Life",
@@ -1985,8 +1985,8 @@
           "profit": 5,
           "prof": 9.2,
           "total": 30,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 2
         },
         {
           "horse": "Create",
@@ -2014,8 +2014,8 @@
           "profit": 5,
           "prof": 45.5,
           "total": 18,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 12
         },
         {
           "horse": "Man Is King",
@@ -2043,8 +2043,8 @@
           "profit": 0,
           "prof": -1.0,
           "total": 3,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 4
         },
         {
           "horse": "Northern Cracksman",
@@ -2072,8 +2072,8 @@
           "profit": 5,
           "prof": 11.0,
           "total": 10,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 11
         },
         {
           "horse": "Pitney",
@@ -2101,8 +2101,8 @@
           "profit": 0,
           "prof": -10.0,
           "total": 16,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 10
         },
         {
           "horse": "Bass Player",
@@ -2130,8 +2130,8 @@
           "profit": 0,
           "prof": -10.0,
           "total": 13,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 9
         },
         {
           "horse": "Popeye Doyle",
@@ -2159,8 +2159,8 @@
           "profit": 0,
           "prof": -2.0,
           "total": 16,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 8
         },
         {
           "horse": "Merapi",
@@ -2188,8 +2188,8 @@
           "profit": 0,
           "prof": -4.0,
           "total": 4,
-          "res": null,
-          "pos": 0
+          "res": "WIN",
+          "pos": 1
         },
         {
           "horse": "Tortola",
@@ -2217,8 +2217,8 @@
           "profit": 0,
           "prof": -5.0,
           "total": 8,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 6
         },
         {
           "horse": "Cy Twombly",
@@ -2246,8 +2246,8 @@
           "profit": 5,
           "prof": 4.0,
           "total": 8,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 5
         },
         {
           "horse": "Fozzy Osbourne",
@@ -2275,8 +2275,8 @@
           "profit": 0,
           "prof": -6.0,
           "total": 5,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 7
         }
       ]
     },
