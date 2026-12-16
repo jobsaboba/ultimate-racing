@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "generated": "2026-12-16T18:01:33+00:00",
+  "generated": "2026-12-16T18:31:44+00:00",
   "max": 55,
   "money": {
     "bank_start": -0.05,
@@ -137,8 +137,8 @@
         "total": 18,
         "race_time": "18:00",
         "race_meeting": "Dundalk",
-        "res": "PENDING",
-        "pos": 0,
+        "res": "PLACE",
+        "pos": 2,
         "stake": 0.0,
         "returned": 0.0
       },
@@ -7202,8 +7202,8 @@
           "profit": 0,
           "prof": 0.0,
           "total": 16,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 3
         },
         {
           "horse": "Spirit Of Eagles",
@@ -7231,8 +7231,8 @@
           "profit": 5,
           "prof": 5.0,
           "total": 12,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 11
         },
         {
           "horse": "One Cool Bear",
@@ -7260,8 +7260,8 @@
           "profit": 0,
           "prof": -5.0,
           "total": 13,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 6
         },
         {
           "horse": "Profit Surge",
@@ -7289,8 +7289,8 @@
           "profit": 5,
           "prof": 7.0,
           "total": 15,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 4
         },
         {
           "horse": "Hasiyna",
@@ -7318,8 +7318,8 @@
           "profit": 5,
           "prof": 7.0,
           "total": 10,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 13
         },
         {
           "horse": "Desert Of The Sea",
@@ -7347,8 +7347,8 @@
           "profit": 0,
           "prof": -11.0,
           "total": 18,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 2
         },
         {
           "horse": "Chester Nimitz",
@@ -7376,8 +7376,8 @@
           "profit": 0,
           "prof": -8.0,
           "total": 9,
-          "res": null,
-          "pos": 0
+          "res": "WIN",
+          "pos": 1
         },
         {
           "horse": "Phoenix Pairc",
@@ -7405,8 +7405,8 @@
           "profit": 0,
           "prof": -3.0,
           "total": 16,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 14
         },
         {
           "horse": "Thaloria",
@@ -7434,8 +7434,8 @@
           "profit": 0,
           "prof": -8.5,
           "total": 12,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 8
         },
         {
           "horse": "All Hail",
@@ -7463,8 +7463,8 @@
           "profit": 5,
           "prof": 7.0,
           "total": 7,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 7
         },
         {
           "horse": "Ballysax Boo",
@@ -7492,8 +7492,8 @@
           "profit": 0,
           "prof": 0.0,
           "total": 2,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 12
         },
         {
           "horse": "Trovao Dourado",
@@ -7521,8 +7521,8 @@
           "profit": 0,
           "prof": -7.0,
           "total": 3,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 9
         },
         {
           "horse": "Push Harder",
@@ -7550,8 +7550,8 @@
           "profit": 0,
           "prof": -2.0,
           "total": 3,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 5
         },
         {
           "horse": "Ocean Echo",
@@ -7579,8 +7579,8 @@
           "profit": 0,
           "prof": -11.0,
           "total": 2,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 10
         }
       ]
     },
