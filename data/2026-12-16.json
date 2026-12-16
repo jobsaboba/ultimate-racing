@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "generated": "2026-12-16T18:31:44+00:00",
+  "generated": "2026-12-16T19:01:59+00:00",
   "max": 55,
   "money": {
     "bank_start": -0.05,
@@ -148,8 +148,8 @@
         "total": 26,
         "race_time": "18:45",
         "race_meeting": "Kempton",
-        "res": "PENDING",
-        "pos": 0,
+        "res": "LOSE",
+        "pos": 9,
         "stake": 0.0,
         "returned": 0.0
       },
@@ -7621,8 +7621,8 @@
           "profit": 0,
           "prof": -5.0,
           "total": 13,
-          "res": null,
-          "pos": 0
+          "res": "WIN",
+          "pos": 1
         },
         {
           "horse": "River Derwent",
@@ -7650,8 +7650,8 @@
           "profit": 0,
           "prof": -2.0,
           "total": 12,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 9
         },
         {
           "horse": "Alex Belardo",
@@ -7679,8 +7679,8 @@
           "profit": 5,
           "prof": 7.0,
           "total": 13,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 7
         },
         {
           "horse": "Sedro Woolley",
@@ -7708,8 +7708,8 @@
           "profit": 0,
           "prof": -3.0,
           "total": 28,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 6
         },
         {
           "horse": "Four Blondes",
@@ -7737,8 +7737,8 @@
           "profit": 5,
           "prof": 33.0,
           "total": 18,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 11
         },
         {
           "horse": "Liamo",
@@ -7766,8 +7766,8 @@
           "profit": 0,
           "prof": -5.0,
           "total": 9,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 5
         },
         {
           "horse": "Whistling Jamesie",
@@ -7795,8 +7795,8 @@
           "profit": 0,
           "prof": -8.5,
           "total": 9,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 3
         },
         {
           "horse": "This Guy",
@@ -7824,8 +7824,8 @@
           "profit": 0,
           "prof": -11.0,
           "total": 8,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 2
         },
         {
           "horse": "Hooves Your Daddy",
@@ -7853,8 +7853,8 @@
           "profit": 0,
           "prof": -2.0,
           "total": 11,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 13
         },
         {
           "horse": "U S S Constitution",
@@ -7882,8 +7882,8 @@
           "profit": 0,
           "prof": -11.0,
           "total": 7,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 10
         },
         {
           "horse": "Aughlish",
@@ -7911,8 +7911,8 @@
           "profit": 0,
           "prof": -8.0,
           "total": 6,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 4
         },
         {
           "horse": "Leannespour",
@@ -7940,8 +7940,8 @@
           "profit": 0,
           "prof": -4.0,
           "total": 3,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 8
         },
         {
           "horse": "Never Mind Me",
@@ -7969,8 +7969,8 @@
           "profit": 0,
           "prof": 0.0,
           "total": 1,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 12
         },
         {
           "horse": "Pick A Window",
@@ -7998,8 +7998,8 @@
           "profit": 0,
           "prof": 0.0,
           "total": 2,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 14
         }
       ]
     },
@@ -8040,8 +8040,8 @@
           "profit": 0,
           "prof": -3.0,
           "total": 3,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 4
         },
         {
           "horse": "Tex",
@@ -8069,8 +8069,8 @@
           "profit": 0,
           "prof": -6.0,
           "total": 25,
-          "res": null,
-          "pos": 0
+          "res": "WIN",
+          "pos": 1
         },
         {
           "horse": "Cogitate",
@@ -8098,8 +8098,8 @@
           "profit": 0,
           "prof": -5.0,
           "total": 16,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 2
         },
         {
           "horse": "Rhythm N Rock",
@@ -8127,8 +8127,8 @@
           "profit": 0,
           "prof": -14.0,
           "total": 13,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 6
         },
         {
           "horse": "Tremolo",
@@ -8156,8 +8156,8 @@
           "profit": 5,
           "prof": 20.0,
           "total": 24,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 5
         },
         {
           "horse": "Warrior Mode",
@@ -8185,8 +8185,8 @@
           "profit": 5,
           "prof": 2.3,
           "total": 26,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 9
         },
         {
           "horse": "Dr Strangelove",
@@ -8214,8 +8214,8 @@
           "profit": 0,
           "prof": -1.0,
           "total": 5,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 8
         },
         {
           "horse": "Zoffandia",
@@ -8243,8 +8243,8 @@
           "profit": 0,
           "prof": -3.0,
           "total": 13,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 10
         },
         {
           "horse": "Wild Nature",
@@ -8272,8 +8272,8 @@
           "profit": 0,
           "prof": -12.0,
           "total": 12,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 7
         },
         {
           "horse": "Military Air",
@@ -8301,8 +8301,8 @@
           "profit": 0,
           "prof": -2.0,
           "total": 6,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 11
         },
         {
           "horse": "One Smack Mac",
@@ -8330,8 +8330,8 @@
           "profit": 0,
           "prof": -4.0,
           "total": 2,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 3
         }
       ]
     },
