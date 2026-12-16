@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "generated": "2026-12-16T15:01:27+00:00",
+  "generated": "2026-12-16T15:31:39+00:00",
   "max": 55,
   "money": {
     "bank_start": -0.05,
@@ -82,8 +82,8 @@
         "total": 16,
         "race_time": "15:20",
         "race_meeting": "Newbury",
-        "res": "PENDING",
-        "pos": 0,
+        "res": "PLACE",
+        "pos": 3,
         "stake": 0.0,
         "returned": 0.0
       },
@@ -3305,8 +3305,8 @@
           "profit": 0,
           "prof": -7.0,
           "total": 2,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 4
         },
         {
           "horse": "Lednikov",
@@ -3334,8 +3334,8 @@
           "profit": 5,
           "prof": 8.5,
           "total": 18,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 3
         },
         {
           "horse": "Metallic",
@@ -3363,8 +3363,8 @@
           "profit": 5,
           "prof": 23.2,
           "total": 16,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 11
         },
         {
           "horse": "Lohengrin",
@@ -3392,8 +3392,8 @@
           "profit": 0,
           "prof": -4.5,
           "total": 14,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 7
         },
         {
           "horse": "Six Blue",
@@ -3421,8 +3421,8 @@
           "profit": 0,
           "prof": -7.0,
           "total": 10,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 5
         },
         {
           "horse": "Rogue Sea",
@@ -3450,8 +3450,8 @@
           "profit": 0,
           "prof": -2.0,
           "total": 7,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 13
         },
         {
           "horse": "Cameclose",
@@ -3479,8 +3479,8 @@
           "profit": 0,
           "prof": -24.8,
           "total": 11,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 12
         },
         {
           "horse": "Neddies Boy",
@@ -3508,8 +3508,8 @@
           "profit": 0,
           "prof": -0.5,
           "total": 2,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 9
         },
         {
           "horse": "Tales Old As Time",
@@ -3537,8 +3537,8 @@
           "profit": 0,
           "prof": -0.2,
           "total": 6,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 2
         },
         {
           "horse": "Pangbourne",
@@ -3566,8 +3566,8 @@
           "profit": 0,
           "prof": -0.8,
           "total": 5,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 6
         },
         {
           "horse": "Habari",
@@ -3595,8 +3595,8 @@
           "profit": 0,
           "prof": -0.5,
           "total": 2,
-          "res": null,
-          "pos": 0
+          "res": "WIN",
+          "pos": 1
         },
         {
           "horse": "Venturing",
@@ -3624,8 +3624,8 @@
           "profit": 0,
           "prof": -24.8,
           "total": 8,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 8
         },
         {
           "horse": "Suitcase Smith",
@@ -3653,8 +3653,8 @@
           "profit": 0,
           "prof": -1.0,
           "total": 2,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 10
         }
       ]
     },
@@ -3695,8 +3695,8 @@
           "profit": 5,
           "prof": 9.6,
           "total": 12,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 2
         },
         {
           "horse": "Katies Turn",
@@ -3724,8 +3724,8 @@
           "profit": 5,
           "prof": 3.0,
           "total": 13,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 8
         },
         {
           "horse": "Karalee's Legacy",
@@ -3753,8 +3753,8 @@
           "profit": 0,
           "prof": -2.0,
           "total": 10,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 4
         },
         {
           "horse": "And So It Begins",
@@ -3782,8 +3782,8 @@
           "profit": 0,
           "prof": -4.7,
           "total": 16,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 3
         },
         {
           "horse": "Fohlly",
@@ -3811,8 +3811,8 @@
           "profit": 0,
           "prof": -3.0,
           "total": 13,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 10
         },
         {
           "horse": "Jax Diva",
@@ -3840,8 +3840,8 @@
           "profit": 5,
           "prof": 4.0,
           "total": 8,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 7
         },
         {
           "horse": "Star Of Joy",
@@ -3869,8 +3869,8 @@
           "profit": 0,
           "prof": -1.5,
           "total": 7,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 11
         },
         {
           "horse": "Amphibia",
@@ -3898,8 +3898,8 @@
           "profit": 0,
           "prof": -16.0,
           "total": 4,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 6
         },
         {
           "horse": "Teresa",
@@ -3927,8 +3927,8 @@
           "profit": 0,
           "prof": -4.0,
           "total": 4,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 9
         },
         {
           "horse": "Sarah's Surprise",
@@ -3956,8 +3956,8 @@
           "profit": 0,
           "prof": -3.0,
           "total": 3,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 5
         },
         {
           "horse": "The Bigbury Bullet",
@@ -3985,8 +3985,8 @@
           "profit": 0,
           "prof": -5.0,
           "total": 2,
-          "res": null,
-          "pos": 0
+          "res": "WIN",
+          "pos": 1
         }
       ]
     },
