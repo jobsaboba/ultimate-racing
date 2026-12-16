@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "generated": "2026-12-16T14:31:27+00:00",
+  "generated": "2026-12-16T15:01:27+00:00",
   "max": 55,
   "money": {
     "bank_start": -0.05,
@@ -60,8 +60,8 @@
         "total": 27,
         "race_time": "14:35",
         "race_meeting": "Southwell",
-        "res": "PENDING",
-        "pos": 0,
+        "res": "LOSE",
+        "pos": 5,
         "stake": 0.0,
         "returned": 0.0
       },
@@ -71,7 +71,7 @@
         "total": 24,
         "race_time": "14:45",
         "race_meeting": "Newbury",
-        "res": "PENDING",
+        "res": "LOSE",
         "pos": 0,
         "stake": 0.0,
         "returned": 0.0
@@ -2699,8 +2699,8 @@
           "profit": 5,
           "prof": 30.0,
           "total": 27,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 5
         },
         {
           "horse": "Appier",
@@ -2728,8 +2728,8 @@
           "profit": 0,
           "prof": -24.8,
           "total": 13,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 2
         },
         {
           "horse": "Bint Al Daar",
@@ -2757,8 +2757,8 @@
           "profit": 0,
           "prof": -10.0,
           "total": 12,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 3
         },
         {
           "horse": "Sigliosa",
@@ -2786,8 +2786,8 @@
           "profit": 0,
           "prof": -1.0,
           "total": 19,
-          "res": null,
-          "pos": 0
+          "res": "WIN",
+          "pos": 1
         },
         {
           "horse": "Star Time",
@@ -2815,8 +2815,8 @@
           "profit": 0,
           "prof": -16.0,
           "total": 8,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 6
         },
         {
           "horse": "Celestias Comet",
@@ -2844,8 +2844,8 @@
           "profit": 0,
           "prof": -3.0,
           "total": 7,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 9
         },
         {
           "horse": "Something Splendid",
@@ -2873,8 +2873,8 @@
           "profit": 0,
           "prof": -2.0,
           "total": 3,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 8
         },
         {
           "horse": "Narragansett",
@@ -2902,8 +2902,8 @@
           "profit": 0,
           "prof": -8.0,
           "total": 6,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 7
         },
         {
           "horse": "Maestro Del Mar",
@@ -2931,8 +2931,8 @@
           "profit": 0,
           "prof": -3.0,
           "total": 8,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 4
         },
         {
           "horse": "Thankyou Baroness",
@@ -2960,8 +2960,8 @@
           "profit": 0,
           "prof": -1.0,
           "total": 7,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 10
         },
         {
           "horse": "Fitzroy Gardens",
@@ -2989,8 +2989,8 @@
           "profit": 0,
           "prof": -10.0,
           "total": 7,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 11
         }
       ]
     },
@@ -3031,7 +3031,7 @@
           "profit": 0,
           "prof": -7.7,
           "total": 8,
-          "res": null,
+          "res": "LOSE",
           "pos": 0
         },
         {
@@ -3060,8 +3060,8 @@
           "profit": 0,
           "prof": -7.2,
           "total": 7,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 2
         },
         {
           "horse": "Soldierofthestorm",
@@ -3089,8 +3089,8 @@
           "profit": 0,
           "prof": -7.4,
           "total": 11,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 3
         },
         {
           "horse": "Captain Bellamy",
@@ -3118,8 +3118,8 @@
           "profit": 5,
           "prof": 17.0,
           "total": 13,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 5
         },
         {
           "horse": "Issar D'Airy",
@@ -3147,8 +3147,8 @@
           "profit": 5,
           "prof": 25.5,
           "total": 21,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 7
         },
         {
           "horse": "Chuggy",
@@ -3176,8 +3176,8 @@
           "profit": 0,
           "prof": -35.5,
           "total": 20,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 4
         },
         {
           "horse": "Rath Gaul Hill",
@@ -3205,8 +3205,8 @@
           "profit": 0,
           "prof": -1.2,
           "total": 12,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 6
         },
         {
           "horse": "Duffry Trixs",
@@ -3234,8 +3234,8 @@
           "profit": 0,
           "prof": -3.0,
           "total": 19,
-          "res": null,
-          "pos": 0
+          "res": "WIN",
+          "pos": 1
         },
         {
           "horse": "Nice One Eric",
@@ -3263,7 +3263,7 @@
           "profit": 5,
           "prof": 1.0,
           "total": 24,
-          "res": null,
+          "res": "LOSE",
           "pos": 0
         }
       ]
