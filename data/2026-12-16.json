@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "generated": "2026-12-16T16:31:28+00:00",
+  "generated": "2026-12-16T17:01:36+00:00",
   "max": 55,
   "money": {
     "bank_start": -0.05,
@@ -93,8 +93,8 @@
         "total": 31,
         "race_time": "16:40",
         "race_meeting": "Southwell",
-        "res": "PENDING",
-        "pos": 0,
+        "res": "PLACE",
+        "pos": 2,
         "stake": 0.0,
         "returned": 0.0
       },
@@ -4907,8 +4907,8 @@
           "profit": 0,
           "prof": -4.0,
           "total": 25,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 2
         },
         {
           "horse": "Cuban Grey",
@@ -4936,8 +4936,8 @@
           "profit": 0,
           "prof": -2.0,
           "total": 15,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 3
         },
         {
           "horse": "Harry's Hill",
@@ -4965,8 +4965,8 @@
           "profit": 0,
           "prof": -3.0,
           "total": 15,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 8
         },
         {
           "horse": "Art Of Unity",
@@ -4994,8 +4994,8 @@
           "profit": 0,
           "prof": 0.0,
           "total": 12,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 11
         },
         {
           "horse": "Jordan Breeze",
@@ -5023,8 +5023,8 @@
           "profit": 0,
           "prof": -3.0,
           "total": 19,
-          "res": null,
-          "pos": 0
+          "res": "WIN",
+          "pos": 1
         },
         {
           "horse": "Phil's Dream",
@@ -5052,8 +5052,8 @@
           "profit": 0,
           "prof": -5.0,
           "total": 13,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 6
         },
         {
           "horse": "My Cubby Bear",
@@ -5081,8 +5081,8 @@
           "profit": 0,
           "prof": -13.8,
           "total": 11,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 10
         },
         {
           "horse": "Ballysax Lil' Mick",
@@ -5110,8 +5110,8 @@
           "profit": 0,
           "prof": 0.0,
           "total": 7,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 4
         },
         {
           "horse": "Shadow Of The Moon",
@@ -5139,8 +5139,8 @@
           "profit": 5,
           "prof": 1.5,
           "total": 13,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 5
         },
         {
           "horse": "Saint Acclaim",
@@ -5168,8 +5168,8 @@
           "profit": 0,
           "prof": 0.0,
           "total": 7,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 7
         },
         {
           "horse": "Luminessa",
@@ -5197,8 +5197,8 @@
           "profit": 0,
           "prof": -3.0,
           "total": 2,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 9
         }
       ]
     },
@@ -5239,8 +5239,8 @@
           "profit": 0,
           "prof": -12.0,
           "total": 12,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 11
         },
         {
           "horse": "Shaw Park",
@@ -5268,8 +5268,8 @@
           "profit": 5,
           "prof": 42.5,
           "total": 31,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 2
         },
         {
           "horse": "Roaring Ralph",
@@ -5297,8 +5297,8 @@
           "profit": 0,
           "prof": -9.0,
           "total": 13,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 4
         },
         {
           "horse": "Ridger",
@@ -5326,8 +5326,8 @@
           "profit": 5,
           "prof": 23.2,
           "total": 30,
-          "res": null,
-          "pos": 0
+          "res": "WIN",
+          "pos": 1
         },
         {
           "horse": "Diligent Henry",
@@ -5355,8 +5355,8 @@
           "profit": 0,
           "prof": -5.5,
           "total": 9,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 10
         },
         {
           "horse": "Dream Illusion",
@@ -5384,8 +5384,8 @@
           "profit": 0,
           "prof": -1.2,
           "total": 8,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 3
         },
         {
           "horse": "Infinity Blue",
@@ -5413,8 +5413,8 @@
           "profit": 5,
           "prof": 42.0,
           "total": 10,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 8
         },
         {
           "horse": "Boy Named Sioux",
@@ -5442,8 +5442,8 @@
           "profit": 5,
           "prof": 5.8,
           "total": 27,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 9
         },
         {
           "horse": "Master Of Entropy",
@@ -5471,8 +5471,8 @@
           "profit": 0,
           "prof": -8.0,
           "total": 6,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 7
         },
         {
           "horse": "Red Dahlia",
@@ -5500,8 +5500,8 @@
           "profit": 0,
           "prof": -6.0,
           "total": 8,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 5
         },
         {
           "horse": "Dark Brunette",
@@ -5529,8 +5529,8 @@
           "profit": 0,
           "prof": -2.0,
           "total": 1,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 6
         },
         {
           "horse": "Music And Song",
@@ -5558,8 +5558,8 @@
           "profit": 0,
           "prof": -3.0,
           "total": 1,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 12
         }
       ]
     },
@@ -5600,8 +5600,8 @@
           "profit": 0,
           "prof": -3.0,
           "total": 13,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 4
         },
         {
           "horse": "Perfect Supernova",
@@ -5629,8 +5629,8 @@
           "profit": 5,
           "prof": 10.0,
           "total": 7,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 6
         },
         {
           "horse": "Drink Free",
@@ -5658,8 +5658,8 @@
           "profit": 5,
           "prof": 0.9,
           "total": 22,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 2
         },
         {
           "horse": "Lucky For Baileys",
@@ -5687,8 +5687,8 @@
           "profit": 5,
           "prof": 18.0,
           "total": 25,
-          "res": null,
-          "pos": 0
+          "res": "WIN",
+          "pos": 1
         },
         {
           "horse": "Rhythm Runner",
@@ -5716,8 +5716,8 @@
           "profit": 5,
           "prof": 23.2,
           "total": 7,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 5
         },
         {
           "horse": "Deja Vu Diva",
@@ -5745,8 +5745,8 @@
           "profit": 5,
           "prof": 4.0,
           "total": 11,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 10
         },
         {
           "horse": "Coconut Stall",
@@ -5774,8 +5774,8 @@
           "profit": 0,
           "prof": -2.0,
           "total": 5,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 8
         },
         {
           "horse": "Zo Zaal",
@@ -5803,8 +5803,8 @@
           "profit": 5,
           "prof": 46.8,
           "total": 11,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 9
         },
         {
           "horse": "Swipe Left",
@@ -5832,8 +5832,8 @@
           "profit": 0,
           "prof": -0.8,
           "total": 2,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 3
         },
         {
           "horse": "Letter To Hermione",
@@ -5861,8 +5861,8 @@
           "profit": 0,
           "prof": -8.0,
           "total": 2,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 7
         }
       ]
     },
