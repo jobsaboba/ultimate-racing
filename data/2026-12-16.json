@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "generated": "2026-12-16T19:31:52+00:00",
+  "generated": "2026-12-16T20:02:20+00:00",
   "max": 55,
   "money": {
     "bank_start": -0.05,
@@ -170,8 +170,8 @@
         "total": 15,
         "race_time": "19:30",
         "race_meeting": "Dundalk",
-        "res": "PENDING",
-        "pos": 0,
+        "res": "LOSE",
+        "pos": 4,
         "stake": 0.0,
         "returned": 0.0
       },
@@ -8646,8 +8646,8 @@
           "profit": 0,
           "prof": 0.0,
           "total": 15,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 4
         },
         {
           "horse": "Essential Comedy",
@@ -8675,8 +8675,8 @@
           "profit": 0,
           "prof": -8.0,
           "total": 9,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 2
         },
         {
           "horse": "Lilannbee",
@@ -8704,8 +8704,8 @@
           "profit": 0,
           "prof": -3.0,
           "total": 3,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 10
         },
         {
           "horse": "Testaverde",
@@ -8733,8 +8733,8 @@
           "profit": 0,
           "prof": -5.0,
           "total": 12,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 3
         },
         {
           "horse": "Donna Time",
@@ -8762,8 +8762,8 @@
           "profit": 0,
           "prof": -2.0,
           "total": 10,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 9
         },
         {
           "horse": "Strikewhileitshot",
@@ -8791,8 +8791,8 @@
           "profit": 0,
           "prof": -7.0,
           "total": 3,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 5
         },
         {
           "horse": "Kigalienne",
@@ -8820,8 +8820,8 @@
           "profit": 0,
           "prof": -7.0,
           "total": 3,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 7
         },
         {
           "horse": "Boptothetop",
@@ -8849,8 +8849,8 @@
           "profit": 0,
           "prof": -3.0,
           "total": 1,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 12
         },
         {
           "horse": "Mischievous Fun",
@@ -8878,8 +8878,8 @@
           "profit": 5,
           "prof": 5.0,
           "total": 6,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 6
         },
         {
           "horse": "Spry",
@@ -8907,8 +8907,8 @@
           "profit": 5,
           "prof": 7.0,
           "total": 6,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 11
         },
         {
           "horse": "Tommy's Ticket",
@@ -8936,8 +8936,8 @@
           "profit": 0,
           "prof": -2.0,
           "total": 2,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 8
         },
         {
           "horse": "Cool Steel",
@@ -8965,8 +8965,8 @@
           "profit": 0,
           "prof": -5.0,
           "total": 4,
-          "res": null,
-          "pos": 0
+          "res": "WIN",
+          "pos": 1
         }
       ]
     },
