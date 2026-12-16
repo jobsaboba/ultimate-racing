@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "generated": "2026-12-16T16:01:32+00:00",
+  "generated": "2026-12-16T16:31:28+00:00",
   "max": 55,
   "money": {
     "bank_start": -0.05,
@@ -4272,8 +4272,8 @@
           "profit": 5,
           "prof": 23.2,
           "total": 20,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 6
         },
         {
           "horse": "Medvedev",
@@ -4301,8 +4301,8 @@
           "profit": 0,
           "prof": -5.0,
           "total": 6,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 4
         },
         {
           "horse": "State Of War",
@@ -4330,8 +4330,8 @@
           "profit": 5,
           "prof": 0.9,
           "total": 17,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 2
         },
         {
           "horse": "Aziz Malak",
@@ -4359,8 +4359,8 @@
           "profit": 0,
           "prof": -6.8,
           "total": 11,
-          "res": null,
-          "pos": 0
+          "res": "WIN",
+          "pos": 1
         },
         {
           "horse": "Maiden's Bower",
@@ -4388,8 +4388,8 @@
           "profit": 0,
           "prof": -5.0,
           "total": 2,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 9
         },
         {
           "horse": "El Mutamaken",
@@ -4417,8 +4417,8 @@
           "profit": 0,
           "prof": -4.0,
           "total": 9,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 3
         },
         {
           "horse": "Sea The Difference",
@@ -4446,8 +4446,8 @@
           "profit": 5,
           "prof": 7.0,
           "total": 8,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 8
         },
         {
           "horse": "Granite Force",
@@ -4475,8 +4475,8 @@
           "profit": 5,
           "prof": 13.0,
           "total": 11,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 5
         },
         {
           "horse": "Maggie's Faith",
@@ -4504,8 +4504,8 @@
           "profit": 0,
           "prof": -6.0,
           "total": 2,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 10
         },
         {
           "horse": "Blame It On Russ",
@@ -4533,8 +4533,8 @@
           "profit": 0,
           "prof": -8.0,
           "total": 3,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 7
         }
       ]
     },
@@ -4575,8 +4575,8 @@
           "profit": 0,
           "prof": -2.0,
           "total": 25,
-          "res": null,
-          "pos": 0
+          "res": "WIN",
+          "pos": 1
         },
         {
           "horse": "Jackabi",
@@ -4604,8 +4604,8 @@
           "profit": 0,
           "prof": -17.0,
           "total": 12,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 9
         },
         {
           "horse": "Master Dandy",
@@ -4633,8 +4633,8 @@
           "profit": 5,
           "prof": 3.0,
           "total": 12,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 5
         },
         {
           "horse": "Lazzar",
@@ -4662,8 +4662,8 @@
           "profit": 0,
           "prof": -4.0,
           "total": 16,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 2
         },
         {
           "horse": "Ararat",
@@ -4691,8 +4691,8 @@
           "profit": 0,
           "prof": -5.0,
           "total": 7,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 6
         },
         {
           "horse": "Balon D'or",
@@ -4720,8 +4720,8 @@
           "profit": 0,
           "prof": -8.0,
           "total": 8,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 10
         },
         {
           "horse": "The Coffee Pod",
@@ -4749,8 +4749,8 @@
           "profit": 5,
           "prof": 7.0,
           "total": 23,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 11
         },
         {
           "horse": "Victory Sound",
@@ -4778,8 +4778,8 @@
           "profit": 0,
           "prof": -15.0,
           "total": 8,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 7
         },
         {
           "horse": "Two And Two",
@@ -4807,8 +4807,8 @@
           "profit": 0,
           "prof": -4.0,
           "total": 14,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 3
         },
         {
           "horse": "Manhattan Mirage",
@@ -4836,8 +4836,8 @@
           "profit": 0,
           "prof": -3.0,
           "total": 2,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 4
         },
         {
           "horse": "Havana Halo",
@@ -4865,8 +4865,8 @@
           "profit": 0,
           "prof": -1.0,
           "total": 2,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 8
         }
       ]
     },
