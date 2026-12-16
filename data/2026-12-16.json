@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "generated": "2026-12-16T19:01:59+00:00",
+  "generated": "2026-12-16T19:31:52+00:00",
   "max": 55,
   "money": {
     "bank_start": -0.05,
@@ -159,8 +159,8 @@
         "total": 30,
         "race_time": "19:15",
         "race_meeting": "Kempton",
-        "res": "PENDING",
-        "pos": 0,
+        "res": "PLACE",
+        "pos": 3,
         "stake": 0.0,
         "returned": 0.0
       },
@@ -8372,8 +8372,8 @@
           "profit": 0,
           "prof": -3.0,
           "total": 30,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 3
         },
         {
           "horse": "Fantastic Fox",
@@ -8401,8 +8401,8 @@
           "profit": 0,
           "prof": -4.1,
           "total": 17,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 6
         },
         {
           "horse": "Gincident",
@@ -8430,8 +8430,8 @@
           "profit": 5,
           "prof": 5.3,
           "total": 17,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 9
         },
         {
           "horse": "Havana Touch",
@@ -8459,8 +8459,8 @@
           "profit": 0,
           "prof": -14.0,
           "total": 13,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 5
         },
         {
           "horse": "Comic Hero",
@@ -8488,8 +8488,8 @@
           "profit": 5,
           "prof": 0.9,
           "total": 27,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 2
         },
         {
           "horse": "Metal Merchant",
@@ -8517,8 +8517,8 @@
           "profit": 0,
           "prof": -14.0,
           "total": 7,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 4
         },
         {
           "horse": "Enacting",
@@ -8546,8 +8546,8 @@
           "profit": 0,
           "prof": -3.0,
           "total": 14,
-          "res": null,
-          "pos": 0
+          "res": "WIN",
+          "pos": 1
         },
         {
           "horse": "Tilted Kilt",
@@ -8575,8 +8575,8 @@
           "profit": 5,
           "prof": 9.0,
           "total": 16,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 7
         },
         {
           "horse": "Rock Iguana",
@@ -8604,8 +8604,8 @@
           "profit": 0,
           "prof": -6.0,
           "total": 1,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 8
         }
       ]
     },
