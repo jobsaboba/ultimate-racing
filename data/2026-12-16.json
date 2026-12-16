@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "generated": "2026-12-16T15:31:39+00:00",
+  "generated": "2026-12-16T16:01:32+00:00",
   "max": 55,
   "money": {
     "bank_start": -0.05,
@@ -4027,8 +4027,8 @@
           "profit": 0,
           "prof": -9.5,
           "total": 25,
-          "res": null,
-          "pos": 0
+          "res": "WIN",
+          "pos": 1
         },
         {
           "horse": "Contain Yourself",
@@ -4056,8 +4056,8 @@
           "profit": 5,
           "prof": 14.5,
           "total": 27,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 4
         },
         {
           "horse": "Ardamine Park",
@@ -4085,8 +4085,8 @@
           "profit": 0,
           "prof": -8.0,
           "total": 12,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 8
         },
         {
           "horse": "Double Barrel",
@@ -4114,8 +4114,8 @@
           "profit": 0,
           "prof": -7.0,
           "total": 3,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 3
         },
         {
           "horse": "Baz And Stokes",
@@ -4143,8 +4143,8 @@
           "profit": 0,
           "prof": -11.0,
           "total": 6,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 7
         },
         {
           "horse": "Youre A Wizard",
@@ -4172,8 +4172,8 @@
           "profit": 0,
           "prof": -3.0,
           "total": 3,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 6
         },
         {
           "horse": "Mark",
@@ -4201,8 +4201,8 @@
           "profit": 0,
           "prof": -1.0,
           "total": 3,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 5
         },
         {
           "horse": "Sea Loch",
@@ -4230,8 +4230,8 @@
           "profit": 5,
           "prof": 11.0,
           "total": 11,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 2
         }
       ]
     },
