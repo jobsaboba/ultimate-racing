@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "generated": "2026-12-16T20:02:20+00:00",
+  "generated": "2026-12-16T20:31:54+00:00",
   "max": 55,
   "money": {
     "bank_start": -0.05,
@@ -181,8 +181,8 @@
         "total": 22,
         "race_time": "20:15",
         "race_meeting": "Kempton",
-        "res": "PENDING",
-        "pos": 0,
+        "res": "LOSE",
+        "pos": 8,
         "stake": 0.0,
         "returned": 0.0
       }
@@ -9007,8 +9007,8 @@
           "profit": 0,
           "prof": -7.0,
           "total": 22,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 2
         },
         {
           "horse": "Usuario Amigo",
@@ -9036,8 +9036,8 @@
           "profit": 5,
           "prof": 4.0,
           "total": 12,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 5
         },
         {
           "horse": "Pocket Jacks",
@@ -9065,8 +9065,8 @@
           "profit": 5,
           "prof": 1.0,
           "total": 22,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 8
         },
         {
           "horse": "Real Force",
@@ -9094,8 +9094,8 @@
           "profit": 0,
           "prof": -8.0,
           "total": 3,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 7
         },
         {
           "horse": "Queen Aethelflaed",
@@ -9123,8 +9123,8 @@
           "profit": 5,
           "prof": 5.0,
           "total": 13,
-          "res": null,
-          "pos": 0
+          "res": "WIN",
+          "pos": 1
         },
         {
           "horse": "Shamacid",
@@ -9152,8 +9152,8 @@
           "profit": 5,
           "prof": 7.0,
           "total": 7,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 11
         },
         {
           "horse": "Eleanor Shelby",
@@ -9181,8 +9181,8 @@
           "profit": 5,
           "prof": 34.5,
           "total": 16,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 4
         },
         {
           "horse": "Wild Berries",
@@ -9210,8 +9210,8 @@
           "profit": 5,
           "prof": 33.0,
           "total": 23,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 3
         },
         {
           "horse": "Flame Of Forest",
@@ -9239,8 +9239,8 @@
           "profit": 0,
           "prof": -8.5,
           "total": 3,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 9
         },
         {
           "horse": "Positive Thinking",
@@ -9268,8 +9268,8 @@
           "profit": 5,
           "prof": 7.0,
           "total": 8,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 14
         },
         {
           "horse": "Western Bandit",
@@ -9297,8 +9297,8 @@
           "profit": 5,
           "prof": 50.0,
           "total": 7,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 6
         },
         {
           "horse": "Michinaga",
@@ -9326,8 +9326,8 @@
           "profit": 0,
           "prof": -1.0,
           "total": 2,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 12
         },
         {
           "horse": "Mendez",
@@ -9355,8 +9355,8 @@
           "profit": 0,
           "prof": -2.0,
           "total": 3,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 10
         },
         {
           "horse": "Emily Estherfaye",
@@ -9384,8 +9384,8 @@
           "profit": 5,
           "prof": 5.0,
           "total": 7,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 13
         }
       ]
     },
@@ -9426,8 +9426,8 @@
           "profit": 0,
           "prof": -3.0,
           "total": 14,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 2
         },
         {
           "horse": "Sanditon",
@@ -9455,8 +9455,8 @@
           "profit": 5,
           "prof": 18.0,
           "total": 22,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 8
         },
         {
           "horse": "Superstorm",
@@ -9484,8 +9484,8 @@
           "profit": 0,
           "prof": -6.0,
           "total": 18,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 3
         },
         {
           "horse": "Sioux Warrior",
@@ -9513,8 +9513,8 @@
           "profit": 0,
           "prof": -3.0,
           "total": 8,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 6
         },
         {
           "horse": "Middleton View",
@@ -9542,8 +9542,8 @@
           "profit": 5,
           "prof": 2.3,
           "total": 20,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 11
         },
         {
           "horse": "Preferred",
@@ -9571,8 +9571,8 @@
           "profit": 0,
           "prof": -3.0,
           "total": 14,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 4
         },
         {
           "horse": "Maury",
@@ -9600,8 +9600,8 @@
           "profit": 0,
           "prof": -1.0,
           "total": 8,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 9
         },
         {
           "horse": "Tie Fighter",
@@ -9629,8 +9629,8 @@
           "profit": 0,
           "prof": -8.0,
           "total": 11,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 10
         },
         {
           "horse": "Station Bar",
@@ -9658,8 +9658,8 @@
           "profit": 0,
           "prof": -5.0,
           "total": 3,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 5
         },
         {
           "horse": "Miss Raincloud",
@@ -9687,8 +9687,8 @@
           "profit": 0,
           "prof": 0.0,
           "total": 2,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 7
         },
         {
           "horse": "Leia Antilles",
@@ -9716,8 +9716,8 @@
           "profit": 0,
           "prof": 0.0,
           "total": 3,
-          "res": null,
-          "pos": 0
+          "res": "WIN",
+          "pos": 1
         }
       ]
     }
