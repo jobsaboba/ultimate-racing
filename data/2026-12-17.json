@@ -1,6 +1,6 @@
 {
   "date": "2026-12-17",
-  "generated": "2026-12-17T15:31:48+00:00",
+  "generated": "2026-12-17T16:02:20+00:00",
   "max": 55,
   "money": {
     "bank_start": -0.05,
@@ -82,8 +82,8 @@
         "total": 22,
         "race_time": "15:45",
         "race_meeting": "Exeter",
-        "res": "PENDING",
-        "pos": 0,
+        "res": "PLACE",
+        "pos": 3,
         "stake": 0.0,
         "returned": 0.0
       }
@@ -8724,8 +8724,8 @@
           "profit": 0,
           "prof": -39.5,
           "total": 23,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 2
         },
         {
           "horse": "Henry Box Brown",
@@ -8753,8 +8753,8 @@
           "profit": 0,
           "prof": -16.0,
           "total": 5,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 8
         },
         {
           "horse": "Bredon Hill Dart",
@@ -8782,8 +8782,8 @@
           "profit": 0,
           "prof": -5.0,
           "total": 22,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 3
         },
         {
           "horse": "Western Soldier",
@@ -8811,8 +8811,8 @@
           "profit": 5,
           "prof": 0.5,
           "total": 16,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 6
         },
         {
           "horse": "The Padster",
@@ -8840,8 +8840,8 @@
           "profit": 0,
           "prof": -6.0,
           "total": 9,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 4
         },
         {
           "horse": "Stopherandgo",
@@ -8869,8 +8869,8 @@
           "profit": 0,
           "prof": -3.0,
           "total": 4,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 5
         },
         {
           "horse": "Poet's Muse",
@@ -8898,8 +8898,8 @@
           "profit": 5,
           "prof": 12.0,
           "total": 13,
-          "res": null,
-          "pos": 0
+          "res": "WIN",
+          "pos": 1
         },
         {
           "horse": "Deauville Lady",
@@ -8927,8 +8927,8 @@
           "profit": 5,
           "prof": 45.0,
           "total": 11,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 7
         }
       ]
     },
