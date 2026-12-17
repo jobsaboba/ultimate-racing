@@ -1,6 +1,6 @@
 {
   "date": "2026-12-17",
-  "generated": "2026-12-17T14:01:31+00:00",
+  "generated": "2026-12-17T14:31:48+00:00",
   "max": 55,
   "money": {
     "bank_start": -0.05,
@@ -49,8 +49,8 @@
         "total": 17,
         "race_time": "13:57",
         "race_meeting": "Punchestown",
-        "res": "PENDING",
-        "pos": 0,
+        "res": "WIN",
+        "pos": 1,
         "stake": 0.0,
         "returned": 0.0
       },
@@ -60,19 +60,8 @@
         "total": 21,
         "race_time": "14:04",
         "race_meeting": "Catterick",
-        "res": "PENDING",
-        "pos": 0,
-        "stake": 0.0,
-        "returned": 0.0
-      },
-      {
-        "horse": "Rangatira Jack",
-        "odds": "5/1",
-        "total": 27,
-        "race_time": "14:45",
-        "race_meeting": "Exeter",
-        "res": "PENDING",
-        "pos": 0,
+        "res": "PLACE",
+        "pos": 3,
         "stake": 0.0,
         "returned": 0.0
       },
@@ -5383,8 +5372,8 @@
           "profit": 0,
           "prof": -4.0,
           "total": 9,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 10
         },
         {
           "horse": "Wild Wild Wind",
@@ -5412,8 +5401,8 @@
           "profit": 0,
           "prof": -4.0,
           "total": 17,
-          "res": null,
-          "pos": 0
+          "res": "WIN",
+          "pos": 1
         },
         {
           "horse": "Rough And Tough",
@@ -5441,8 +5430,8 @@
           "profit": 0,
           "prof": -3.0,
           "total": 5,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 2
         },
         {
           "horse": "Lakota Blue",
@@ -5470,8 +5459,8 @@
           "profit": 0,
           "prof": -1.0,
           "total": 10,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 14
         },
         {
           "horse": "Diamond Dollar",
@@ -5499,8 +5488,8 @@
           "profit": 0,
           "prof": -8.0,
           "total": 9,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 11
         },
         {
           "horse": "Centaq",
@@ -5528,8 +5517,8 @@
           "profit": 0,
           "prof": -14.0,
           "total": 8,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 5
         },
         {
           "horse": "Convincing",
@@ -5557,8 +5546,8 @@
           "profit": 0,
           "prof": -8.0,
           "total": 8,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 13
         },
         {
           "horse": "Lizzymac",
@@ -5586,8 +5575,8 @@
           "profit": 5,
           "prof": 66.0,
           "total": 8,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 12
         },
         {
           "horse": "Slea Head",
@@ -5615,7 +5604,7 @@
           "profit": 0,
           "prof": -2.0,
           "total": 6,
-          "res": null,
+          "res": "LOSE",
           "pos": 0
         },
         {
@@ -5644,8 +5633,8 @@
           "profit": 0,
           "prof": -1.0,
           "total": 3,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 4
         },
         {
           "horse": "Zaryagle",
@@ -5673,8 +5662,8 @@
           "profit": 0,
           "prof": -2.5,
           "total": 6,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 3
         },
         {
           "horse": "Tsavo Park",
@@ -5702,8 +5691,8 @@
           "profit": 0,
           "prof": -8.0,
           "total": 7,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 6
         },
         {
           "horse": "Jack's Sister",
@@ -5731,8 +5720,8 @@
           "profit": 0,
           "prof": -7.0,
           "total": 5,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 7
         },
         {
           "horse": "Ballyteigue Bay",
@@ -5760,7 +5749,7 @@
           "profit": 0,
           "prof": -1.0,
           "total": 6,
-          "res": null,
+          "res": "LOSE",
           "pos": 0
         },
         {
@@ -5789,8 +5778,8 @@
           "profit": 0,
           "prof": -8.0,
           "total": 4,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 9
         },
         {
           "horse": "Eagle Doll",
@@ -5818,8 +5807,8 @@
           "profit": 0,
           "prof": -6.0,
           "total": 3,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 8
         }
       ]
     },
@@ -5860,8 +5849,8 @@
           "profit": 0,
           "prof": -9.5,
           "total": 17,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 5
         },
         {
           "horse": "No No Fizz",
@@ -5889,8 +5878,8 @@
           "profit": 0,
           "prof": -4.8,
           "total": 15,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 2
         },
         {
           "horse": "Riviera Walk",
@@ -5918,8 +5907,8 @@
           "profit": 0,
           "prof": -9.4,
           "total": 21,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 3
         },
         {
           "horse": "Milady Du Breuil",
@@ -5947,8 +5936,8 @@
           "profit": 0,
           "prof": -0.5,
           "total": 17,
-          "res": null,
-          "pos": 0
+          "res": "WIN",
+          "pos": 1
         },
         {
           "horse": "Eremenko",
@@ -5976,7 +5965,7 @@
           "profit": 0,
           "prof": 0.0,
           "total": 9,
-          "res": null,
+          "res": "LOSE",
           "pos": 0
         },
         {
@@ -6005,8 +5994,8 @@
           "profit": 0,
           "prof": -3.1,
           "total": 6,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 4
         },
         {
           "horse": "Kenny's Jewel",
@@ -6034,8 +6023,8 @@
           "profit": 5,
           "prof": 4.0,
           "total": 11,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 6
         },
         {
           "horse": "Avandra",
@@ -6063,7 +6052,7 @@
           "profit": 0,
           "prof": 0.0,
           "total": 5,
-          "res": null,
+          "res": "LOSE",
           "pos": 0
         }
       ]
@@ -6105,7 +6094,7 @@
           "profit": 0,
           "prof": -2.0,
           "total": 15,
-          "res": null,
+          "res": "LOSE",
           "pos": 0
         },
         {
@@ -6134,7 +6123,7 @@
           "profit": 0,
           "prof": -11.0,
           "total": 22,
-          "res": null,
+          "res": "LOSE",
           "pos": 0
         },
         {
@@ -6163,7 +6152,7 @@
           "profit": 0,
           "prof": -9.0,
           "total": 2,
-          "res": null,
+          "res": "LOSE",
           "pos": 0
         },
         {
@@ -6192,7 +6181,7 @@
           "profit": 0,
           "prof": 0.0,
           "total": 23,
-          "res": null,
+          "res": "LOSE",
           "pos": 0
         },
         {
@@ -6221,7 +6210,7 @@
           "profit": 0,
           "prof": -3.0,
           "total": 5,
-          "res": null,
+          "res": "LOSE",
           "pos": 0
         },
         {
@@ -6250,7 +6239,7 @@
           "profit": 0,
           "prof": -1.0,
           "total": 7,
-          "res": null,
+          "res": "LOSE",
           "pos": 0
         },
         {
@@ -6279,7 +6268,7 @@
           "profit": 0,
           "prof": -16.0,
           "total": 11,
-          "res": null,
+          "res": "LOSE",
           "pos": 0
         },
         {
@@ -6308,7 +6297,7 @@
           "profit": 0,
           "prof": -13.0,
           "total": 18,
-          "res": null,
+          "res": "LOSE",
           "pos": 0
         },
         {
@@ -6337,7 +6326,7 @@
           "profit": 0,
           "prof": -5.0,
           "total": 2,
-          "res": null,
+          "res": "LOSE",
           "pos": 0
         },
         {
@@ -6366,7 +6355,7 @@
           "profit": 0,
           "prof": -9.4,
           "total": 9,
-          "res": null,
+          "res": "LOSE",
           "pos": 0
         },
         {
@@ -6395,7 +6384,7 @@
           "profit": 0,
           "prof": -11.0,
           "total": 6,
-          "res": null,
+          "res": "LOSE",
           "pos": 0
         },
         {
@@ -6424,7 +6413,7 @@
           "profit": 0,
           "prof": -3.0,
           "total": 10,
-          "res": null,
+          "res": "LOSE",
           "pos": 0
         },
         {
@@ -6453,7 +6442,7 @@
           "profit": 0,
           "prof": -3.0,
           "total": 8,
-          "res": null,
+          "res": "LOSE",
           "pos": 0
         },
         {
@@ -6482,7 +6471,7 @@
           "profit": 5,
           "prof": 1.0,
           "total": 7,
-          "res": null,
+          "res": "LOSE",
           "pos": 0
         },
         {
@@ -6511,7 +6500,7 @@
           "profit": 0,
           "prof": -19.0,
           "total": 5,
-          "res": null,
+          "res": "LOSE",
           "pos": 0
         },
         {
@@ -6540,7 +6529,7 @@
           "profit": 0,
           "prof": -2.0,
           "total": 3,
-          "res": null,
+          "res": "LOSE",
           "pos": 0
         },
         {
@@ -6569,7 +6558,7 @@
           "profit": 0,
           "prof": 0.0,
           "total": 3,
-          "res": null,
+          "res": "LOSE",
           "pos": 0
         },
         {
@@ -6598,7 +6587,7 @@
           "profit": 0,
           "prof": -9.0,
           "total": 2,
-          "res": null,
+          "res": "LOSE",
           "pos": 0
         }
       ]
@@ -6987,251 +6976,6 @@
           "tcj": 0,
           "profit": 0,
           "prof": -5.0,
-          "total": 2,
-          "res": null,
-          "pos": 0
-        }
-      ]
-    },
-    {
-      "time": "14:45",
-      "meeting": "Exeter",
-      "name": "PricedUp Boosts And BOG Handicap Chase",
-      "class": "5",
-      "distance": "2m 3f 48y",
-      "going": "Good-good to firm in places",
-      "n": 8,
-      "top_horse": "Rangatira Jack",
-      "top_total": 27,
-      "runners": [
-        {
-          "horse": "Kingcormac",
-          "cloth": 1,
-          "odds": "5/2",
-          "tf": 3,
-          "rp": 2,
-          "rpr": 99,
-          "fav_rank": 2,
-          "fav": 7,
-          "cd": 10,
-          "cd_kind": "cd",
-          "jk": 0,
-          "jkw": [
-            1,
-            1
-          ],
-          "tr": 0,
-          "trw": [
-            0,
-            0
-          ],
-          "tct": 0,
-          "tcj": 0,
-          "profit": 0,
-          "prof": -6.0,
-          "total": 22,
-          "res": null,
-          "pos": 0
-        },
-        {
-          "horse": "Universal Secret",
-          "cloth": 2,
-          "odds": "9/4",
-          "tf": 4,
-          "rp": 5,
-          "rpr": 106,
-          "fav_rank": 1,
-          "fav": 10,
-          "cd": 0,
-          "cd_kind": "",
-          "jk": 0,
-          "jkw": [
-            0,
-            0
-          ],
-          "tr": 0,
-          "trw": [
-            0,
-            0
-          ],
-          "tct": 0,
-          "tcj": 0,
-          "profit": 0,
-          "prof": 0.0,
-          "total": 19,
-          "res": null,
-          "pos": 0
-        },
-        {
-          "horse": "Mountain Port",
-          "cloth": 3,
-          "odds": "12/1",
-          "tf": 2,
-          "rp": 0,
-          "rpr": 94,
-          "fav_rank": null,
-          "fav": 0,
-          "cd": 0,
-          "cd_kind": "",
-          "jk": 0,
-          "jkw": [
-            1,
-            1
-          ],
-          "tr": 0,
-          "trw": [
-            1,
-            1
-          ],
-          "tct": 0,
-          "tcj": 0,
-          "profit": 5,
-          "prof": 3.0,
-          "total": 7,
-          "res": null,
-          "pos": 0
-        },
-        {
-          "horse": "Lelant",
-          "cloth": 4,
-          "odds": "8/1",
-          "tf": 2,
-          "rp": 1,
-          "rpr": 97,
-          "fav_rank": 4,
-          "fav": 3,
-          "cd": 0,
-          "cd_kind": "",
-          "jk": 0,
-          "jkw": [
-            0,
-            0
-          ],
-          "tr": 0,
-          "trw": [
-            0,
-            0
-          ],
-          "tct": 0,
-          "tcj": 0,
-          "profit": 0,
-          "prof": -16.0,
-          "total": 6,
-          "res": null,
-          "pos": 0
-        },
-        {
-          "horse": "Rangatira Jack",
-          "cloth": 5,
-          "odds": "5/1",
-          "tf": 3,
-          "rp": 4,
-          "rpr": 104,
-          "fav_rank": 3,
-          "fav": 5,
-          "cd": 10,
-          "cd_kind": "cd",
-          "jk": 0,
-          "jkw": [
-            0,
-            1
-          ],
-          "tr": 0,
-          "trw": [
-            0,
-            1
-          ],
-          "tct": 0,
-          "tcj": 0,
-          "profit": 5,
-          "prof": 24.0,
-          "total": 27,
-          "res": null,
-          "pos": 0
-        },
-        {
-          "horse": "L'empire Vert",
-          "cloth": 6,
-          "odds": "12/1",
-          "tf": 2,
-          "rp": 2,
-          "rpr": 99,
-          "fav_rank": null,
-          "fav": 0,
-          "cd": 5,
-          "cd_kind": "dist",
-          "jk": 3,
-          "jkw": [
-            2,
-            4
-          ],
-          "tr": 0,
-          "trw": [
-            0,
-            0
-          ],
-          "tct": 0,
-          "tcj": 0,
-          "profit": 0,
-          "prof": -6.0,
-          "total": 12,
-          "res": null,
-          "pos": 0
-        },
-        {
-          "horse": "Georges Street",
-          "cloth": 7,
-          "odds": "8/1",
-          "tf": 5,
-          "rp": 3,
-          "rpr": 101,
-          "fav_rank": 5,
-          "fav": 0,
-          "cd": 0,
-          "cd_kind": "",
-          "jk": 0,
-          "jkw": [
-            1,
-            1
-          ],
-          "tr": 0,
-          "trw": [
-            0,
-            0
-          ],
-          "tct": 0,
-          "tcj": 0,
-          "profit": 0,
-          "prof": -1.0,
-          "total": 8,
-          "res": null,
-          "pos": 0
-        },
-        {
-          "horse": "Senor Diaz",
-          "cloth": 8,
-          "odds": "25/1",
-          "tf": 2,
-          "rp": 0,
-          "rpr": 88,
-          "fav_rank": null,
-          "fav": 0,
-          "cd": 0,
-          "cd_kind": "",
-          "jk": 0,
-          "jkw": [
-            0,
-            0
-          ],
-          "tr": 0,
-          "trw": [
-            0,
-            0
-          ],
-          "tct": 0,
-          "tcj": 0,
-          "profit": 0,
-          "prof": -2.0,
           "total": 2,
           "res": null,
           "pos": 0
