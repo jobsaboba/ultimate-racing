@@ -1,6 +1,6 @@
 {
   "date": "2026-12-17",
-  "generated": "2026-12-17T18:32:02+00:00",
+  "generated": "2026-12-17T19:02:32+00:00",
   "max": 55,
   "money": {
     "bank_start": -0.05,
@@ -9513,8 +9513,8 @@
           "profit": 5,
           "prof": 17.1,
           "total": 16,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 6
         },
         {
           "horse": "Commander Of Life",
@@ -9542,8 +9542,8 @@
           "profit": 0,
           "prof": -5.0,
           "total": 21,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 4
         },
         {
           "horse": "Metaverse",
@@ -9571,8 +9571,8 @@
           "profit": 0,
           "prof": -1.0,
           "total": 7,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 8
         },
         {
           "horse": "El Presidente",
@@ -9600,8 +9600,8 @@
           "profit": 5,
           "prof": 23.5,
           "total": 30,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 2
         },
         {
           "horse": "Reciprocated",
@@ -9629,8 +9629,8 @@
           "profit": 5,
           "prof": 30.0,
           "total": 18,
-          "res": null,
-          "pos": 0
+          "res": "WIN",
+          "pos": 1
         },
         {
           "horse": "Enricher",
@@ -9658,8 +9658,8 @@
           "profit": 5,
           "prof": 5.0,
           "total": 19,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 3
         },
         {
           "horse": "Kanishka",
@@ -9687,8 +9687,8 @@
           "profit": 5,
           "prof": 7.0,
           "total": 15,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 5
         },
         {
           "horse": "Missmisfortune",
@@ -9716,8 +9716,8 @@
           "profit": 0,
           "prof": -8.0,
           "total": 13,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 7
         }
       ]
     },
