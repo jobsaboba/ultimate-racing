@@ -1,6 +1,6 @@
 {
   "date": "2026-12-17",
-  "generated": "2026-12-17T20:31:50+00:00",
+  "generated": "2026-12-17T21:01:46+00:00",
   "max": 55,
   "money": {
     "bank_start": -0.05,
@@ -10031,7 +10031,7 @@
       "class": "5",
       "distance": "1m 2f",
       "going": "Standard",
-      "n": 10,
+      "n": 9,
       "top_horse": "Exotic Baby",
       "top_total": 30,
       "runners": [
@@ -10061,8 +10061,8 @@
           "profit": 0,
           "prof": -17.0,
           "total": 13,
-          "res": null,
-          "pos": 0
+          "res": "WIN",
+          "pos": 1
         },
         {
           "horse": "Meet Me In Meraki",
@@ -10090,8 +10090,8 @@
           "profit": 0,
           "prof": -9.0,
           "total": 12,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 6
         },
         {
           "horse": "Expound",
@@ -10119,8 +10119,8 @@
           "profit": 0,
           "prof": -4.0,
           "total": 7,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 9
         },
         {
           "horse": "Look Back Smiling",
@@ -10148,8 +10148,8 @@
           "profit": 0,
           "prof": 0.0,
           "total": 6,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 8
         },
         {
           "horse": "Exotic Baby",
@@ -10177,8 +10177,8 @@
           "profit": 5,
           "prof": 6.2,
           "total": 30,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 4
         },
         {
           "horse": "Train In Vain",
@@ -10206,8 +10206,8 @@
           "profit": 5,
           "prof": 11.8,
           "total": 24,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 2
         },
         {
           "horse": "Romance Spirit",
@@ -10235,8 +10235,8 @@
           "profit": 5,
           "prof": 11.8,
           "total": 15,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 7
         },
         {
           "horse": "Marhaba The Champ",
@@ -10264,8 +10264,8 @@
           "profit": 0,
           "prof": 0.0,
           "total": 7,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 5
         },
         {
           "horse": "Lucky Luna",
@@ -10293,37 +10293,8 @@
           "profit": 5,
           "prof": 36.8,
           "total": 17,
-          "res": null,
-          "pos": 0
-        },
-        {
-          "horse": "City Of Kings",
-          "cloth": 10,
-          "odds": "66/1",
-          "tf": 1,
-          "rp": 0,
-          "rpr": null,
-          "fav_rank": null,
-          "fav": 0,
-          "cd": 0,
-          "cd_kind": "",
-          "jk": 0,
-          "jkw": [
-            0,
-            0
-          ],
-          "tr": 0,
-          "trw": [
-            1,
-            2
-          ],
-          "tct": 0,
-          "tcj": 0,
-          "profit": 5,
-          "prof": 6.2,
-          "total": 6,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 3
         }
       ]
     }
