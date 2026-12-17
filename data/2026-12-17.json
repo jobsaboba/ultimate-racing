@@ -1,6 +1,6 @@
 {
   "date": "2026-12-17",
-  "generated": "2026-12-17T14:31:48+00:00",
+  "generated": "2026-12-17T15:01:39+00:00",
   "max": 55,
   "money": {
     "bank_start": -0.05,
@@ -8,7 +8,7 @@
     "staked": 0.0,
     "returned": 0.0,
     "bank_after": -0.05,
-    "skipped": 23,
+    "skipped": 22,
     "bets": [
       {
         "horse": "Deep Sleep",
@@ -6629,8 +6629,8 @@
           "profit": 0,
           "prof": -7.6,
           "total": 28,
-          "res": null,
-          "pos": 0
+          "res": "WIN",
+          "pos": 1
         },
         {
           "horse": "Are You There",
@@ -6658,8 +6658,8 @@
           "profit": 5,
           "prof": 8.5,
           "total": 11,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 4
         },
         {
           "horse": "Powerful Paddy",
@@ -6687,7 +6687,7 @@
           "profit": 0,
           "prof": -3.0,
           "total": 16,
-          "res": null,
+          "res": "LOSE",
           "pos": 0
         },
         {
@@ -6716,8 +6716,8 @@
           "profit": 0,
           "prof": -5.0,
           "total": 16,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 2
         },
         {
           "horse": "Rio Doce",
@@ -6745,8 +6745,8 @@
           "profit": 0,
           "prof": 0.0,
           "total": 6,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 6
         },
         {
           "horse": "Shuil Gealanta",
@@ -6774,8 +6774,8 @@
           "profit": 0,
           "prof": -3.0,
           "total": 3,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 9
         },
         {
           "horse": "Bonnie Gold",
@@ -6803,8 +6803,8 @@
           "profit": 0,
           "prof": -19.5,
           "total": 8,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 3
         },
         {
           "horse": "Port Mor",
@@ -6832,7 +6832,7 @@
           "profit": 0,
           "prof": -2.0,
           "total": 6,
-          "res": null,
+          "res": "LOSE",
           "pos": 0
         },
         {
@@ -6861,8 +6861,8 @@
           "profit": 0,
           "prof": 0.0,
           "total": 5,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 7
         },
         {
           "horse": "Creevybeg",
@@ -6890,7 +6890,7 @@
           "profit": 0,
           "prof": -5.0,
           "total": 1,
-          "res": null,
+          "res": "LOSE",
           "pos": 0
         },
         {
@@ -6919,8 +6919,8 @@
           "profit": 0,
           "prof": -3.0,
           "total": 1,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 8
         },
         {
           "horse": "Miss Bo Peep",
@@ -6948,7 +6948,7 @@
           "profit": 0,
           "prof": -5.0,
           "total": 2,
-          "res": null,
+          "res": "LOSE",
           "pos": 0
         },
         {
@@ -6977,8 +6977,8 @@
           "profit": 0,
           "prof": -5.0,
           "total": 2,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 5
         }
       ]
     },
@@ -7019,7 +7019,7 @@
           "profit": 0,
           "prof": -1.0,
           "total": 7,
-          "res": null,
+          "res": "LOSE",
           "pos": 0
         },
         {
@@ -7048,7 +7048,7 @@
           "profit": 0,
           "prof": -16.0,
           "total": 9,
-          "res": null,
+          "res": "LOSE",
           "pos": 0
         },
         {
@@ -7077,8 +7077,8 @@
           "profit": 0,
           "prof": -3.0,
           "total": 25,
-          "res": null,
-          "pos": 0
+          "res": "WIN",
+          "pos": 1
         },
         {
           "horse": "Elfride",
@@ -7106,7 +7106,7 @@
           "profit": 0,
           "prof": -8.0,
           "total": 2,
-          "res": null,
+          "res": "LOSE",
           "pos": 0
         },
         {
@@ -7135,8 +7135,8 @@
           "profit": 5,
           "prof": 57.0,
           "total": 13,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 3
         },
         {
           "horse": "Tottie's Moon",
@@ -7164,7 +7164,7 @@
           "profit": 0,
           "prof": -9.0,
           "total": 11,
-          "res": null,
+          "res": "LOSE",
           "pos": 0
         },
         {
@@ -7193,7 +7193,7 @@
           "profit": 0,
           "prof": -2.0,
           "total": 10,
-          "res": null,
+          "res": "LOSE",
           "pos": 0
         },
         {
@@ -7222,8 +7222,8 @@
           "profit": 5,
           "prof": 1.0,
           "total": 17,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 4
         },
         {
           "horse": "Nowherenearmilan",
@@ -7251,7 +7251,7 @@
           "profit": 0,
           "prof": -19.0,
           "total": 2,
-          "res": null,
+          "res": "LOSE",
           "pos": 0
         },
         {
@@ -7280,7 +7280,7 @@
           "profit": 0,
           "prof": -19.0,
           "total": 6,
-          "res": null,
+          "res": "LOSE",
           "pos": 0
         },
         {
@@ -7309,8 +7309,8 @@
           "profit": 0,
           "prof": -1.0,
           "total": 11,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 2
         },
         {
           "horse": "Roberta Bishop",
@@ -7338,7 +7338,7 @@
           "profit": 0,
           "prof": -3.0,
           "total": 2,
-          "res": null,
+          "res": "LOSE",
           "pos": 0
         }
       ]
@@ -8682,251 +8682,6 @@
           "profit": 0,
           "prof": -5.0,
           "total": 1,
-          "res": null,
-          "pos": 0
-        }
-      ]
-    },
-    {
-      "time": "15:27",
-      "meeting": "Punchestown",
-      "name": "Merry Christmas From All At Matchbook Flat Race",
-      "class": "",
-      "distance": "1m 7f 170y",
-      "going": "Yielding to soft",
-      "n": 8,
-      "top_horse": "Airforce Marshal",
-      "top_total": 23,
-      "runners": [
-        {
-          "horse": "Order Of The King",
-          "cloth": 1,
-          "odds": "12/1",
-          "tf": 3,
-          "rp": 2,
-          "rpr": 97,
-          "fav_rank": 5,
-          "fav": 0,
-          "cd": 0,
-          "cd_kind": "",
-          "jk": 0,
-          "jkw": [
-            0,
-            0
-          ],
-          "tr": 0,
-          "trw": [
-            0,
-            0
-          ],
-          "tct": 0,
-          "tcj": 0,
-          "profit": 0,
-          "prof": -2.0,
-          "total": 5,
-          "res": null,
-          "pos": 0
-        },
-        {
-          "horse": "Airforce Marshal",
-          "cloth": 2,
-          "odds": "7/4",
-          "tf": 5,
-          "rp": 5,
-          "rpr": 107,
-          "fav_rank": 1,
-          "fav": 10,
-          "cd": 0,
-          "cd_kind": "",
-          "jk": 0,
-          "jkw": [
-            0,
-            0
-          ],
-          "tr": 3,
-          "trw": [
-            1,
-            3
-          ],
-          "tct": 0,
-          "tcj": 0,
-          "profit": 0,
-          "prof": -19.5,
-          "total": 23,
-          "res": null,
-          "pos": 0
-        },
-        {
-          "horse": "Native Deal",
-          "cloth": 3,
-          "odds": "5/2",
-          "tf": 4,
-          "rp": 4,
-          "rpr": 105,
-          "fav_rank": 2,
-          "fav": 7,
-          "cd": 0,
-          "cd_kind": "",
-          "jk": 0,
-          "jkw": [
-            0,
-            0
-          ],
-          "tr": 0,
-          "trw": [
-            0,
-            0
-          ],
-          "tct": 0,
-          "tcj": 0,
-          "profit": 0,
-          "prof": -5.0,
-          "total": 15,
-          "res": null,
-          "pos": 0
-        },
-        {
-          "horse": "Quinlan",
-          "cloth": 4,
-          "odds": "9/2",
-          "tf": 3,
-          "rp": 0,
-          "rpr": null,
-          "fav_rank": 3,
-          "fav": 5,
-          "cd": 0,
-          "cd_kind": "",
-          "jk": 0,
-          "jkw": [
-            0,
-            0
-          ],
-          "tr": 5,
-          "trw": [
-            3,
-            3
-          ],
-          "tct": 0,
-          "tcj": 0,
-          "profit": 5,
-          "prof": 31.0,
-          "total": 18,
-          "res": null,
-          "pos": 0
-        },
-        {
-          "horse": "The Gloves Are Off",
-          "cloth": 5,
-          "odds": "5/1",
-          "tf": 4,
-          "rp": 1,
-          "rpr": 86,
-          "fav_rank": 4,
-          "fav": 3,
-          "cd": 0,
-          "cd_kind": "",
-          "jk": 0,
-          "jkw": [
-            0,
-            0
-          ],
-          "tr": 0,
-          "trw": [
-            1,
-            1
-          ],
-          "tct": 0,
-          "tcj": 0,
-          "profit": 0,
-          "prof": -2.0,
-          "total": 8,
-          "res": null,
-          "pos": 0
-        },
-        {
-          "horse": "Moot Hall",
-          "cloth": 6,
-          "odds": "16/1",
-          "tf": 3,
-          "rp": 3,
-          "rpr": 100,
-          "fav_rank": null,
-          "fav": 0,
-          "cd": 0,
-          "cd_kind": "",
-          "jk": 0,
-          "jkw": [
-            0,
-            0
-          ],
-          "tr": 0,
-          "trw": [
-            0,
-            0
-          ],
-          "tct": 0,
-          "tcj": 0,
-          "profit": 0,
-          "prof": -2.0,
-          "total": 6,
-          "res": null,
-          "pos": 0
-        },
-        {
-          "horse": "Abel To Run",
-          "cloth": 7,
-          "odds": "16/1",
-          "tf": 2,
-          "rp": 0,
-          "rpr": null,
-          "fav_rank": null,
-          "fav": 0,
-          "cd": 0,
-          "cd_kind": "",
-          "jk": 0,
-          "jkw": [
-            0,
-            0
-          ],
-          "tr": 0,
-          "trw": [
-            0,
-            0
-          ],
-          "tct": 0,
-          "tcj": 0,
-          "profit": 0,
-          "prof": -5.0,
-          "total": 2,
-          "res": null,
-          "pos": 0
-        },
-        {
-          "horse": "Cappacurry Khan",
-          "cloth": 8,
-          "odds": "33/1",
-          "tf": 2,
-          "rp": 0,
-          "rpr": null,
-          "fav_rank": null,
-          "fav": 0,
-          "cd": 0,
-          "cd_kind": "",
-          "jk": 0,
-          "jkw": [
-            0,
-            0
-          ],
-          "tr": 0,
-          "trw": [
-            0,
-            0
-          ],
-          "tct": 0,
-          "tcj": 0,
-          "profit": 0,
-          "prof": -1.0,
-          "total": 2,
           "res": null,
           "pos": 0
         }
