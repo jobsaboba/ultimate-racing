@@ -1,6 +1,6 @@
 {
   "date": "2026-12-17",
-  "generated": "2026-12-17T18:01:44+00:00",
+  "generated": "2026-12-17T18:32:02+00:00",
   "max": 55,
   "money": {
     "bank_start": -0.05,
@@ -9210,8 +9210,8 @@
           "profit": 0,
           "prof": -3.0,
           "total": 20,
-          "res": null,
-          "pos": 0
+          "res": "WIN",
+          "pos": 1
         },
         {
           "horse": "Chedi",
@@ -9239,8 +9239,8 @@
           "profit": 5,
           "prof": 9.0,
           "total": 8,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 6
         },
         {
           "horse": "Milky Way Kid",
@@ -9268,8 +9268,8 @@
           "profit": 5,
           "prof": 11.8,
           "total": 16,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 5
         },
         {
           "horse": "True Knight",
@@ -9297,8 +9297,8 @@
           "profit": 5,
           "prof": 96.0,
           "total": 7,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 9
         },
         {
           "horse": "Solar Major",
@@ -9326,8 +9326,8 @@
           "profit": 0,
           "prof": -2.8,
           "total": 19,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 2
         },
         {
           "horse": "Sir Digsby",
@@ -9355,8 +9355,8 @@
           "profit": 0,
           "prof": -2.0,
           "total": 2,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 8
         },
         {
           "horse": "Son Of Vega",
@@ -9384,8 +9384,8 @@
           "profit": 5,
           "prof": 3.0,
           "total": 13,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 3
         },
         {
           "horse": "Voyager One",
@@ -9413,8 +9413,8 @@
           "profit": 0,
           "prof": -2.0,
           "total": 8,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 4
         },
         {
           "horse": "Good Bye Girl",
@@ -9442,8 +9442,8 @@
           "profit": 0,
           "prof": -4.5,
           "total": 7,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 7
         },
         {
           "horse": "Rosewood Boy",
@@ -9471,8 +9471,8 @@
           "profit": 0,
           "prof": 0.0,
           "total": 5,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 10
         }
       ]
     },
