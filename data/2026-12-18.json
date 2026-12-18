@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "generated": "2026-12-18T18:01:32+00:00",
+  "generated": "2026-12-18T18:31:38+00:00",
   "max": 55,
   "money": {
     "bank_start": -0.05,
@@ -181,8 +181,8 @@
         "total": 23,
         "race_time": "18:00",
         "race_meeting": "Newcastle",
-        "res": "PENDING",
-        "pos": 0,
+        "res": "PLACE",
+        "pos": 3,
         "stake": 0.0,
         "returned": 0.0
       },
@@ -192,8 +192,8 @@
         "total": 29,
         "race_time": "18:20",
         "race_meeting": "Dundalk",
-        "res": "PENDING",
-        "pos": 0,
+        "res": "LOSE",
+        "pos": 10,
         "stake": 0.0,
         "returned": 0.0
       },
@@ -8450,8 +8450,8 @@
           "profit": 0,
           "prof": -7.5,
           "total": 23,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 5
         },
         {
           "horse": "Midnight Lion",
@@ -8479,8 +8479,8 @@
           "profit": 0,
           "prof": -12.0,
           "total": 15,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 10
         },
         {
           "horse": "Cavallo Pazzo",
@@ -8508,8 +8508,8 @@
           "profit": 5,
           "prof": 12.0,
           "total": 15,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 7
         },
         {
           "horse": "Tolstoy",
@@ -8537,8 +8537,8 @@
           "profit": 0,
           "prof": -4.0,
           "total": 16,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 8
         },
         {
           "horse": "Benacre",
@@ -8566,8 +8566,8 @@
           "profit": 5,
           "prof": 20.5,
           "total": 18,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 4
         },
         {
           "horse": "Anthropologist",
@@ -8595,8 +8595,8 @@
           "profit": 0,
           "prof": -8.0,
           "total": 23,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 3
         },
         {
           "horse": "Nepal",
@@ -8624,8 +8624,8 @@
           "profit": 5,
           "prof": 11.5,
           "total": 19,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 12
         },
         {
           "horse": "Walsingham",
@@ -8653,8 +8653,8 @@
           "profit": 5,
           "prof": 1.2,
           "total": 14,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 2
         },
         {
           "horse": "Priapos",
@@ -8682,8 +8682,8 @@
           "profit": 0,
           "prof": -6.0,
           "total": 14,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 6
         },
         {
           "horse": "Moving Shadow",
@@ -8711,8 +8711,8 @@
           "profit": 0,
           "prof": -1.9,
           "total": 13,
-          "res": null,
-          "pos": 0
+          "res": "WIN",
+          "pos": 1
         },
         {
           "horse": "Hilltop",
@@ -8740,8 +8740,8 @@
           "profit": 0,
           "prof": -3.0,
           "total": 9,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 11
         },
         {
           "horse": "Circle Of Trust",
@@ -8769,8 +8769,8 @@
           "profit": 0,
           "prof": -3.0,
           "total": 4,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 9
         }
       ]
     },
@@ -8811,8 +8811,8 @@
           "profit": 5,
           "prof": 8.7,
           "total": 29,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 10
         },
         {
           "horse": "Wedding",
@@ -8840,8 +8840,8 @@
           "profit": 0,
           "prof": -1.0,
           "total": 15,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 3
         },
         {
           "horse": "Jabuti",
@@ -8869,8 +8869,8 @@
           "profit": 5,
           "prof": 8.7,
           "total": 10,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 13
         },
         {
           "horse": "Three Graces",
@@ -8898,8 +8898,8 @@
           "profit": 5,
           "prof": 33.5,
           "total": 20,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 9
         },
         {
           "horse": "Fleur De Provence",
@@ -8927,8 +8927,8 @@
           "profit": 0,
           "prof": -1.4,
           "total": 8,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 12
         },
         {
           "horse": "Transatlantico",
@@ -8956,8 +8956,8 @@
           "profit": 0,
           "prof": -5.0,
           "total": 3,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 11
         },
         {
           "horse": "Jeffnjoe",
@@ -8985,8 +8985,8 @@
           "profit": 5,
           "prof": 2.0,
           "total": 10,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 6
         },
         {
           "horse": "My Shayla",
@@ -9014,8 +9014,8 @@
           "profit": 0,
           "prof": -8.0,
           "total": 10,
-          "res": null,
-          "pos": 0
+          "res": "WIN",
+          "pos": 1
         },
         {
           "horse": "Staravina",
@@ -9043,8 +9043,8 @@
           "profit": 5,
           "prof": 33.5,
           "total": 11,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 7
         },
         {
           "horse": "The Kelvin",
@@ -9072,8 +9072,8 @@
           "profit": 0,
           "prof": -8.0,
           "total": 2,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 8
         },
         {
           "horse": "Marasi Bay",
@@ -9101,8 +9101,8 @@
           "profit": 0,
           "prof": -2.5,
           "total": 1,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 14
         },
         {
           "horse": "All About Noa",
@@ -9130,8 +9130,8 @@
           "profit": 0,
           "prof": 0.0,
           "total": 4,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 5
         },
         {
           "horse": "Heavenly Source",
@@ -9159,8 +9159,8 @@
           "profit": 5,
           "prof": 33.5,
           "total": 11,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 4
         },
         {
           "horse": "Cleasai",
@@ -9188,8 +9188,8 @@
           "profit": 5,
           "prof": 3.0,
           "total": 10,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 2
         }
       ]
     },
