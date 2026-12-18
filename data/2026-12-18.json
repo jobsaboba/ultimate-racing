@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "generated": "2026-12-18T19:31:32+00:00",
+  "generated": "2026-12-18T20:02:24+00:00",
   "max": 55,
   "money": {
     "bank_start": -0.05,
@@ -214,8 +214,8 @@
         "total": 29,
         "race_time": "19:30",
         "race_meeting": "Newcastle",
-        "res": "PENDING",
-        "pos": 0,
+        "res": "LOSE",
+        "pos": 5,
         "stake": 0.0,
         "returned": 0.0
       }
@@ -10645,8 +10645,8 @@
           "profit": 5,
           "prof": 12.6,
           "total": 22,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 8
         },
         {
           "horse": "Tees Spirit",
@@ -10674,8 +10674,8 @@
           "profit": 0,
           "prof": -1.0,
           "total": 17,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 10
         },
         {
           "horse": "Our Absent Friends",
@@ -10703,8 +10703,8 @@
           "profit": 0,
           "prof": -1.0,
           "total": 13,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 2
         },
         {
           "horse": "Paddy's Day",
@@ -10732,8 +10732,8 @@
           "profit": 0,
           "prof": -1.0,
           "total": 14,
-          "res": null,
-          "pos": 0
+          "res": "WIN",
+          "pos": 1
         },
         {
           "horse": "Beaumadier",
@@ -10761,8 +10761,8 @@
           "profit": 0,
           "prof": -1.0,
           "total": 16,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 11
         },
         {
           "horse": "Sports Coach",
@@ -10790,8 +10790,8 @@
           "profit": 0,
           "prof": -9.0,
           "total": 29,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 5
         },
         {
           "horse": "Venture Capital",
@@ -10819,8 +10819,8 @@
           "profit": 0,
           "prof": -2.0,
           "total": 12,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 9
         },
         {
           "horse": "Fierce",
@@ -10848,8 +10848,8 @@
           "profit": 0,
           "prof": -3.0,
           "total": 12,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 7
         },
         {
           "horse": "Changeofmind",
@@ -10877,8 +10877,8 @@
           "profit": 0,
           "prof": -4.0,
           "total": 21,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 12
         },
         {
           "horse": "Leading Times",
@@ -10906,8 +10906,8 @@
           "profit": 5,
           "prof": 47.0,
           "total": 15,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 3
         },
         {
           "horse": "Sea Cookie",
@@ -10935,8 +10935,8 @@
           "profit": 0,
           "prof": -14.0,
           "total": 8,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 6
         },
         {
           "horse": "Ashen",
@@ -10964,8 +10964,8 @@
           "profit": 0,
           "prof": -12.0,
           "total": 3,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 4
         },
         {
           "horse": "Jack The Bachelor",
@@ -10993,8 +10993,8 @@
           "profit": 0,
           "prof": -9.0,
           "total": 6,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 13
         }
       ]
     }
