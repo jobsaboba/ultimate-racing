@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "generated": "2026-12-18T13:01:31+00:00",
+  "generated": "2026-12-18T13:31:23+00:00",
   "max": 55,
   "money": {
     "bank_start": -0.05,
@@ -1317,7 +1317,7 @@
           "profit": 0,
           "prof": -11.8,
           "total": 15,
-          "res": null,
+          "res": "LOSE",
           "pos": 0
         },
         {
@@ -1346,8 +1346,8 @@
           "profit": 0,
           "prof": -2.4,
           "total": 10,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 10
         },
         {
           "horse": "I Heard A Rumour",
@@ -1375,8 +1375,8 @@
           "profit": 0,
           "prof": -42.5,
           "total": 33,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 3
         },
         {
           "horse": "Jaytee",
@@ -1404,8 +1404,8 @@
           "profit": 5,
           "prof": 7.2,
           "total": 23,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 6
         },
         {
           "horse": "Dillarchie",
@@ -1433,8 +1433,8 @@
           "profit": 0,
           "prof": -1.0,
           "total": 7,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 7
         },
         {
           "horse": "Presenting Milan",
@@ -1462,8 +1462,8 @@
           "profit": 0,
           "prof": -1.0,
           "total": 17,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 2
         },
         {
           "horse": "Circuit Breaker",
@@ -1491,7 +1491,7 @@
           "profit": 0,
           "prof": -12.4,
           "total": 3,
-          "res": null,
+          "res": "LOSE",
           "pos": 0
         },
         {
@@ -1520,8 +1520,8 @@
           "profit": 0,
           "prof": -0.5,
           "total": 8,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 4
         },
         {
           "horse": "Kingston Kid",
@@ -1549,7 +1549,7 @@
           "profit": 0,
           "prof": 0.0,
           "total": 1,
-          "res": null,
+          "res": "LOSE",
           "pos": 0
         },
         {
@@ -1578,7 +1578,7 @@
           "profit": 0,
           "prof": -2.0,
           "total": 2,
-          "res": null,
+          "res": "LOSE",
           "pos": 0
         },
         {
@@ -1607,7 +1607,7 @@
           "profit": 0,
           "prof": -12.2,
           "total": 20,
-          "res": null,
+          "res": "LOSE",
           "pos": 0
         },
         {
@@ -1636,8 +1636,8 @@
           "profit": 0,
           "prof": -3.0,
           "total": 4,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 8
         },
         {
           "horse": "Fanny Moon",
@@ -1665,8 +1665,8 @@
           "profit": 5,
           "prof": 5.0,
           "total": 12,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 5
         },
         {
           "horse": "Staff Sergeant Len",
@@ -1694,8 +1694,8 @@
           "profit": 0,
           "prof": -16.5,
           "total": 10,
-          "res": null,
-          "pos": 0
+          "res": "WIN",
+          "pos": 1
         },
         {
           "horse": "Dylans Moon",
@@ -1723,8 +1723,8 @@
           "profit": 0,
           "prof": -16.0,
           "total": 7,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 9
         }
       ]
     },
