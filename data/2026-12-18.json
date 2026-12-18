@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "generated": "2026-12-18T16:31:32+00:00",
+  "generated": "2026-12-18T17:01:28+00:00",
   "max": 55,
   "money": {
     "bank_start": -0.05,
@@ -6732,8 +6732,8 @@
           "profit": 0,
           "prof": -3.0,
           "total": 19,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 4
         },
         {
           "horse": "Mini Mac",
@@ -6761,8 +6761,8 @@
           "profit": 5,
           "prof": 3.9,
           "total": 43,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 6
         },
         {
           "horse": "Bay Breeze",
@@ -6790,8 +6790,8 @@
           "profit": 0,
           "prof": -8.0,
           "total": 8,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 7
         },
         {
           "horse": "Bad Habits",
@@ -6819,8 +6819,8 @@
           "profit": 0,
           "prof": -14.0,
           "total": 22,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 8
         },
         {
           "horse": "Phoenix Of Dreams",
@@ -6848,8 +6848,8 @@
           "profit": 0,
           "prof": -7.0,
           "total": 19,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 5
         },
         {
           "horse": "Packetofbiscuits",
@@ -6877,8 +6877,8 @@
           "profit": 5,
           "prof": 3.0,
           "total": 23,
-          "res": null,
-          "pos": 0
+          "res": "WIN",
+          "pos": 1
         },
         {
           "horse": "Stenmark",
@@ -6906,8 +6906,8 @@
           "profit": 5,
           "prof": 3.0,
           "total": 24,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 3
         },
         {
           "horse": "Maldevious",
@@ -6935,8 +6935,8 @@
           "profit": 0,
           "prof": -4.0,
           "total": 13,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 2
         },
         {
           "horse": "Ceo Stealth Mode",
@@ -6964,8 +6964,8 @@
           "profit": 0,
           "prof": -1.0,
           "total": 1,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 9
         }
       ]
     },
@@ -7006,7 +7006,7 @@
           "profit": 5,
           "prof": 2.0,
           "total": 28,
-          "res": null,
+          "res": "LOSE",
           "pos": 0
         },
         {
@@ -7035,7 +7035,7 @@
           "profit": 5,
           "prof": 19.0,
           "total": 25,
-          "res": null,
+          "res": "LOSE",
           "pos": 0
         },
         {
@@ -7064,8 +7064,8 @@
           "profit": 0,
           "prof": -7.0,
           "total": 21,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 2
         },
         {
           "horse": "The Mediator",
@@ -7093,7 +7093,7 @@
           "profit": 0,
           "prof": -8.5,
           "total": 12,
-          "res": null,
+          "res": "LOSE",
           "pos": 0
         },
         {
@@ -7122,7 +7122,7 @@
           "profit": 0,
           "prof": -16.1,
           "total": 20,
-          "res": null,
+          "res": "LOSE",
           "pos": 0
         },
         {
@@ -7151,7 +7151,7 @@
           "profit": 0,
           "prof": -3.0,
           "total": 2,
-          "res": null,
+          "res": "LOSE",
           "pos": 0
         },
         {
@@ -7180,7 +7180,7 @@
           "profit": 0,
           "prof": -9.0,
           "total": 7,
-          "res": null,
+          "res": "LOSE",
           "pos": 0
         },
         {
@@ -7209,7 +7209,7 @@
           "profit": 0,
           "prof": -7.0,
           "total": 9,
-          "res": null,
+          "res": "LOSE",
           "pos": 0
         },
         {
@@ -7238,7 +7238,7 @@
           "profit": 0,
           "prof": 0.0,
           "total": 8,
-          "res": null,
+          "res": "LOSE",
           "pos": 0
         },
         {
@@ -7267,7 +7267,7 @@
           "profit": 0,
           "prof": -1.8,
           "total": 11,
-          "res": null,
+          "res": "LOSE",
           "pos": 0
         },
         {
@@ -7296,7 +7296,7 @@
           "profit": 0,
           "prof": -7.0,
           "total": 4,
-          "res": null,
+          "res": "LOSE",
           "pos": 0
         },
         {
@@ -7325,8 +7325,8 @@
           "profit": 5,
           "prof": 49.0,
           "total": 10,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 4
         },
         {
           "horse": "Black Gem",
@@ -7354,8 +7354,8 @@
           "profit": 5,
           "prof": 31.0,
           "total": 13,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 3
         },
         {
           "horse": "Yogini",
@@ -7383,8 +7383,8 @@
           "profit": 0,
           "prof": -1.0,
           "total": 5,
-          "res": null,
-          "pos": 0
+          "res": "WIN",
+          "pos": 1
         }
       ]
     },
