@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "generated": "2026-12-18T15:31:25+00:00",
+  "generated": "2026-12-18T16:01:26+00:00",
   "max": 55,
   "money": {
     "bank_start": -0.05,
@@ -104,8 +104,8 @@
         "total": 27,
         "race_time": "15:30",
         "race_meeting": "Ascot",
-        "res": "PENDING",
-        "pos": 0,
+        "res": "PLACE",
+        "pos": 3,
         "stake": 0.0,
         "returned": 0.0
       },
@@ -115,8 +115,8 @@
         "total": 23,
         "race_time": "15:40",
         "race_meeting": "Southwell",
-        "res": "PENDING",
-        "pos": 0,
+        "res": "PLACE",
+        "pos": 3,
         "stake": 0.0,
         "returned": 0.0
       },
@@ -5404,8 +5404,8 @@
           "profit": 0,
           "prof": -0.7,
           "total": 27,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 3
         },
         {
           "horse": "Ballycrystal Boy",
@@ -5433,8 +5433,8 @@
           "profit": 5,
           "prof": 3.6,
           "total": 25,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 4
         },
         {
           "horse": "Orderly Watch",
@@ -5462,8 +5462,8 @@
           "profit": 5,
           "prof": 17.0,
           "total": 16,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 6
         },
         {
           "horse": "Colombe D'or",
@@ -5491,8 +5491,8 @@
           "profit": 0,
           "prof": -12.2,
           "total": 10,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 5
         },
         {
           "horse": "Don't Panic",
@@ -5520,8 +5520,8 @@
           "profit": 0,
           "prof": -9.0,
           "total": 18,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 2
         },
         {
           "horse": "Canty's Cove",
@@ -5549,8 +5549,8 @@
           "profit": 0,
           "prof": -2.4,
           "total": 7,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 9
         },
         {
           "horse": "Helios Forlonge",
@@ -5578,8 +5578,8 @@
           "profit": 0,
           "prof": -17.0,
           "total": 11,
-          "res": null,
-          "pos": 0
+          "res": "WIN",
+          "pos": 1
         },
         {
           "horse": "One For Snowy",
@@ -5607,8 +5607,8 @@
           "profit": 0,
           "prof": -5.0,
           "total": 7,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 8
         },
         {
           "horse": "Dennis's Honor",
@@ -5636,8 +5636,8 @@
           "profit": 0,
           "prof": -16.0,
           "total": 2,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 7
         }
       ]
     },
@@ -5678,8 +5678,8 @@
           "profit": 5,
           "prof": 10.8,
           "total": 20,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 5
         },
         {
           "horse": "Admiral Leach",
@@ -5707,8 +5707,8 @@
           "profit": 5,
           "prof": 95.0,
           "total": 11,
-          "res": null,
-          "pos": 0
+          "res": "WIN",
+          "pos": 1
         },
         {
           "horse": "Orfilia",
@@ -5736,8 +5736,8 @@
           "profit": 0,
           "prof": -6.0,
           "total": 15,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 9
         },
         {
           "horse": "Hello You Ten",
@@ -5765,8 +5765,8 @@
           "profit": 5,
           "prof": 62.5,
           "total": 23,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 3
         },
         {
           "horse": "Ten Of Clubs",
@@ -5794,8 +5794,8 @@
           "profit": 5,
           "prof": 62.5,
           "total": 13,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 14
         },
         {
           "horse": "Better Nature",
@@ -5823,8 +5823,8 @@
           "profit": 0,
           "prof": -2.5,
           "total": 13,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 12
         },
         {
           "horse": "Holliesthedollie",
@@ -5852,8 +5852,8 @@
           "profit": 0,
           "prof": -2.5,
           "total": 12,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 13
         },
         {
           "horse": "Sheephavenbay",
@@ -5881,8 +5881,8 @@
           "profit": 0,
           "prof": -1.4,
           "total": 12,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 6
         },
         {
           "horse": "Wintour",
@@ -5910,8 +5910,8 @@
           "profit": 0,
           "prof": -5.0,
           "total": 8,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 2
         },
         {
           "horse": "Harry Who",
@@ -5939,8 +5939,8 @@
           "profit": 5,
           "prof": 7.8,
           "total": 19,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 4
         },
         {
           "horse": "State Of America",
@@ -5968,8 +5968,8 @@
           "profit": 0,
           "prof": -5.0,
           "total": 3,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 8
         },
         {
           "horse": "Tidal Force",
@@ -5997,8 +5997,8 @@
           "profit": 0,
           "prof": -2.5,
           "total": 1,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 11
         },
         {
           "horse": "Halcon",
@@ -6026,8 +6026,8 @@
           "profit": 0,
           "prof": -8.0,
           "total": 2,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 7
         },
         {
           "horse": "Re Shardana",
@@ -6055,8 +6055,8 @@
           "profit": 5,
           "prof": 3.0,
           "total": 6,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 10
         }
       ]
     },
