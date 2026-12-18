@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "generated": "2026-12-18T16:01:26+00:00",
+  "generated": "2026-12-18T16:31:32+00:00",
   "max": 55,
   "money": {
     "bank_start": -0.05,
@@ -126,8 +126,8 @@
         "total": 19,
         "race_time": "16:10",
         "race_meeting": "Southwell",
-        "res": "PENDING",
-        "pos": 0,
+        "res": "PLACE",
+        "pos": 3,
         "stake": 0.0,
         "returned": 0.0
       },
@@ -6097,8 +6097,8 @@
           "profit": 0,
           "prof": -4.6,
           "total": 14,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 5
         },
         {
           "horse": "Bessie Smith",
@@ -6126,8 +6126,8 @@
           "profit": 0,
           "prof": -2.0,
           "total": 13,
-          "res": null,
-          "pos": 0
+          "res": "WIN",
+          "pos": 1
         },
         {
           "horse": "Costa Verde",
@@ -6155,8 +6155,8 @@
           "profit": 0,
           "prof": -4.0,
           "total": 6,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 6
         },
         {
           "horse": "Sassy Simone",
@@ -6184,8 +6184,8 @@
           "profit": 0,
           "prof": -2.1,
           "total": 17,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 4
         },
         {
           "horse": "Spell Catcher",
@@ -6213,8 +6213,8 @@
           "profit": 5,
           "prof": 34.8,
           "total": 19,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 3
         },
         {
           "horse": "Reeler",
@@ -6242,8 +6242,8 @@
           "profit": 0,
           "prof": 0.0,
           "total": 6,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 8
         },
         {
           "horse": "Dalanijujo Clan",
@@ -6271,8 +6271,8 @@
           "profit": 5,
           "prof": 5.0,
           "total": 10,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 2
         },
         {
           "horse": "Miracoli",
@@ -6300,8 +6300,8 @@
           "profit": 0,
           "prof": -1.0,
           "total": 3,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 7
         }
       ]
     },
@@ -6342,8 +6342,8 @@
           "profit": 0,
           "prof": -16.1,
           "total": 22,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 3
         },
         {
           "horse": "Scrap The Lot",
@@ -6371,8 +6371,8 @@
           "profit": 0,
           "prof": -9.0,
           "total": 8,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 8
         },
         {
           "horse": "Moyanna Castle",
@@ -6400,8 +6400,8 @@
           "profit": 0,
           "prof": -1.0,
           "total": 12,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 4
         },
         {
           "horse": "There's A Starman",
@@ -6429,8 +6429,8 @@
           "profit": 0,
           "prof": -1.0,
           "total": 8,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 6
         },
         {
           "horse": "Avista",
@@ -6458,8 +6458,8 @@
           "profit": 0,
           "prof": -4.0,
           "total": 7,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 10
         },
         {
           "horse": "Kilcullen",
@@ -6487,8 +6487,8 @@
           "profit": 0,
           "prof": -1.0,
           "total": 6,
-          "res": null,
-          "pos": 0
+          "res": "WIN",
+          "pos": 1
         },
         {
           "horse": "Marcescence",
@@ -6516,8 +6516,8 @@
           "profit": 0,
           "prof": -41.0,
           "total": 8,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 7
         },
         {
           "horse": "Father D",
@@ -6545,8 +6545,8 @@
           "profit": 0,
           "prof": -4.0,
           "total": 2,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 11
         },
         {
           "horse": "Flying Bryan",
@@ -6574,8 +6574,8 @@
           "profit": 0,
           "prof": -8.0,
           "total": 2,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 2
         },
         {
           "horse": "Lira Na Realta",
@@ -6603,8 +6603,8 @@
           "profit": 0,
           "prof": -6.0,
           "total": 2,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 9
         },
         {
           "horse": "Tairn",
@@ -6632,8 +6632,8 @@
           "profit": 0,
           "prof": -7.0,
           "total": 3,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 12
         },
         {
           "horse": "Nakota River",
@@ -6661,8 +6661,8 @@
           "profit": 0,
           "prof": 0.0,
           "total": 2,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 5
         },
         {
           "horse": "Ferronniere",
@@ -6690,8 +6690,8 @@
           "profit": 0,
           "prof": -1.8,
           "total": 1,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 13
         }
       ]
     },
