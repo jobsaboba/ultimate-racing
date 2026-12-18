@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "generated": "2026-12-18T17:01:28+00:00",
+  "generated": "2026-12-18T17:31:35+00:00",
   "max": 55,
   "money": {
     "bank_start": -0.05,
@@ -7425,8 +7425,8 @@
           "profit": 0,
           "prof": -7.0,
           "total": 18,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 2
         },
         {
           "horse": "Apache Outlaw",
@@ -7454,8 +7454,8 @@
           "profit": 0,
           "prof": -1.8,
           "total": 22,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 5
         },
         {
           "horse": "I'm Spartacus",
@@ -7483,8 +7483,8 @@
           "profit": 0,
           "prof": -2.0,
           "total": 7,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 10
         },
         {
           "horse": "Little Empire",
@@ -7512,8 +7512,8 @@
           "profit": 0,
           "prof": -2.5,
           "total": 18,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 8
         },
         {
           "horse": "I Bid You Ajou",
@@ -7541,8 +7541,8 @@
           "profit": 0,
           "prof": -9.0,
           "total": 14,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 7
         },
         {
           "horse": "Nikki Swango",
@@ -7570,8 +7570,8 @@
           "profit": 0,
           "prof": -2.0,
           "total": 16,
-          "res": null,
-          "pos": 0
+          "res": "WIN",
+          "pos": 1
         },
         {
           "horse": "Blue Anthem",
@@ -7599,8 +7599,8 @@
           "profit": 0,
           "prof": -2.0,
           "total": 9,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 3
         },
         {
           "horse": "Ninth Crusade",
@@ -7628,8 +7628,8 @@
           "profit": 5,
           "prof": 31.0,
           "total": 18,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 11
         },
         {
           "horse": "Cash Me",
@@ -7657,8 +7657,8 @@
           "profit": 5,
           "prof": 1.0,
           "total": 12,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 6
         },
         {
           "horse": "Isambard Kingdom",
@@ -7686,8 +7686,8 @@
           "profit": 0,
           "prof": -1.8,
           "total": 3,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 12
         },
         {
           "horse": "Leveraging",
@@ -7715,8 +7715,8 @@
           "profit": 5,
           "prof": 5.0,
           "total": 12,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 4
         },
         {
           "horse": "Andaman Fifty",
@@ -7744,8 +7744,8 @@
           "profit": 0,
           "prof": -5.0,
           "total": 2,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 9
         }
       ]
     },
