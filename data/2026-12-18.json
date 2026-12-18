@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "generated": "2026-12-18T17:31:35+00:00",
+  "generated": "2026-12-18T18:01:32+00:00",
   "max": 55,
   "money": {
     "bank_start": -0.05,
@@ -159,8 +159,8 @@
         "total": 40,
         "race_time": "17:40",
         "race_meeting": "Southwell",
-        "res": "PENDING",
-        "pos": 0,
+        "res": "LOSE",
+        "pos": 7,
         "stake": 0.0,
         "returned": 0.0
       },
@@ -170,8 +170,8 @@
         "total": 23,
         "race_time": "17:50",
         "race_meeting": "Dundalk",
-        "res": "PENDING",
-        "pos": 0,
+        "res": "LOSE",
+        "pos": 11,
         "stake": 0.0,
         "returned": 0.0
       },
@@ -7786,8 +7786,8 @@
           "profit": 5,
           "prof": 12.6,
           "total": 40,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 7
         },
         {
           "horse": "Mayo County",
@@ -7815,8 +7815,8 @@
           "profit": 5,
           "prof": 33.0,
           "total": 31,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 3
         },
         {
           "horse": "Sibyl Charm",
@@ -7844,8 +7844,8 @@
           "profit": 0,
           "prof": -28.8,
           "total": 16,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 8
         },
         {
           "horse": "Opal Storm",
@@ -7873,8 +7873,8 @@
           "profit": 0,
           "prof": -2.0,
           "total": 12,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 4
         },
         {
           "horse": "Insuspense",
@@ -7902,8 +7902,8 @@
           "profit": 0,
           "prof": -3.0,
           "total": 21,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 2
         },
         {
           "horse": "Duskaura",
@@ -7931,8 +7931,8 @@
           "profit": 0,
           "prof": -28.8,
           "total": 20,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 5
         },
         {
           "horse": "Storm Esme",
@@ -7960,8 +7960,8 @@
           "profit": 0,
           "prof": -8.0,
           "total": 12,
-          "res": null,
-          "pos": 0
+          "res": "WIN",
+          "pos": 1
         },
         {
           "horse": "Fair Y Isle",
@@ -7989,8 +7989,8 @@
           "profit": 0,
           "prof": -6.0,
           "total": 12,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 6
         }
       ]
     },
@@ -8031,8 +8031,8 @@
           "profit": 0,
           "prof": -1.8,
           "total": 19,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 8
         },
         {
           "horse": "Moyassr",
@@ -8060,8 +8060,8 @@
           "profit": 0,
           "prof": -2.0,
           "total": 21,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 6
         },
         {
           "horse": "Carrigans Grove",
@@ -8089,8 +8089,8 @@
           "profit": 5,
           "prof": 2.0,
           "total": 23,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 11
         },
         {
           "horse": "Coincidental Glory",
@@ -8118,8 +8118,8 @@
           "profit": 0,
           "prof": -2.0,
           "total": 15,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 9
         },
         {
           "horse": "Go Out",
@@ -8147,8 +8147,8 @@
           "profit": 0,
           "prof": -6.0,
           "total": 25,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 2
         },
         {
           "horse": "Goal Exceeded",
@@ -8176,8 +8176,8 @@
           "profit": 0,
           "prof": -2.0,
           "total": 15,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 4
         },
         {
           "horse": "Bishopton",
@@ -8205,8 +8205,8 @@
           "profit": 0,
           "prof": -5.0,
           "total": 17,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 7
         },
         {
           "horse": "Brewing",
@@ -8234,8 +8234,8 @@
           "profit": 0,
           "prof": -4.0,
           "total": 9,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 5
         },
         {
           "horse": "Jungle Ruler",
@@ -8263,8 +8263,8 @@
           "profit": 5,
           "prof": 6.0,
           "total": 20,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 13
         },
         {
           "horse": "Alfred Tennyson",
@@ -8292,8 +8292,8 @@
           "profit": 0,
           "prof": -1.8,
           "total": 11,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 3
         },
         {
           "horse": "Kullazain",
@@ -8321,8 +8321,8 @@
           "profit": 0,
           "prof": -1.8,
           "total": 4,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 12
         },
         {
           "horse": "Phantom Watch",
@@ -8350,8 +8350,8 @@
           "profit": 0,
           "prof": -2.0,
           "total": 7,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 14
         },
         {
           "horse": "Watch Tower",
@@ -8379,8 +8379,8 @@
           "profit": 0,
           "prof": -1.0,
           "total": 8,
-          "res": null,
-          "pos": 0
+          "res": "WIN",
+          "pos": 1
         },
         {
           "horse": "Time Bender",
@@ -8408,8 +8408,8 @@
           "profit": 5,
           "prof": 6.0,
           "total": 12,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 10
         }
       ]
     },
