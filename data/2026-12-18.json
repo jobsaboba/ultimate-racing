@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "generated": "2026-12-18T20:02:24+00:00",
+  "generated": "2026-12-18T20:31:45+00:00",
   "max": 55,
   "money": {
     "bank_start": -0.05,
@@ -8,7 +8,7 @@
     "staked": 0.0,
     "returned": 0.0,
     "bank_after": -0.05,
-    "skipped": 11,
+    "skipped": 13,
     "bets": [
       {
         "horse": "Burano Murano",
@@ -132,24 +132,13 @@
         "returned": 0.0
       },
       {
-        "horse": "Bull Shark",
-        "odds": "9/2",
-        "total": 25,
-        "race_time": "16:20",
-        "race_meeting": "Dundalk",
-        "res": "NR",
-        "pos": null,
-        "stake": 0.0,
-        "returned": 0.0
-      },
-      {
-        "horse": "Send Harry",
-        "odds": "3/1",
-        "total": 23,
+        "horse": "Apache Outlaw",
+        "odds": "6/1",
+        "total": 22,
         "race_time": "17:20",
         "race_meeting": "Dundalk",
-        "res": "NR",
-        "pos": null,
+        "res": "LOSE",
+        "pos": 5,
         "stake": 0.0,
         "returned": 0.0
       },
@@ -165,24 +154,13 @@
         "returned": 0.0
       },
       {
-        "horse": "Carrigans Grove",
-        "odds": "7/1",
-        "total": 23,
+        "horse": "Go Out",
+        "odds": "9/2",
+        "total": 25,
         "race_time": "17:50",
         "race_meeting": "Dundalk",
-        "res": "LOSE",
-        "pos": 11,
-        "stake": 0.0,
-        "returned": 0.0
-      },
-      {
-        "horse": "Anthropologist",
-        "odds": "5/1",
-        "total": 23,
-        "race_time": "18:00",
-        "race_meeting": "Newcastle",
         "res": "PLACE",
-        "pos": 3,
+        "pos": 2,
         "stake": 0.0,
         "returned": 0.0
       },
