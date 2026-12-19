@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "generated": "2026-12-19T14:01:28+00:00",
+  "generated": "2026-12-19T14:31:35+00:00",
   "max": 55,
   "money": {
     "bank_start": -0.05,
@@ -71,19 +71,8 @@
         "total": 29,
         "race_time": "14:09",
         "race_meeting": "Wolverhampton",
-        "res": "PENDING",
-        "pos": 0,
-        "stake": 0.0,
-        "returned": 0.0
-      },
-      {
-        "horse": "Ay Up Duck",
-        "odds": "3/1",
-        "total": 27,
-        "race_time": "14:47",
-        "race_meeting": "Wolverhampton",
-        "res": "PENDING",
-        "pos": 0,
+        "res": "PLACE",
+        "pos": 2,
         "stake": 0.0,
         "returned": 0.0
       },
@@ -4200,8 +4189,8 @@
           "profit": 0,
           "prof": -0.9,
           "total": 20,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 3
         },
         {
           "horse": "Mimas",
@@ -4229,8 +4218,8 @@
           "profit": 0,
           "prof": -3.1,
           "total": 9,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 8
         },
         {
           "horse": "You're Sensational",
@@ -4258,8 +4247,8 @@
           "profit": 0,
           "prof": -5.6,
           "total": 7,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 4
         },
         {
           "horse": "Diablesa",
@@ -4287,8 +4276,8 @@
           "profit": 5,
           "prof": 19.5,
           "total": 29,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 2
         },
         {
           "horse": "Fredegund",
@@ -4316,8 +4305,8 @@
           "profit": 0,
           "prof": -5.6,
           "total": 6,
-          "res": null,
-          "pos": 0
+          "res": "WIN",
+          "pos": 1
         },
         {
           "horse": "Alizette",
@@ -4345,8 +4334,8 @@
           "profit": 0,
           "prof": -3.1,
           "total": 9,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 7
         },
         {
           "horse": "Dancing In Shadows",
@@ -4374,8 +4363,8 @@
           "profit": 0,
           "prof": -5.0,
           "total": 8,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 9
         },
         {
           "horse": "Spring Of Zubayda",
@@ -4403,8 +4392,8 @@
           "profit": 0,
           "prof": -0.9,
           "total": 3,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 5
         },
         {
           "horse": "Stringalong",
@@ -4432,8 +4421,8 @@
           "profit": 0,
           "prof": -3.1,
           "total": 6,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 6
         }
       ]
     },
@@ -5131,258 +5120,13 @@
       ]
     },
     {
-      "time": "14:47",
-      "meeting": "Wolverhampton",
-      "name": "Midnite: Built For 2026 Not 2006 Handicap",
-      "class": "4",
-      "distance": "6f 20y",
-      "going": "Standard",
-      "n": 8,
-      "top_horse": "Methgal",
-      "top_total": 27,
-      "runners": [
-        {
-          "horse": "Methgal",
-          "cloth": 1,
-          "odds": "13/8",
-          "tf": 4,
-          "rp": 5,
-          "rpr": 91,
-          "fav_rank": 1,
-          "fav": 10,
-          "cd": 5,
-          "cd_kind": "dist",
-          "jk": 3,
-          "jkw": [
-            0,
-            3
-          ],
-          "tr": 0,
-          "trw": [
-            0,
-            0
-          ],
-          "tct": 0,
-          "tcj": 0,
-          "profit": 0,
-          "prof": -11.0,
-          "total": 27,
-          "res": null,
-          "pos": 0
-        },
-        {
-          "horse": "Zoulu Chief",
-          "cloth": 2,
-          "odds": "14/1",
-          "tf": 5,
-          "rp": 2,
-          "rpr": 88,
-          "fav_rank": null,
-          "fav": 0,
-          "cd": 10,
-          "cd_kind": "cd",
-          "jk": 0,
-          "jkw": [
-            1,
-            2
-          ],
-          "tr": 0,
-          "trw": [
-            0,
-            0
-          ],
-          "tct": 0,
-          "tcj": 0,
-          "profit": 0,
-          "prof": -3.0,
-          "total": 17,
-          "res": null,
-          "pos": 0
-        },
-        {
-          "horse": "Twilight Fun",
-          "cloth": 3,
-          "odds": "14/1",
-          "tf": 3,
-          "rp": 3,
-          "rpr": 89,
-          "fav_rank": null,
-          "fav": 0,
-          "cd": 5,
-          "cd_kind": "dist",
-          "jk": 0,
-          "jkw": [
-            0,
-            0
-          ],
-          "tr": 0,
-          "trw": [
-            0,
-            0
-          ],
-          "tct": 0,
-          "tcj": 0,
-          "profit": 0,
-          "prof": -5.0,
-          "total": 11,
-          "res": null,
-          "pos": 0
-        },
-        {
-          "horse": "Moving Force",
-          "cloth": 4,
-          "odds": "5/1",
-          "tf": 3,
-          "rp": 4,
-          "rpr": 90,
-          "fav_rank": 3,
-          "fav": 5,
-          "cd": 0,
-          "cd_kind": "",
-          "jk": 5,
-          "jkw": [
-            5,
-            12
-          ],
-          "tr": 0,
-          "trw": [
-            0,
-            1
-          ],
-          "tct": 0,
-          "tcj": 0,
-          "profit": 0,
-          "prof": -6.0,
-          "total": 17,
-          "res": null,
-          "pos": 0
-        },
-        {
-          "horse": "Logi Bear",
-          "cloth": 5,
-          "odds": "12/1",
-          "tf": 2,
-          "rp": 5,
-          "rpr": 91,
-          "fav_rank": 5,
-          "fav": 0,
-          "cd": 5,
-          "cd_kind": "dist",
-          "jk": 0,
-          "jkw": [
-            1,
-            2
-          ],
-          "tr": 0,
-          "trw": [
-            1,
-            1
-          ],
-          "tct": 0,
-          "tcj": 0,
-          "profit": 0,
-          "prof": -4.0,
-          "total": 12,
-          "res": null,
-          "pos": 0
-        },
-        {
-          "horse": "Betsen",
-          "cloth": 6,
-          "odds": "14/1",
-          "tf": 2,
-          "rp": 2,
-          "rpr": 88,
-          "fav_rank": null,
-          "fav": 0,
-          "cd": 5,
-          "cd_kind": "dist",
-          "jk": 0,
-          "jkw": [
-            0,
-            0
-          ],
-          "tr": 3,
-          "trw": [
-            2,
-            4
-          ],
-          "tct": 0,
-          "tcj": 0,
-          "profit": 0,
-          "prof": -34.8,
-          "total": 12,
-          "res": null,
-          "pos": 0
-        },
-        {
-          "horse": "Ay Up Duck",
-          "cloth": 7,
-          "odds": "3/1",
-          "tf": 3,
-          "rp": 2,
-          "rpr": 88,
-          "fav_rank": 2,
-          "fav": 7,
-          "cd": 5,
-          "cd_kind": "dist",
-          "jk": 0,
-          "jkw": [
-            1,
-            2
-          ],
-          "tr": 5,
-          "trw": [
-            3,
-            5
-          ],
-          "tct": 0,
-          "tcj": 0,
-          "profit": 5,
-          "prof": 18.6,
-          "total": 27,
-          "res": null,
-          "pos": 0
-        },
-        {
-          "horse": "Night Storm",
-          "cloth": 8,
-          "odds": "10/1",
-          "tf": 3,
-          "rp": 1,
-          "rpr": 87,
-          "fav_rank": 4,
-          "fav": 3,
-          "cd": 3,
-          "cd_kind": "crs",
-          "jk": 5,
-          "jkw": [
-            3,
-            7
-          ],
-          "tr": 0,
-          "trw": [
-            0,
-            0
-          ],
-          "tct": 0,
-          "tcj": 0,
-          "profit": 0,
-          "prof": -4.0,
-          "total": 15,
-          "res": null,
-          "pos": 0
-        }
-      ]
-    },
-    {
       "time": "14:55",
       "meeting": "Ascot",
       "name": "Howden Silver Cup Handicap Chase (Premier Handicap) (GBB Race)",
       "class": "1",
       "distance": "2m 7f 185y",
       "going": "Good",
-      "n": 13,
+      "n": 12,
       "top_horse": "Victtorino",
       "top_total": 33,
       "runners": [
@@ -5673,35 +5417,6 @@
           "profit": 0,
           "prof": -12.1,
           "total": 14,
-          "res": null,
-          "pos": 0
-        },
-        {
-          "horse": "Masaccio",
-          "cloth": 11,
-          "odds": "10/1",
-          "tf": 3,
-          "rp": 0,
-          "rpr": null,
-          "fav_rank": null,
-          "fav": 0,
-          "cd": 5,
-          "cd_kind": "dist",
-          "jk": 0,
-          "jkw": [
-            0,
-            1
-          ],
-          "tr": 0,
-          "trw": [
-            1,
-            1
-          ],
-          "tct": 0,
-          "tcj": 0,
-          "profit": 0,
-          "prof": -16.2,
-          "total": 8,
           "res": null,
           "pos": 0
         },
