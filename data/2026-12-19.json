@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "generated": "2026-12-19T18:31:35+00:00",
+  "generated": "2026-12-19T19:01:39+00:00",
   "max": 55,
   "money": {
     "bank_start": -0.05,
@@ -214,8 +214,8 @@
         "total": 39,
         "race_time": "18:45",
         "race_meeting": "Newcastle",
-        "res": "PENDING",
-        "pos": 0,
+        "res": "PLACE",
+        "pos": 2,
         "stake": 0.0,
         "returned": 0.0
       }
@@ -9904,8 +9904,8 @@
           "profit": 0,
           "prof": -11.0,
           "total": 13,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 8
         },
         {
           "horse": "Blazing Son",
@@ -9933,8 +9933,8 @@
           "profit": 0,
           "prof": -5.0,
           "total": 22,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 3
         },
         {
           "horse": "The Green Man",
@@ -9962,8 +9962,8 @@
           "profit": 0,
           "prof": -9.0,
           "total": 17,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 9
         },
         {
           "horse": "Lumenbourg",
@@ -9991,8 +9991,8 @@
           "profit": 0,
           "prof": -3.0,
           "total": 18,
-          "res": null,
-          "pos": 0
+          "res": "WIN",
+          "pos": 1
         },
         {
           "horse": "Dark Kestrel",
@@ -10020,8 +10020,8 @@
           "profit": 0,
           "prof": -9.0,
           "total": 9,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 6
         },
         {
           "horse": "Havanagreattime",
@@ -10049,8 +10049,8 @@
           "profit": 0,
           "prof": -16.0,
           "total": 19,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 7
         },
         {
           "horse": "Woolridge",
@@ -10078,8 +10078,8 @@
           "profit": 5,
           "prof": 53.0,
           "total": 39,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 2
         },
         {
           "horse": "Pit Boss",
@@ -10107,8 +10107,8 @@
           "profit": 0,
           "prof": -2.0,
           "total": 17,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 5
         },
         {
           "horse": "East Tyrone",
@@ -10136,8 +10136,8 @@
           "profit": 0,
           "prof": -9.0,
           "total": 7,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 10
         },
         {
           "horse": "Ay Gee Ell",
@@ -10165,8 +10165,8 @@
           "profit": 0,
           "prof": -4.0,
           "total": 3,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 4
         },
         {
           "horse": "Cast No Shadow",
@@ -10194,8 +10194,8 @@
           "profit": 0,
           "prof": -1.5,
           "total": 10,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 11
         }
       ]
     },
