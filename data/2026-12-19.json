@@ -1,6 +1,6 @@
 {
   "date": "2026-12-19",
-  "generated": "2026-12-19T19:01:39+00:00",
+  "generated": "2026-12-19T19:32:11+00:00",
   "max": 55,
   "money": {
     "bank_start": -0.05,
@@ -33,13 +33,13 @@
         "returned": 0.0
       },
       {
-        "horse": "Doctor Confusion",
-        "odds": "9/2",
-        "total": 22,
+        "horse": "Ceroc",
+        "odds": "7/1",
+        "total": 23,
         "race_time": "12:07",
         "race_meeting": "Thurles",
         "res": "LOSE",
-        "pos": 0,
+        "pos": 4,
         "stake": 0.0,
         "returned": 0.0
       },
@@ -110,13 +110,13 @@
         "returned": 0.0
       },
       {
-        "horse": "Sheik Yerbouti",
-        "odds": "3/1",
-        "total": 26,
+        "horse": "South Shore",
+        "odds": "7/2",
+        "total": 27,
         "race_time": "15:19",
         "race_meeting": "Wolverhampton",
-        "res": "LOSE",
-        "pos": 8,
+        "res": "WIN",
+        "pos": 1,
         "stake": 0.0,
         "returned": 0.0
       },
@@ -10236,8 +10236,8 @@
           "profit": 0,
           "prof": -6.0,
           "total": 25,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 2
         },
         {
           "horse": "Uncle Sam",
@@ -10265,8 +10265,8 @@
           "profit": 5,
           "prof": 0.2,
           "total": 39,
-          "res": null,
-          "pos": 0
+          "res": "WIN",
+          "pos": 1
         },
         {
           "horse": "Ganesha",
@@ -10294,8 +10294,8 @@
           "profit": 0,
           "prof": -7.0,
           "total": 15,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 3
         },
         {
           "horse": "South Shore Island",
@@ -10323,8 +10323,8 @@
           "profit": 0,
           "prof": -10.0,
           "total": 18,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 10
         },
         {
           "horse": "Shatin Venture",
@@ -10352,8 +10352,8 @@
           "profit": 5,
           "prof": 4.0,
           "total": 21,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 5
         },
         {
           "horse": "Pinpoint",
@@ -10381,8 +10381,8 @@
           "profit": 0,
           "prof": -2.0,
           "total": 11,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 7
         },
         {
           "horse": "Knicks",
@@ -10410,8 +10410,8 @@
           "profit": 0,
           "prof": -7.0,
           "total": 11,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 6
         },
         {
           "horse": "Auntie Jo",
@@ -10439,8 +10439,8 @@
           "profit": 0,
           "prof": -3.0,
           "total": 20,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 4
         },
         {
           "horse": "Wrestling Revenue",
@@ -10468,8 +10468,8 @@
           "profit": 0,
           "prof": -1.0,
           "total": 10,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 12
         },
         {
           "horse": "Until Dawn",
@@ -10497,8 +10497,8 @@
           "profit": 0,
           "prof": -8.0,
           "total": 15,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 8
         },
         {
           "horse": "Reenie's Dream",
@@ -10526,8 +10526,8 @@
           "profit": 0,
           "prof": -5.0,
           "total": 7,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 9
         },
         {
           "horse": "The Cyprus Pearl",
@@ -10555,8 +10555,8 @@
           "profit": 0,
           "prof": -8.0,
           "total": 2,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 11
         },
         {
           "horse": "Great Success",
@@ -10584,8 +10584,8 @@
           "profit": 5,
           "prof": 53.0,
           "total": 15,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 13
         }
       ]
     }
