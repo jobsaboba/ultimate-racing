@@ -1,6 +1,6 @@
 {
   "date": "2026-12-20",
-  "generated": "2026-12-20T13:00:49+00:00",
+  "generated": "2026-12-20T13:30:48+00:00",
   "max": 55,
   "money": {
     "bank_start": -0.05,
@@ -869,8 +869,8 @@
           "profit": 0,
           "prof": -2.9,
           "total": 30,
-          "res": null,
-          "pos": 0
+          "res": "WIN",
+          "pos": 1
         },
         {
           "horse": "Wellington Square",
@@ -898,8 +898,8 @@
           "profit": 0,
           "prof": -6.0,
           "total": 19,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 2
         },
         {
           "horse": "Goldsmith Avenue",
@@ -927,8 +927,8 @@
           "profit": 5,
           "prof": 25.6,
           "total": 9,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 7
         },
         {
           "horse": "Georges",
@@ -956,8 +956,8 @@
           "profit": 0,
           "prof": -6.0,
           "total": 10,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 3
         },
         {
           "horse": "Leo Cee",
@@ -985,8 +985,8 @@
           "profit": 0,
           "prof": -5.0,
           "total": 10,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 6
         },
         {
           "horse": "Bedford Benny Boy",
@@ -1014,8 +1014,8 @@
           "profit": 0,
           "prof": -3.0,
           "total": 4,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 5
         },
         {
           "horse": "Dad Dancer",
@@ -1043,8 +1043,8 @@
           "profit": 5,
           "prof": 4.0,
           "total": 7,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 9
         },
         {
           "horse": "East Mouse",
@@ -1072,8 +1072,8 @@
           "profit": 5,
           "prof": 3.0,
           "total": 6,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 8
         },
         {
           "horse": "Sashimono",
@@ -1101,8 +1101,8 @@
           "profit": 0,
           "prof": -17.2,
           "total": 1,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 4
         }
       ]
     },
