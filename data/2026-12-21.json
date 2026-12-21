@@ -1,6 +1,6 @@
 {
   "date": "2026-12-21",
-  "generated": "2026-12-21T14:31:19+00:00",
+  "generated": "2026-12-21T15:01:03+00:00",
   "max": 55,
   "money": {
     "bank_start": -0.05,
@@ -2649,8 +2649,8 @@
           "profit": 0,
           "prof": 0.0,
           "total": 16,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 3
         },
         {
           "horse": "Kally Des Bruyeres",
@@ -2678,7 +2678,7 @@
           "profit": 0,
           "prof": -1.0,
           "total": 28,
-          "res": null,
+          "res": "LOSE",
           "pos": 0
         },
         {
@@ -2707,7 +2707,7 @@
           "profit": 0,
           "prof": -1.0,
           "total": 20,
-          "res": null,
+          "res": "LOSE",
           "pos": 0
         },
         {
@@ -2736,7 +2736,7 @@
           "profit": 5,
           "prof": 27.0,
           "total": 18,
-          "res": null,
+          "res": "LOSE",
           "pos": 0
         },
         {
@@ -2765,8 +2765,8 @@
           "profit": 0,
           "prof": 0.0,
           "total": 16,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 2
         },
         {
           "horse": "Dynamite Defense",
@@ -2794,7 +2794,7 @@
           "profit": 0,
           "prof": -4.0,
           "total": 4,
-          "res": null,
+          "res": "LOSE",
           "pos": 0
         },
         {
@@ -2823,8 +2823,8 @@
           "profit": 0,
           "prof": -4.0,
           "total": 13,
-          "res": null,
-          "pos": 0
+          "res": "WIN",
+          "pos": 1
         },
         {
           "horse": "River Robe",
@@ -2852,8 +2852,8 @@
           "profit": 0,
           "prof": -4.0,
           "total": 6,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 4
         }
       ]
     },
@@ -2864,7 +2864,7 @@
       "class": "4",
       "distance": "1m 7f 124y",
       "going": "Soft-good to soft in places (precautionary inspection 6.30am)",
-      "n": 10,
+      "n": 9,
       "top_horse": "Falconella",
       "top_total": 19,
       "runners": [
@@ -3039,35 +3039,6 @@
           "profit": 0,
           "prof": -20.5,
           "total": 9,
-          "res": null,
-          "pos": 0
-        },
-        {
-          "horse": "Glitter N Gold",
-          "cloth": 7,
-          "odds": "25/1",
-          "tf": 3,
-          "rp": 0,
-          "rpr": null,
-          "fav_rank": null,
-          "fav": 0,
-          "cd": 0,
-          "cd_kind": "",
-          "jk": 0,
-          "jkw": [
-            0,
-            0
-          ],
-          "tr": 0,
-          "trw": [
-            1,
-            1
-          ],
-          "tct": 0,
-          "tcj": 0,
-          "profit": 5,
-          "prof": 2.0,
-          "total": 8,
           "res": null,
           "pos": 0
         },
