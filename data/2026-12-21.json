@@ -1,6 +1,6 @@
 {
   "date": "2026-12-21",
-  "generated": "2026-12-21T15:31:20+00:00",
+  "generated": "2026-12-21T17:01:09+00:00",
   "max": 55,
   "money": {
     "bank_start": -0.05,
@@ -49,8 +49,8 @@
         "total": 28,
         "race_time": "16:30",
         "race_meeting": "Wolverhampton",
-        "res": "PENDING",
-        "pos": 0,
+        "res": "LOSE",
+        "pos": 4,
         "stake": 0.0,
         "returned": 0.0
       },
@@ -3500,8 +3500,8 @@
           "profit": 0,
           "prof": -6.0,
           "total": 17,
-          "res": null,
-          "pos": 0
+          "res": "WIN",
+          "pos": 1
         },
         {
           "horse": "Cavalry Call",
@@ -3529,8 +3529,8 @@
           "profit": 5,
           "prof": 5.0,
           "total": 22,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 6
         },
         {
           "horse": "Golden Phase",
@@ -3558,8 +3558,8 @@
           "profit": 0,
           "prof": -3.0,
           "total": 4,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 8
         },
         {
           "horse": "Caraway",
@@ -3587,8 +3587,8 @@
           "profit": 0,
           "prof": -5.0,
           "total": 28,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 4
         },
         {
           "horse": "Jack Andrea",
@@ -3616,8 +3616,8 @@
           "profit": 5,
           "prof": 1.0,
           "total": 14,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 11
         },
         {
           "horse": "Pulsar Star",
@@ -3645,8 +3645,8 @@
           "profit": 0,
           "prof": -4.0,
           "total": 21,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 9
         },
         {
           "horse": "Saxophonic",
@@ -3674,8 +3674,8 @@
           "profit": 5,
           "prof": 7.0,
           "total": 24,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 3
         },
         {
           "horse": "Raider",
@@ -3703,8 +3703,8 @@
           "profit": 0,
           "prof": -3.0,
           "total": 9,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 7
         },
         {
           "horse": "Heart Sign",
@@ -3732,8 +3732,8 @@
           "profit": 0,
           "prof": -36.5,
           "total": 15,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 5
         },
         {
           "horse": "Concert Party",
@@ -3761,8 +3761,8 @@
           "profit": 0,
           "prof": -5.5,
           "total": 7,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 2
         },
         {
           "horse": "Katalyst",
@@ -3790,8 +3790,8 @@
           "profit": 5,
           "prof": 4.0,
           "total": 8,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 12
         },
         {
           "horse": "Vincenzo Bellini",
@@ -3819,8 +3819,8 @@
           "profit": 0,
           "prof": -5.0,
           "total": 4,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 10
         }
       ]
     },
