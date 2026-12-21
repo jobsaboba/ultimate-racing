@@ -1,6 +1,6 @@
 {
   "date": "2026-12-21",
-  "generated": "2026-12-21T18:31:26+00:00",
+  "generated": "2026-12-21T19:01:18+00:00",
   "max": 55,
   "money": {
     "bank_start": -0.05,
@@ -4076,7 +4076,7 @@
       "class": "4",
       "distance": "6f 20y",
       "going": "Standard",
-      "n": 10,
+      "n": 9,
       "top_horse": "La Bassette",
       "top_total": 25,
       "runners": [
@@ -4106,8 +4106,8 @@
           "profit": 0,
           "prof": -7.0,
           "total": 25,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 2
         },
         {
           "horse": "King Gamrah",
@@ -4135,15 +4135,15 @@
           "profit": 0,
           "prof": -5.0,
           "total": 12,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 4
         },
         {
           "horse": "Milkin It",
           "cloth": 4,
           "odds": "50/1",
           "tf": 2,
-          "rp": 2,
+          "rp": 3,
           "rpr": 57,
           "fav_rank": null,
           "fav": 0,
@@ -4163,9 +4163,9 @@
           "tcj": 0,
           "profit": 5,
           "prof": 24.0,
-          "total": 12,
-          "res": null,
-          "pos": 0
+          "total": 13,
+          "res": "LOSE",
+          "pos": 6
         },
         {
           "horse": "Capitalised",
@@ -4193,8 +4193,8 @@
           "profit": 5,
           "prof": 2.0,
           "total": 11,
-          "res": null,
-          "pos": 0
+          "res": "WIN",
+          "pos": 1
         },
         {
           "horse": "Babybojangles",
@@ -4222,37 +4222,8 @@
           "profit": 5,
           "prof": 4.5,
           "total": 10,
-          "res": null,
-          "pos": 0
-        },
-        {
-          "horse": "Sinex",
-          "cloth": 7,
-          "odds": "8/1",
-          "tf": 3,
-          "rp": 3,
-          "rpr": 58,
-          "fav_rank": 4,
-          "fav": 3,
-          "cd": 0,
-          "cd_kind": "",
-          "jk": 0,
-          "jkw": [
-            1,
-            1
-          ],
-          "tr": 0,
-          "trw": [
-            1,
-            1
-          ],
-          "tct": 0,
-          "tcj": 0,
-          "profit": 0,
-          "prof": -6.0,
-          "total": 9,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 7
         },
         {
           "horse": "Native Chief",
@@ -4280,15 +4251,15 @@
           "profit": 0,
           "prof": -6.0,
           "total": 3,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 3
         },
         {
           "horse": "Don't Tempt Harry",
           "cloth": 9,
           "odds": "50/1",
           "tf": 1,
-          "rp": 0,
+          "rp": 1,
           "rpr": 44,
           "fav_rank": null,
           "fav": 0,
@@ -4308,9 +4279,9 @@
           "tcj": 0,
           "profit": 0,
           "prof": -8.0,
-          "total": 1,
-          "res": null,
-          "pos": 0
+          "total": 2,
+          "res": "LOSE",
+          "pos": 8
         },
         {
           "horse": "Monee Talks",
@@ -4338,15 +4309,15 @@
           "profit": 0,
           "prof": -36.5,
           "total": 6,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 9
         },
         {
           "horse": "Backstage Pass",
           "cloth": 11,
           "odds": "66/1",
           "tf": 2,
-          "rp": 1,
+          "rp": 2,
           "rpr": 48,
           "fav_rank": null,
           "fav": 0,
@@ -4366,9 +4337,9 @@
           "tcj": 0,
           "profit": 0,
           "prof": -7.0,
-          "total": 3,
-          "res": null,
-          "pos": 0
+          "total": 4,
+          "res": "LOSE",
+          "pos": 5
         }
       ]
     },
