@@ -1,6 +1,6 @@
 {
   "date": "2026-12-21",
-  "generated": "2026-12-21T13:31:12+00:00",
+  "generated": "2026-12-21T14:01:10+00:00",
   "max": 55,
   "money": {
     "bank_start": -0.05,
@@ -2619,7 +2619,7 @@
       "class": "5",
       "distance": "2m 3f 189y",
       "going": "Good",
-      "n": 10,
+      "n": 9,
       "top_horse": "Kally Des Bruyeres",
       "top_total": 28,
       "runners": [
@@ -2740,35 +2740,6 @@
           "pos": 0
         },
         {
-          "horse": "Ballyhiho",
-          "cloth": 5,
-          "odds": "8/1",
-          "tf": 5,
-          "rp": 2,
-          "rpr": 101,
-          "fav_rank": 5,
-          "fav": 0,
-          "cd": 10,
-          "cd_kind": "cd",
-          "jk": 0,
-          "jkw": [
-            0,
-            0
-          ],
-          "tr": 0,
-          "trw": [
-            0,
-            0
-          ],
-          "tct": 0,
-          "tcj": 0,
-          "profit": 0,
-          "prof": -6.0,
-          "total": 17,
-          "res": null,
-          "pos": 0
-        },
-        {
           "horse": "Rap Soul",
           "cloth": 6,
           "odds": "7/1",
@@ -2802,7 +2773,7 @@
           "cloth": 7,
           "odds": "33/1",
           "tf": 2,
-          "rp": 0,
+          "rp": 1,
           "rpr": 93,
           "fav_rank": null,
           "fav": 0,
@@ -2822,7 +2793,7 @@
           "tcj": 0,
           "profit": 0,
           "prof": -4.0,
-          "total": 2,
+          "total": 3,
           "res": null,
           "pos": 0
         },
@@ -2889,7 +2860,7 @@
           "cloth": 10,
           "odds": "12/1",
           "tf": 3,
-          "rp": 1,
+          "rp": 2,
           "rpr": 99,
           "fav_rank": null,
           "fav": 0,
@@ -2909,7 +2880,7 @@
           "tcj": 0,
           "profit": 0,
           "prof": 0.0,
-          "total": 9,
+          "total": 10,
           "res": null,
           "pos": 0
         }
