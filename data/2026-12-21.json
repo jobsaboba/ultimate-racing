@@ -1,6 +1,6 @@
 {
   "date": "2026-12-21",
-  "generated": "2026-12-21T19:01:18+00:00",
+  "generated": "2026-12-21T19:31:32+00:00",
   "max": 55,
   "money": {
     "bank_start": -0.05,
@@ -4380,8 +4380,8 @@
           "profit": 0,
           "prof": -5.0,
           "total": 12,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 2
         },
         {
           "horse": "King Of War",
@@ -4409,8 +4409,8 @@
           "profit": 0,
           "prof": -3.0,
           "total": 3,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 7
         },
         {
           "horse": "Magna",
@@ -4438,8 +4438,8 @@
           "profit": 0,
           "prof": -36.5,
           "total": 28,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 3
         },
         {
           "horse": "Freddie's Star",
@@ -4467,8 +4467,8 @@
           "profit": 0,
           "prof": -5.8,
           "total": 35,
-          "res": null,
-          "pos": 0
+          "res": "WIN",
+          "pos": 1
         },
         {
           "horse": "Invincible Speed",
@@ -4496,8 +4496,8 @@
           "profit": 0,
           "prof": -5.0,
           "total": 20,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 8
         },
         {
           "horse": "Kento",
@@ -4525,8 +4525,8 @@
           "profit": 0,
           "prof": -36.5,
           "total": 14,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 6
         },
         {
           "horse": "Our Planet",
@@ -4554,8 +4554,8 @@
           "profit": 0,
           "prof": -3.2,
           "total": 30,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 9
         },
         {
           "horse": "Azure Zain",
@@ -4583,8 +4583,8 @@
           "profit": 5,
           "prof": 8.8,
           "total": 34,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 4
         },
         {
           "horse": "Iconic Times",
@@ -4612,8 +4612,8 @@
           "profit": 0,
           "prof": -6.0,
           "total": 14,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 5
         }
       ]
     },
