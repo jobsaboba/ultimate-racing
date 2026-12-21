@@ -1,6 +1,6 @@
 {
   "date": "2026-12-21",
-  "generated": "2026-12-21T13:01:18+00:00",
+  "generated": "2026-12-21T13:31:12+00:00",
   "max": 55,
   "money": {
     "bank_start": -0.05,
@@ -38,17 +38,6 @@
         "total": 29,
         "race_time": "14:10",
         "race_meeting": "Musselburgh",
-        "res": "PENDING",
-        "pos": 0,
-        "stake": 0.0,
-        "returned": 0.0
-      },
-      {
-        "horse": "Bertie Wooster",
-        "odds": "13/2",
-        "total": 23,
-        "race_time": "14:30",
-        "race_meeting": "Taunton",
         "res": "PENDING",
         "pos": 0,
         "stake": 0.0,
@@ -1693,8 +1682,8 @@
           "profit": 0,
           "prof": -23.9,
           "total": 25,
-          "res": null,
-          "pos": 0
+          "res": "WIN",
+          "pos": 1
         },
         {
           "horse": "Jaramillo",
@@ -1722,8 +1711,8 @@
           "profit": 0,
           "prof": -1.0,
           "total": 9,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 8
         },
         {
           "horse": "Cornish Storm",
@@ -1751,8 +1740,8 @@
           "profit": 0,
           "prof": -1.0,
           "total": 23,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 6
         },
         {
           "horse": "Dirty Den",
@@ -1780,8 +1769,8 @@
           "profit": 0,
           "prof": -4.0,
           "total": 11,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 3
         },
         {
           "horse": "Innamorato",
@@ -1809,8 +1798,8 @@
           "profit": 0,
           "prof": -15.0,
           "total": 18,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 2
         },
         {
           "horse": "Knock Off Soxs",
@@ -1838,8 +1827,8 @@
           "profit": 0,
           "prof": -1.4,
           "total": 16,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 7
         },
         {
           "horse": "Sioux Falls",
@@ -1867,8 +1856,8 @@
           "profit": 0,
           "prof": -25.0,
           "total": 9,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 4
         },
         {
           "horse": "Western Cross",
@@ -1896,8 +1885,8 @@
           "profit": 5,
           "prof": 1.0,
           "total": 18,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 10
         },
         {
           "horse": "Walkadina",
@@ -1925,8 +1914,8 @@
           "profit": 5,
           "prof": 53.0,
           "total": 13,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 5
         },
         {
           "horse": "Raffles Hermes",
@@ -1954,8 +1943,8 @@
           "profit": 0,
           "prof": -5.0,
           "total": 3,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 9
         }
       ]
     },
@@ -2618,280 +2607,6 @@
           "profit": 0,
           "prof": -20.5,
           "total": 9,
-          "res": null,
-          "pos": 0
-        }
-      ]
-    },
-    {
-      "time": "14:30",
-      "meeting": "Taunton",
-      "name": "Christmas Jumper Handicap Chase",
-      "class": "5",
-      "distance": "3m 2f 57y",
-      "going": "Good",
-      "n": 9,
-      "top_horse": "Bertie Wooster",
-      "top_total": 23,
-      "runners": [
-        {
-          "horse": "Edgewell",
-          "cloth": 1,
-          "odds": "7/1",
-          "tf": 2,
-          "rp": 5,
-          "rpr": 113,
-          "fav_rank": 5,
-          "fav": 0,
-          "cd": 5,
-          "cd_kind": "dist",
-          "jk": 0,
-          "jkw": [
-            0,
-            0
-          ],
-          "tr": 0,
-          "trw": [
-            0,
-            0
-          ],
-          "tct": 0,
-          "tcj": 0,
-          "profit": 0,
-          "prof": -5.0,
-          "total": 12,
-          "res": null,
-          "pos": 0
-        },
-        {
-          "horse": "Bertie Wooster",
-          "cloth": 2,
-          "odds": "13/2",
-          "tf": 4,
-          "rp": 5,
-          "rpr": 113,
-          "fav_rank": 4,
-          "fav": 3,
-          "cd": 3,
-          "cd_kind": "crs",
-          "jk": 0,
-          "jkw": [
-            1,
-            1
-          ],
-          "tr": 3,
-          "trw": [
-            2,
-            3
-          ],
-          "tct": 0,
-          "tcj": 0,
-          "profit": 5,
-          "prof": 4.8,
-          "total": 23,
-          "res": null,
-          "pos": 0
-        },
-        {
-          "horse": "Check The Score",
-          "cloth": 3,
-          "odds": "11/4",
-          "tf": 3,
-          "rp": 4,
-          "rpr": 112,
-          "fav_rank": 1,
-          "fav": 10,
-          "cd": 0,
-          "cd_kind": "",
-          "jk": 0,
-          "jkw": [
-            0,
-            2
-          ],
-          "tr": 3,
-          "trw": [
-            1,
-            3
-          ],
-          "tct": 0,
-          "tcj": 0,
-          "profit": 0,
-          "prof": -5.8,
-          "total": 20,
-          "res": null,
-          "pos": 0
-        },
-        {
-          "horse": "Anytrixwilldo",
-          "cloth": 4,
-          "odds": "4/1",
-          "tf": 2,
-          "rp": 2,
-          "rpr": 110,
-          "fav_rank": 2,
-          "fav": 7,
-          "cd": 3,
-          "cd_kind": "crs",
-          "jk": 0,
-          "jkw": [
-            0,
-            1
-          ],
-          "tr": 0,
-          "trw": [
-            0,
-            1
-          ],
-          "tct": 0,
-          "tcj": 0,
-          "profit": 0,
-          "prof": -21.4,
-          "total": 14,
-          "res": null,
-          "pos": 0
-        },
-        {
-          "horse": "Yorgunnabeplucky",
-          "cloth": 5,
-          "odds": "8/1",
-          "tf": 2,
-          "rp": 3,
-          "rpr": 111,
-          "fav_rank": null,
-          "fav": 0,
-          "cd": 0,
-          "cd_kind": "",
-          "jk": 0,
-          "jkw": [
-            0,
-            0
-          ],
-          "tr": 0,
-          "trw": [
-            0,
-            0
-          ],
-          "tct": 0,
-          "tcj": 0,
-          "profit": 0,
-          "prof": -25.0,
-          "total": 5,
-          "res": null,
-          "pos": 0
-        },
-        {
-          "horse": "Deadly Missile",
-          "cloth": 6,
-          "odds": "20/1",
-          "tf": 1,
-          "rp": 0,
-          "rpr": 101,
-          "fav_rank": null,
-          "fav": 0,
-          "cd": 5,
-          "cd_kind": "dist",
-          "jk": 0,
-          "jkw": [
-            0,
-            0
-          ],
-          "tr": 0,
-          "trw": [
-            0,
-            0
-          ],
-          "tct": 0,
-          "tcj": 0,
-          "profit": 0,
-          "prof": -2.0,
-          "total": 6,
-          "res": null,
-          "pos": 0
-        },
-        {
-          "horse": "Bells Of Ufford",
-          "cloth": 7,
-          "odds": "6/1",
-          "tf": 5,
-          "rp": 5,
-          "rpr": 113,
-          "fav_rank": 3,
-          "fav": 5,
-          "cd": 0,
-          "cd_kind": "",
-          "jk": 0,
-          "jkw": [
-            1,
-            2
-          ],
-          "tr": 0,
-          "trw": [
-            0,
-            0
-          ],
-          "tct": 0,
-          "tcj": 0,
-          "profit": 0,
-          "prof": -5.0,
-          "total": 15,
-          "res": null,
-          "pos": 0
-        },
-        {
-          "horse": "Catwalk Girl",
-          "cloth": 8,
-          "odds": "10/1",
-          "tf": 3,
-          "rp": 4,
-          "rpr": 112,
-          "fav_rank": null,
-          "fav": 0,
-          "cd": 0,
-          "cd_kind": "",
-          "jk": 0,
-          "jkw": [
-            0,
-            0
-          ],
-          "tr": 0,
-          "trw": [
-            0,
-            0
-          ],
-          "tct": 0,
-          "tcj": 0,
-          "profit": 0,
-          "prof": -21.0,
-          "total": 7,
-          "res": null,
-          "pos": 0
-        },
-        {
-          "horse": "Walkingtheline",
-          "cloth": 9,
-          "odds": "12/1",
-          "tf": 2,
-          "rp": 1,
-          "rpr": 107,
-          "fav_rank": null,
-          "fav": 0,
-          "cd": 0,
-          "cd_kind": "",
-          "jk": 0,
-          "jkw": [
-            0,
-            0
-          ],
-          "tr": 0,
-          "trw": [
-            0,
-            0
-          ],
-          "tct": 0,
-          "tcj": 0,
-          "profit": 0,
-          "prof": -2.0,
-          "total": 3,
           "res": null,
           "pos": 0
         }
