@@ -1,6 +1,6 @@
 {
   "date": "2026-12-21",
-  "generated": "2026-12-21T17:01:09+00:00",
+  "generated": "2026-12-21T17:31:25+00:00",
   "max": 55,
   "money": {
     "bank_start": -0.05,
@@ -60,8 +60,8 @@
         "total": 27,
         "race_time": "17:00",
         "race_meeting": "Wolverhampton",
-        "res": "PENDING",
-        "pos": 0,
+        "res": "LOSE",
+        "pos": 5,
         "stake": 0.0,
         "returned": 0.0
       }
@@ -3861,8 +3861,8 @@
           "profit": 0,
           "prof": 0.0,
           "total": 23,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 7
         },
         {
           "horse": "Jamie Sommers",
@@ -3890,8 +3890,8 @@
           "profit": 5,
           "prof": 2.0,
           "total": 27,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 5
         },
         {
           "horse": "Mooncoin",
@@ -3919,8 +3919,8 @@
           "profit": 0,
           "prof": -7.8,
           "total": 23,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 3
         },
         {
           "horse": "Galileo Island",
@@ -3948,8 +3948,8 @@
           "profit": 0,
           "prof": -3.0,
           "total": 9,
-          "res": null,
-          "pos": 0
+          "res": "WIN",
+          "pos": 1
         },
         {
           "horse": "Rogue Exile",
@@ -3977,8 +3977,8 @@
           "profit": 0,
           "prof": -5.8,
           "total": 4,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 4
         },
         {
           "horse": "Decem Starr",
@@ -4006,8 +4006,8 @@
           "profit": 5,
           "prof": 14.6,
           "total": 17,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 6
         },
         {
           "horse": "Lovers Leap",
@@ -4035,8 +4035,8 @@
           "profit": 0,
           "prof": -3.0,
           "total": 5,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 8
         },
         {
           "horse": "Goomah",
@@ -4064,8 +4064,8 @@
           "profit": 0,
           "prof": -6.0,
           "total": 7,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 2
         }
       ]
     },
