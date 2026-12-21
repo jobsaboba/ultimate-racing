@@ -1,6 +1,6 @@
 {
   "date": "2026-12-21",
-  "generated": "2026-12-21T19:31:32+00:00",
+  "generated": "2026-12-21T20:31:18+00:00",
   "max": 55,
   "money": {
     "bank_start": -0.05,
@@ -4654,8 +4654,8 @@
           "profit": 0,
           "prof": -5.0,
           "total": 34,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 4
         },
         {
           "horse": "Book Of Life",
@@ -4683,8 +4683,8 @@
           "profit": 5,
           "prof": 5.0,
           "total": 34,
-          "res": null,
-          "pos": 0
+          "res": "WIN",
+          "pos": 1
         },
         {
           "horse": "Celebrating Ethel",
@@ -4712,8 +4712,8 @@
           "profit": 0,
           "prof": -36.5,
           "total": 23,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 7
         },
         {
           "horse": "Beaming Light",
@@ -4741,8 +4741,8 @@
           "profit": 5,
           "prof": 2.0,
           "total": 20,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 2
         },
         {
           "horse": "Dora Vita",
@@ -4770,8 +4770,8 @@
           "profit": 0,
           "prof": -13.0,
           "total": 6,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 3
         },
         {
           "horse": "Private Officer",
@@ -4799,8 +4799,8 @@
           "profit": 0,
           "prof": -8.0,
           "total": 4,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 6
         },
         {
           "horse": "Anorah Unleashed",
@@ -4828,8 +4828,8 @@
           "profit": 0,
           "prof": -36.5,
           "total": 9,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 5
         },
         {
           "horse": "Sueshine",
@@ -4857,8 +4857,8 @@
           "profit": 5,
           "prof": 6.5,
           "total": 6,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 9
         },
         {
           "horse": "Red Melody",
@@ -4886,8 +4886,8 @@
           "profit": 0,
           "prof": -2.0,
           "total": 2,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 8
         }
       ]
     }
