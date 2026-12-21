@@ -1,6 +1,6 @@
 {
   "date": "2026-12-21",
-  "generated": "2026-12-21T17:31:25+00:00",
+  "generated": "2026-12-21T18:31:26+00:00",
   "max": 55,
   "money": {
     "bank_start": -0.05,
@@ -4076,7 +4076,7 @@
       "class": "4",
       "distance": "6f 20y",
       "going": "Standard",
-      "n": 11,
+      "n": 10,
       "top_horse": "La Bassette",
       "top_total": 25,
       "runners": [
@@ -4139,40 +4139,11 @@
           "pos": 0
         },
         {
-          "horse": "Desert Phantom",
-          "cloth": 3,
-          "odds": "9/4",
-          "tf": 4,
-          "rp": 3,
-          "rpr": 65,
-          "fav_rank": 2,
-          "fav": 7,
-          "cd": 0,
-          "cd_kind": "",
-          "jk": 5,
-          "jkw": [
-            6,
-            7
-          ],
-          "tr": 0,
-          "trw": [
-            1,
-            1
-          ],
-          "tct": 0,
-          "tcj": 0,
-          "profit": 5,
-          "prof": 0.3,
-          "total": 24,
-          "res": null,
-          "pos": 0
-        },
-        {
           "horse": "Milkin It",
           "cloth": 4,
           "odds": "50/1",
           "tf": 2,
-          "rp": 1,
+          "rp": 2,
           "rpr": 57,
           "fav_rank": null,
           "fav": 0,
@@ -4192,7 +4163,7 @@
           "tcj": 0,
           "profit": 5,
           "prof": 24.0,
-          "total": 11,
+          "total": 12,
           "res": null,
           "pos": 0
         },
@@ -4259,7 +4230,7 @@
           "cloth": 7,
           "odds": "8/1",
           "tf": 3,
-          "rp": 2,
+          "rp": 3,
           "rpr": 58,
           "fav_rank": 4,
           "fav": 3,
@@ -4279,7 +4250,7 @@
           "tcj": 0,
           "profit": 0,
           "prof": -6.0,
-          "total": 8,
+          "total": 9,
           "res": null,
           "pos": 0
         },
@@ -4375,7 +4346,7 @@
           "cloth": 11,
           "odds": "66/1",
           "tf": 2,
-          "rp": 0,
+          "rp": 1,
           "rpr": 48,
           "fav_rank": null,
           "fav": 0,
@@ -4395,7 +4366,7 @@
           "tcj": 0,
           "profit": 0,
           "prof": -7.0,
-          "total": 2,
+          "total": 3,
           "res": null,
           "pos": 0
         }
