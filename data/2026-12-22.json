@@ -1,6 +1,6 @@
 {
   "date": "2026-12-22",
-  "generated": "2026-12-22T13:00:56+00:00",
+  "generated": "2026-12-22T13:30:50+00:00",
   "max": 55,
   "money": {
     "bank_start": -0.05,
@@ -393,7 +393,7 @@
       "class": "5",
       "distance": "2m 178y",
       "going": "Good-good to firm in places",
-      "n": 9,
+      "n": 8,
       "top_horse": "Character Testing",
       "top_total": 24,
       "runners": [
@@ -481,35 +481,6 @@
           "profit": 0,
           "prof": -4.0,
           "total": 10,
-          "res": null,
-          "pos": 0
-        },
-        {
-          "horse": "Inca Prince",
-          "cloth": 4,
-          "odds": "11/2",
-          "tf": 3,
-          "rp": 0,
-          "rpr": null,
-          "fav_rank": 3,
-          "fav": 5,
-          "cd": 5,
-          "cd_kind": "dist",
-          "jk": 0,
-          "jkw": [
-            1,
-            2
-          ],
-          "tr": 0,
-          "trw": [
-            1,
-            1
-          ],
-          "tct": 5,
-          "tcj": 0,
-          "profit": 5,
-          "prof": 2.5,
-          "total": 23,
           "res": null,
           "pos": 0
         },
