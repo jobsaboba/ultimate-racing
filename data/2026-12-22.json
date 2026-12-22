@@ -1,6 +1,6 @@
 {
   "date": "2026-12-22",
-  "generated": "2026-12-22T20:31:18+00:00",
+  "generated": "2026-12-22T21:01:00+00:00",
   "max": 55,
   "money": {
     "bank_start": -0.05,
@@ -71,8 +71,8 @@
         "total": 25,
         "race_time": "20:30",
         "race_meeting": "Wolverhampton",
-        "res": "PENDING",
-        "pos": 0,
+        "res": "WIN",
+        "pos": 1,
         "stake": 0.0,
         "returned": 0.0
       }
@@ -3595,8 +3595,8 @@
           "profit": 0,
           "prof": -39.5,
           "total": 7,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 7
         },
         {
           "horse": "Stitching Wheel",
@@ -3624,8 +3624,8 @@
           "profit": 0,
           "prof": -3.2,
           "total": 23,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 4
         },
         {
           "horse": "Sneaky Blinder",
@@ -3653,8 +3653,8 @@
           "profit": 0,
           "prof": -4.0,
           "total": 14,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 2
         },
         {
           "horse": "Pappa Louis",
@@ -3682,8 +3682,8 @@
           "profit": 0,
           "prof": -6.0,
           "total": 16,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 3
         },
         {
           "horse": "Tassarolo",
@@ -3711,8 +3711,8 @@
           "profit": 0,
           "prof": -6.5,
           "total": 25,
-          "res": null,
-          "pos": 0
+          "res": "WIN",
+          "pos": 1
         },
         {
           "horse": "Fram Castle",
@@ -3740,8 +3740,8 @@
           "profit": 0,
           "prof": -4.0,
           "total": 6,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 5
         },
         {
           "horse": "Spooky Wooky",
@@ -3769,8 +3769,8 @@
           "profit": 0,
           "prof": -2.0,
           "total": 10,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 9
         },
         {
           "horse": "Stopherandgo",
@@ -3798,8 +3798,8 @@
           "profit": 0,
           "prof": -7.0,
           "total": 3,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 8
         },
         {
           "horse": "Abila",
@@ -3827,8 +3827,8 @@
           "profit": 0,
           "prof": -15.8,
           "total": 11,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 6
         }
       ]
     }
