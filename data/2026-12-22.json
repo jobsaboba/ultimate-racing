@@ -1,6 +1,6 @@
 {
   "date": "2026-12-22",
-  "generated": "2026-12-22T05:56:09+00:00",
+  "generated": "2026-12-22T13:00:56+00:00",
   "max": 55,
   "money": {
     "bank_start": -0.05,
@@ -27,8 +27,8 @@
         "total": 24,
         "race_time": "14:00",
         "race_meeting": "Lingfield",
-        "res": "PENDING",
-        "pos": 0,
+        "res": "NR",
+        "pos": null,
         "stake": 0.0,
         "returned": 0.0
       },
@@ -393,7 +393,7 @@
       "class": "5",
       "distance": "2m 178y",
       "going": "Good-good to firm in places",
-      "n": 10,
+      "n": 9,
       "top_horse": "Character Testing",
       "top_total": 24,
       "runners": [
@@ -630,35 +630,6 @@
           "pos": 0
         },
         {
-          "horse": "Silver Salver",
-          "cloth": 9,
-          "odds": "13/2",
-          "tf": 5,
-          "rp": 0,
-          "rpr": null,
-          "fav_rank": 5,
-          "fav": 0,
-          "cd": 0,
-          "cd_kind": "",
-          "jk": 5,
-          "jkw": [
-            3,
-            5
-          ],
-          "tr": 0,
-          "trw": [
-            0,
-            0
-          ],
-          "tct": 0,
-          "tcj": 0,
-          "profit": 0,
-          "prof": -11.0,
-          "total": 10,
-          "res": null,
-          "pos": 0
-        },
-        {
           "horse": "Fedneys Park",
           "cloth": 10,
           "odds": "16/1",
@@ -696,9 +667,9 @@
       "class": "3",
       "distance": "3m 4f 178y",
       "going": "Soft",
-      "n": 9,
-      "top_horse": "My Gift To You",
-      "top_total": 24,
+      "n": 8,
+      "top_horse": "Passing Well",
+      "top_total": 23,
       "runners": [
         {
           "horse": "Passing Well",
@@ -726,35 +697,6 @@
           "profit": 0,
           "prof": -7.4,
           "total": 23,
-          "res": null,
-          "pos": 0
-        },
-        {
-          "horse": "My Gift To You",
-          "cloth": 2,
-          "odds": "9/2",
-          "tf": 4,
-          "rp": 2,
-          "rpr": 133,
-          "fav_rank": 3,
-          "fav": 5,
-          "cd": 0,
-          "cd_kind": "",
-          "jk": 5,
-          "jkw": [
-            3,
-            4
-          ],
-          "tr": 3,
-          "trw": [
-            2,
-            5
-          ],
-          "tct": 0,
-          "tcj": 5,
-          "profit": 0,
-          "prof": -3.2,
-          "total": 24,
           "res": null,
           "pos": 0
         },
@@ -792,7 +734,7 @@
           "cloth": 4,
           "odds": "5/2",
           "tf": 3,
-          "rp": 1,
+          "rp": 2,
           "rpr": 132,
           "fav_rank": 1,
           "fav": 10,
@@ -812,7 +754,7 @@
           "tcj": 0,
           "profit": 0,
           "prof": -3.0,
-          "total": 14,
+          "total": 15,
           "res": null,
           "pos": 0
         },
@@ -821,7 +763,7 @@
           "cloth": 5,
           "odds": "16/1",
           "tf": 2,
-          "rp": 0,
+          "rp": 1,
           "rpr": 131,
           "fav_rank": null,
           "fav": 0,
@@ -841,7 +783,7 @@
           "tcj": 0,
           "profit": 0,
           "prof": -8.0,
-          "total": 7,
+          "total": 8,
           "res": null,
           "pos": 0
         },
@@ -867,10 +809,10 @@
             1
           ],
           "tct": 0,
-          "tcj": 4,
+          "tcj": 5,
           "profit": 0,
           "prof": -15.8,
-          "total": 15,
+          "total": 16,
           "res": null,
           "pos": 0
         },
@@ -1518,7 +1460,7 @@
       "class": "5",
       "distance": "2m 178y",
       "going": "Good-good to firm in places",
-      "n": 12,
+      "n": 11,
       "top_horse": "Izzy Tin",
       "top_total": 20,
       "runners": [
@@ -1751,35 +1693,6 @@
           "profit": 0,
           "prof": -5.0,
           "total": 7,
-          "res": null,
-          "pos": 0
-        },
-        {
-          "horse": "Grey Day",
-          "cloth": 9,
-          "odds": "25/1",
-          "tf": 2,
-          "rp": 0,
-          "rpr": null,
-          "fav_rank": null,
-          "fav": 0,
-          "cd": 0,
-          "cd_kind": "",
-          "jk": 0,
-          "jkw": [
-            0,
-            0
-          ],
-          "tr": 0,
-          "trw": [
-            0,
-            0
-          ],
-          "tct": 0,
-          "tcj": 0,
-          "profit": 0,
-          "prof": -11.0,
-          "total": 2,
           "res": null,
           "pos": 0
         },
@@ -3436,7 +3349,7 @@
       "class": "6",
       "distance": "5f 21y",
       "going": "Standard",
-      "n": 10,
+      "n": 9,
       "top_horse": "A Lott Of Kane",
       "top_total": 33,
       "runners": [
@@ -3582,35 +3495,6 @@
           "profit": 0,
           "prof": -7.0,
           "total": 13,
-          "res": null,
-          "pos": 0
-        },
-        {
-          "horse": "Ellie's De Vega",
-          "cloth": 6,
-          "odds": "20/1",
-          "tf": 3,
-          "rp": 0,
-          "rpr": null,
-          "fav_rank": null,
-          "fav": 0,
-          "cd": 5,
-          "cd_kind": "dist",
-          "jk": 0,
-          "jkw": [
-            0,
-            0
-          ],
-          "tr": 0,
-          "trw": [
-            0,
-            0
-          ],
-          "tct": 0,
-          "tcj": 0,
-          "profit": 0,
-          "prof": -11.0,
-          "total": 8,
           "res": null,
           "pos": 0
         },
