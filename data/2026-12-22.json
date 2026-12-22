@@ -1,6 +1,6 @@
 {
   "date": "2026-12-22",
-  "generated": "2026-12-22T20:00:59+00:00",
+  "generated": "2026-12-22T20:31:18+00:00",
   "max": 55,
   "money": {
     "bank_start": -0.05,
@@ -3321,8 +3321,8 @@
           "profit": 0,
           "prof": -4.0,
           "total": 18,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 7
         },
         {
           "horse": "A Lott Of Kane",
@@ -3350,8 +3350,8 @@
           "profit": 5,
           "prof": 2.0,
           "total": 33,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 2
         },
         {
           "horse": "Midnight Call",
@@ -3379,8 +3379,8 @@
           "profit": 0,
           "prof": -39.5,
           "total": 18,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 5
         },
         {
           "horse": "Little Jaybee",
@@ -3408,8 +3408,8 @@
           "profit": 0,
           "prof": -9.0,
           "total": 29,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 6
         },
         {
           "horse": "Kipp Kelly",
@@ -3437,8 +3437,8 @@
           "profit": 0,
           "prof": -7.0,
           "total": 13,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 3
         },
         {
           "horse": "Mayflyer",
@@ -3466,8 +3466,8 @@
           "profit": 0,
           "prof": -4.0,
           "total": 6,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 4
         },
         {
           "horse": "Dontwaste A Moment",
@@ -3495,8 +3495,8 @@
           "profit": 0,
           "prof": -4.0,
           "total": 7,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 8
         },
         {
           "horse": "Harry Mole",
@@ -3524,8 +3524,8 @@
           "profit": 0,
           "prof": -5.0,
           "total": 4,
-          "res": null,
-          "pos": 0
+          "res": "WIN",
+          "pos": 1
         },
         {
           "horse": "Enjoy The Night",
@@ -3553,8 +3553,8 @@
           "profit": 0,
           "prof": -2.0,
           "total": 7,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 9
         }
       ]
     },
