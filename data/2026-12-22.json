@@ -1,6 +1,6 @@
 {
   "date": "2026-12-22",
-  "generated": "2026-12-22T17:00:57+00:00",
+  "generated": "2026-12-22T17:30:59+00:00",
   "max": 55,
   "money": {
     "bank_start": -0.05,
@@ -38,8 +38,8 @@
         "total": 30,
         "race_time": "17:00",
         "race_meeting": "Wolverhampton",
-        "res": "PENDING",
-        "pos": 0,
+        "res": "PLACE",
+        "pos": 3,
         "stake": 0.0,
         "returned": 0.0
       },
@@ -2038,8 +2038,8 @@
           "profit": 0,
           "prof": -3.0,
           "total": 30,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 3
         },
         {
           "horse": "Way Of Life",
@@ -2067,8 +2067,8 @@
           "profit": 0,
           "prof": -3.5,
           "total": 15,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 6
         },
         {
           "horse": "Charlie's Choice",
@@ -2096,8 +2096,8 @@
           "profit": 5,
           "prof": 9.0,
           "total": 18,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 9
         },
         {
           "horse": "Barachiel",
@@ -2125,8 +2125,8 @@
           "profit": 0,
           "prof": -4.0,
           "total": 28,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 5
         },
         {
           "horse": "Rajapour",
@@ -2154,8 +2154,8 @@
           "profit": 0,
           "prof": -6.0,
           "total": 7,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 2
         },
         {
           "horse": "The Dark Baron",
@@ -2183,8 +2183,8 @@
           "profit": 5,
           "prof": 5.5,
           "total": 21,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 8
         },
         {
           "horse": "Duc De Kent",
@@ -2212,8 +2212,8 @@
           "profit": 0,
           "prof": -15.8,
           "total": 15,
-          "res": null,
-          "pos": 0
+          "res": "WIN",
+          "pos": 1
         },
         {
           "horse": "The Resdev Tyke",
@@ -2241,8 +2241,8 @@
           "profit": 0,
           "prof": -9.0,
           "total": 15,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 7
         },
         {
           "horse": "Liam Mera Kai",
@@ -2270,8 +2270,8 @@
           "profit": 0,
           "prof": -2.0,
           "total": 3,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 4
         }
       ]
     },
