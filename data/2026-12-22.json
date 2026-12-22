@@ -1,6 +1,6 @@
 {
   "date": "2026-12-22",
-  "generated": "2026-12-22T14:01:06+00:00",
+  "generated": "2026-12-22T14:30:59+00:00",
   "max": 55,
   "money": {
     "bank_start": -0.05,
@@ -668,8 +668,8 @@
           "profit": 0,
           "prof": -7.4,
           "total": 23,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 6
         },
         {
           "horse": "Karnaval Point",
@@ -697,8 +697,8 @@
           "profit": 5,
           "prof": 52.0,
           "total": 20,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 3
         },
         {
           "horse": "Jaccours",
@@ -726,8 +726,8 @@
           "profit": 0,
           "prof": -3.0,
           "total": 15,
-          "res": null,
-          "pos": 0
+          "res": "WIN",
+          "pos": 1
         },
         {
           "horse": "Gold Clermont",
@@ -755,7 +755,7 @@
           "profit": 0,
           "prof": -8.0,
           "total": 8,
-          "res": null,
+          "res": "LOSE",
           "pos": 0
         },
         {
@@ -784,8 +784,8 @@
           "profit": 0,
           "prof": -15.8,
           "total": 16,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 4
         },
         {
           "horse": "Dartmoor Pirate",
@@ -813,7 +813,7 @@
           "profit": 0,
           "prof": -11.1,
           "total": 10,
-          "res": null,
+          "res": "LOSE",
           "pos": 0
         },
         {
@@ -842,8 +842,8 @@
           "profit": 0,
           "prof": -3.0,
           "total": 5,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 5
         },
         {
           "horse": "Miralago",
@@ -871,8 +871,8 @@
           "profit": 0,
           "prof": -3.0,
           "total": 6,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 2
         }
       ]
     },
