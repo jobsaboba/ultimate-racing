@@ -1,6 +1,6 @@
 {
   "date": "2026-12-26",
-  "generated": "2026-12-26T18:02:10+00:00",
+  "generated": "2026-12-26T18:32:25+00:00",
   "max": 55,
   "money": {
     "bank_start": -0.05,
@@ -88,24 +88,24 @@
         "returned": 0.0
       },
       {
-        "horse": "Fratas",
-        "odds": "9/2",
-        "total": 21,
+        "horse": "Shoda",
+        "odds": "4/1",
+        "total": 23,
         "race_time": "14:08",
         "race_meeting": "Limerick",
         "res": "LOSE",
-        "pos": 9,
+        "pos": 10,
         "stake": 0.0,
         "returned": 0.0
       },
       {
-        "horse": "Grey Jude",
-        "odds": "3/1",
-        "total": 18,
+        "horse": "Trasna Na Pairce",
+        "odds": "5/1",
+        "total": 19,
         "race_time": "14:43",
         "race_meeting": "Limerick",
-        "res": "WIN",
-        "pos": 1,
+        "res": "LOSE",
+        "pos": 5,
         "stake": 0.0,
         "returned": 0.0
       },
@@ -154,13 +154,13 @@
         "returned": 0.0
       },
       {
-        "horse": "Rialannah",
-        "odds": "4/1",
-        "total": 17,
+        "horse": "Take No Chances",
+        "odds": "5/1",
+        "total": 22,
         "race_time": "15:40",
         "race_meeting": "Kempton",
-        "res": "LOSE",
-        "pos": 6,
+        "res": "WIN",
+        "pos": 1,
         "stake": 0.0,
         "returned": 0.0
       },
