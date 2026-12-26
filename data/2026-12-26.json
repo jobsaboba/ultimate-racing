@@ -1,6 +1,6 @@
 {
   "date": "2026-12-26",
-  "generated": "2026-12-26T16:02:15+00:00",
+  "generated": "2026-12-26T18:02:10+00:00",
   "max": 55,
   "money": {
     "bank_start": -0.05,
@@ -170,8 +170,8 @@
         "total": 25,
         "race_time": "17:30",
         "race_meeting": "Wolverhampton",
-        "res": "PENDING",
-        "pos": 0,
+        "res": "PLACE",
+        "pos": 2,
         "stake": 0.0,
         "returned": 0.0
       }
@@ -11420,8 +11420,8 @@
           "profit": 0,
           "prof": -5.0,
           "total": 12,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 8
         },
         {
           "horse": "Aneirin's Sword",
@@ -11449,8 +11449,8 @@
           "profit": 0,
           "prof": 0.0,
           "total": 15,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 9
         },
         {
           "horse": "Outrace",
@@ -11478,8 +11478,8 @@
           "profit": 5,
           "prof": 35.0,
           "total": 21,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 4
         },
         {
           "horse": "Beaming Light",
@@ -11507,8 +11507,8 @@
           "profit": 5,
           "prof": 7.0,
           "total": 21,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 5
         },
         {
           "horse": "Borderline Madness",
@@ -11536,8 +11536,8 @@
           "profit": 5,
           "prof": 0.8,
           "total": 25,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 2
         },
         {
           "horse": "Init Together",
@@ -11565,8 +11565,8 @@
           "profit": 0,
           "prof": -14.0,
           "total": 15,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 11
         },
         {
           "horse": "Shielas Well",
@@ -11594,8 +11594,8 @@
           "profit": 0,
           "prof": -7.2,
           "total": 3,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 6
         },
         {
           "horse": "Man Is King",
@@ -11623,8 +11623,8 @@
           "profit": 0,
           "prof": -8.0,
           "total": 3,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 10
         },
         {
           "horse": "Perfect Judgement",
@@ -11652,8 +11652,8 @@
           "profit": 0,
           "prof": -4.0,
           "total": 11,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 3
         },
         {
           "horse": "Mali Star",
@@ -11681,8 +11681,8 @@
           "profit": 0,
           "prof": -7.5,
           "total": 2,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 7
         },
         {
           "horse": "Wadacre Geisha",
@@ -11710,8 +11710,8 @@
           "profit": 5,
           "prof": 5.5,
           "total": 13,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 12
         },
         {
           "horse": "Clarissa Eclipse",
@@ -11739,8 +11739,8 @@
           "profit": 5,
           "prof": 1.0,
           "total": 9,
-          "res": null,
-          "pos": 0
+          "res": "WIN",
+          "pos": 1
         }
       ]
     }
