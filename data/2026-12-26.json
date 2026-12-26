@@ -1,6 +1,6 @@
 {
   "date": "2026-12-26",
-  "generated": "2026-12-26T13:32:06+00:00",
+  "generated": "2026-12-26T14:01:53+00:00",
   "max": 55,
   "money": {
     "bank_start": -0.05,
@@ -71,8 +71,8 @@
         "total": 27,
         "race_time": "13:40",
         "race_meeting": "Aintree",
-        "res": "PENDING",
-        "pos": 0,
+        "res": "WIN",
+        "pos": 1,
         "stake": 0.0,
         "returned": 0.0
       },
@@ -82,7 +82,7 @@
         "total": 27,
         "race_time": "13:45",
         "race_meeting": "Leopardstown",
-        "res": "PENDING",
+        "res": "LOSE",
         "pos": 0,
         "stake": 0.0,
         "returned": 0.0
@@ -5845,8 +5845,8 @@
           "profit": 5,
           "prof": 14.9,
           "total": 23,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 7
         },
         {
           "horse": "Perseus Way",
@@ -5874,8 +5874,8 @@
           "profit": 0,
           "prof": -1.0,
           "total": 17,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 5
         },
         {
           "horse": "Road To Wembley",
@@ -5903,8 +5903,8 @@
           "profit": 5,
           "prof": 28.0,
           "total": 26,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 8
         },
         {
           "horse": "Miss Maverick",
@@ -5932,8 +5932,8 @@
           "profit": 0,
           "prof": -3.2,
           "total": 11,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 2
         },
         {
           "horse": "Castle Ivers",
@@ -5961,8 +5961,8 @@
           "profit": 5,
           "prof": 28.0,
           "total": 27,
-          "res": null,
-          "pos": 0
+          "res": "WIN",
+          "pos": 1
         },
         {
           "horse": "Leaumec De Mee",
@@ -5990,8 +5990,8 @@
           "profit": 0,
           "prof": -14.8,
           "total": 23,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 4
         },
         {
           "horse": "Race To Base",
@@ -6019,8 +6019,8 @@
           "profit": 0,
           "prof": 0.0,
           "total": 5,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 3
         },
         {
           "horse": "Lady Vega Allen",
@@ -6048,8 +6048,8 @@
           "profit": 0,
           "prof": -14.8,
           "total": 6,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 6
         }
       ]
     },
@@ -6090,8 +6090,8 @@
           "profit": 0,
           "prof": -2.0,
           "total": 24,
-          "res": null,
-          "pos": 0
+          "res": "WIN",
+          "pos": 1
         },
         {
           "horse": "Cosmic Front",
@@ -6119,8 +6119,8 @@
           "profit": 0,
           "prof": -10.0,
           "total": 7,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 3
         },
         {
           "horse": "Detroit Maverick",
@@ -6148,8 +6148,8 @@
           "profit": 5,
           "prof": 3.0,
           "total": 14,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 2
         },
         {
           "horse": "Telegram Sam",
@@ -6177,7 +6177,7 @@
           "profit": 5,
           "prof": 0.8,
           "total": 27,
-          "res": null,
+          "res": "LOSE",
           "pos": 0
         },
         {
@@ -6206,8 +6206,8 @@
           "profit": 0,
           "prof": -10.0,
           "total": 13,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 5
         },
         {
           "horse": "Eben Zaabeel",
@@ -6235,7 +6235,7 @@
           "profit": 0,
           "prof": -3.0,
           "total": 5,
-          "res": null,
+          "res": "LOSE",
           "pos": 0
         },
         {
@@ -6264,7 +6264,7 @@
           "profit": 0,
           "prof": -19.2,
           "total": 6,
-          "res": null,
+          "res": "LOSE",
           "pos": 0
         },
         {
@@ -6293,7 +6293,7 @@
           "profit": 0,
           "prof": -1.0,
           "total": 10,
-          "res": null,
+          "res": "LOSE",
           "pos": 0
         },
         {
@@ -6322,7 +6322,7 @@
           "profit": 0,
           "prof": -7.0,
           "total": 14,
-          "res": null,
+          "res": "LOSE",
           "pos": 0
         },
         {
@@ -6351,7 +6351,7 @@
           "profit": 0,
           "prof": -1.0,
           "total": 3,
-          "res": null,
+          "res": "LOSE",
           "pos": 0
         },
         {
@@ -6380,7 +6380,7 @@
           "profit": 0,
           "prof": -25.0,
           "total": 2,
-          "res": null,
+          "res": "LOSE",
           "pos": 0
         },
         {
@@ -6409,7 +6409,7 @@
           "profit": 0,
           "prof": -1.0,
           "total": 4,
-          "res": null,
+          "res": "LOSE",
           "pos": 0
         },
         {
@@ -6438,7 +6438,7 @@
           "profit": 0,
           "prof": -1.0,
           "total": 1,
-          "res": null,
+          "res": "LOSE",
           "pos": 0
         },
         {
@@ -6467,7 +6467,7 @@
           "profit": 5,
           "prof": 20.0,
           "total": 9,
-          "res": null,
+          "res": "LOSE",
           "pos": 0
         },
         {
@@ -6496,8 +6496,8 @@
           "profit": 0,
           "prof": 0.0,
           "total": 7,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 4
         },
         {
           "horse": "Saporetti",
@@ -6525,7 +6525,7 @@
           "profit": 0,
           "prof": -2.0,
           "total": 2,
-          "res": null,
+          "res": "LOSE",
           "pos": 0
         },
         {
@@ -6554,7 +6554,7 @@
           "profit": 0,
           "prof": -11.0,
           "total": 2,
-          "res": null,
+          "res": "LOSE",
           "pos": 0
         },
         {
@@ -6583,7 +6583,7 @@
           "profit": 0,
           "prof": -7.0,
           "total": 9,
-          "res": null,
+          "res": "LOSE",
           "pos": 0
         },
         {
@@ -6612,7 +6612,7 @@
           "profit": 0,
           "prof": -19.2,
           "total": 4,
-          "res": null,
+          "res": "LOSE",
           "pos": 0
         }
       ]
