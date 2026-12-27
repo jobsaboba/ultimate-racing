@@ -1,6 +1,6 @@
 {
   "date": "2026-12-27",
-  "generated": "2026-12-27T15:31:44+00:00",
+  "generated": "2026-12-27T16:01:47+00:00",
   "max": 55,
   "money": {
     "bank_start": -0.05,
@@ -148,8 +148,8 @@
         "total": 23,
         "race_time": "15:30",
         "race_meeting": "Kempton",
-        "res": "PENDING",
-        "pos": 0,
+        "res": "WIN",
+        "pos": 1,
         "stake": 0.0,
         "returned": 0.0
       },
@@ -9287,8 +9287,8 @@
           "profit": 0,
           "prof": -6.5,
           "total": 21,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 7
         },
         {
           "horse": "Altobelli",
@@ -9316,8 +9316,8 @@
           "profit": 0,
           "prof": -2.0,
           "total": 7,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 4
         },
         {
           "horse": "Fingle Bridge",
@@ -9345,8 +9345,8 @@
           "profit": 5,
           "prof": 26.5,
           "total": 20,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 2
         },
         {
           "horse": "Real Quartz",
@@ -9374,8 +9374,8 @@
           "profit": 0,
           "prof": -9.2,
           "total": 20,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 3
         },
         {
           "horse": "Wellington Arch",
@@ -9403,8 +9403,8 @@
           "profit": 0,
           "prof": -19.0,
           "total": 2,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 8
         },
         {
           "horse": "Andashan",
@@ -9432,7 +9432,7 @@
           "profit": 0,
           "prof": -12.0,
           "total": 8,
-          "res": null,
+          "res": "LOSE",
           "pos": 0
         },
         {
@@ -9461,8 +9461,8 @@
           "profit": 5,
           "prof": 1.5,
           "total": 11,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 9
         },
         {
           "horse": "Corner Forward",
@@ -9490,8 +9490,8 @@
           "profit": 0,
           "prof": -18.0,
           "total": 11,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 5
         },
         {
           "horse": "Keno Black",
@@ -9519,8 +9519,8 @@
           "profit": 5,
           "prof": 8.9,
           "total": 23,
-          "res": null,
-          "pos": 0
+          "res": "WIN",
+          "pos": 1
         },
         {
           "horse": "A King Of Magic",
@@ -9548,8 +9548,8 @@
           "profit": 5,
           "prof": 0.6,
           "total": 9,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 6
         }
       ]
     },
@@ -9590,8 +9590,8 @@
           "profit": 0,
           "prof": -4.5,
           "total": 20,
-          "res": null,
-          "pos": 0
+          "res": "WIN",
+          "pos": 1
         },
         {
           "horse": "Basics",
@@ -9619,8 +9619,8 @@
           "profit": 5,
           "prof": 5.0,
           "total": 17,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 5
         },
         {
           "horse": "Snake Eyes",
@@ -9648,8 +9648,8 @@
           "profit": 0,
           "prof": -5.0,
           "total": 6,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 7
         },
         {
           "horse": "Sultan Of Swat",
@@ -9677,8 +9677,8 @@
           "profit": 0,
           "prof": -11.0,
           "total": 3,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 3
         },
         {
           "horse": "To A Skylark",
@@ -9706,8 +9706,8 @@
           "profit": 0,
           "prof": -5.0,
           "total": 11,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 2
         },
         {
           "horse": "Helvellyn",
@@ -9735,8 +9735,8 @@
           "profit": 5,
           "prof": 6.5,
           "total": 14,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 11
         },
         {
           "horse": "Totality",
@@ -9764,8 +9764,8 @@
           "profit": 0,
           "prof": -1.0,
           "total": 6,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 4
         },
         {
           "horse": "Berkshire Tango",
@@ -9793,8 +9793,8 @@
           "profit": 0,
           "prof": -11.0,
           "total": 2,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 10
         },
         {
           "horse": "Consortium",
@@ -9822,8 +9822,8 @@
           "profit": 0,
           "prof": -11.0,
           "total": 3,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 8
         },
         {
           "horse": "Sea The Difference",
@@ -9851,8 +9851,8 @@
           "profit": 0,
           "prof": -6.0,
           "total": 2,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 6
         },
         {
           "horse": "Golden Shamra",
@@ -9880,8 +9880,8 @@
           "profit": 0,
           "prof": -1.0,
           "total": 1,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 9
         }
       ]
     },
@@ -9922,8 +9922,8 @@
           "profit": 0,
           "prof": -19.7,
           "total": 23,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 5
         },
         {
           "horse": "Sir Vinny",
@@ -9951,8 +9951,8 @@
           "profit": 0,
           "prof": -2.0,
           "total": 8,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 4
         },
         {
           "horse": "Hartford",
@@ -9980,8 +9980,8 @@
           "profit": 0,
           "prof": -19.0,
           "total": 11,
-          "res": null,
-          "pos": 0
+          "res": "WIN",
+          "pos": 1
         },
         {
           "horse": "Tea Biscuit",
@@ -10009,8 +10009,8 @@
           "profit": 0,
           "prof": -2.0,
           "total": 3,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 3
         },
         {
           "horse": "Good Time Dylan",
@@ -10038,8 +10038,8 @@
           "profit": 0,
           "prof": -8.0,
           "total": 3,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 9
         },
         {
           "horse": "Jetanna",
@@ -10067,8 +10067,8 @@
           "profit": 0,
           "prof": -10.0,
           "total": 7,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 6
         },
         {
           "horse": "Prince Malinas",
@@ -10096,8 +10096,8 @@
           "profit": 0,
           "prof": 0.0,
           "total": 3,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 7
         },
         {
           "horse": "Runningtostandstil",
@@ -10125,8 +10125,8 @@
           "profit": 0,
           "prof": -20.5,
           "total": 3,
-          "res": null,
-          "pos": 0
+          "res": "PLACE",
+          "pos": 2
         },
         {
           "horse": "Derrymore Jack",
@@ -10154,8 +10154,8 @@
           "profit": 0,
           "prof": 0.0,
           "total": 2,
-          "res": null,
-          "pos": 0
+          "res": "LOSE",
+          "pos": 8
         }
       ]
     },
@@ -10196,7 +10196,7 @@
           "profit": 0,
           "prof": -19.7,
           "total": 22,
-          "res": null,
+          "res": "LOSE",
           "pos": 0
         },
         {
@@ -10225,7 +10225,7 @@
           "profit": 0,
           "prof": -19.7,
           "total": 17,
-          "res": null,
+          "res": "LOSE",
           "pos": 0
         },
         {
@@ -10254,7 +10254,7 @@
           "profit": 0,
           "prof": 0.0,
           "total": 2,
-          "res": null,
+          "res": "LOSE",
           "pos": 0
         },
         {
@@ -10283,7 +10283,7 @@
           "profit": 0,
           "prof": 0.0,
           "total": 1,
-          "res": null,
+          "res": "LOSE",
           "pos": 0
         },
         {
@@ -10312,7 +10312,7 @@
           "profit": 0,
           "prof": -2.0,
           "total": 12,
-          "res": null,
+          "res": "LOSE",
           "pos": 0
         },
         {
@@ -10341,7 +10341,7 @@
           "profit": 0,
           "prof": 0.0,
           "total": 6,
-          "res": null,
+          "res": "LOSE",
           "pos": 0
         },
         {
@@ -10370,7 +10370,7 @@
           "profit": 0,
           "prof": -3.0,
           "total": 3,
-          "res": null,
+          "res": "LOSE",
           "pos": 0
         },
         {
@@ -10399,7 +10399,7 @@
           "profit": 0,
           "prof": -1.0,
           "total": 2,
-          "res": null,
+          "res": "LOSE",
           "pos": 0
         },
         {
@@ -10428,7 +10428,7 @@
           "profit": 0,
           "prof": -1.0,
           "total": 2,
-          "res": null,
+          "res": "LOSE",
           "pos": 0
         },
         {
@@ -10457,7 +10457,7 @@
           "profit": 0,
           "prof": -1.0,
           "total": 2,
-          "res": null,
+          "res": "LOSE",
           "pos": 0
         },
         {
@@ -10486,7 +10486,7 @@
           "profit": 0,
           "prof": 0.0,
           "total": 2,
-          "res": null,
+          "res": "LOSE",
           "pos": 0
         },
         {
@@ -10515,7 +10515,7 @@
           "profit": 0,
           "prof": -1.0,
           "total": 2,
-          "res": null,
+          "res": "LOSE",
           "pos": 0
         },
         {
@@ -10544,7 +10544,7 @@
           "profit": 0,
           "prof": -5.0,
           "total": 1,
-          "res": null,
+          "res": "LOSE",
           "pos": 0
         }
       ]
