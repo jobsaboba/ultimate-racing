@@ -1,6 +1,6 @@
 {
   "date": "2026-12-27",
-  "generated": "2026-12-27T18:02:22+00:00",
+  "generated": "2026-12-27T18:32:35+00:00",
   "max": 55,
   "money": {
     "bank_start": -0.05,
@@ -8,7 +8,7 @@
     "staked": 0.0,
     "returned": 0.0,
     "bank_after": -0.05,
-    "skipped": 15,
+    "skipped": 16,
     "bets": [
       {
         "horse": "Ruling Planet",
@@ -66,13 +66,13 @@
         "returned": 0.0
       },
       {
-        "horse": "Kykorock",
-        "odds": "7/2",
-        "total": 26,
+        "horse": "Tapley",
+        "odds": "4/1",
+        "total": 20,
         "race_time": "13:45",
         "race_meeting": "Kempton",
-        "res": "NR",
-        "pos": null,
+        "res": "LOSE",
+        "pos": 5,
         "stake": 0.0,
         "returned": 0.0
       },
@@ -128,17 +128,6 @@
         "race_meeting": "Hereford",
         "res": "LOSE",
         "pos": 8,
-        "stake": 0.0,
-        "returned": 0.0
-      },
-      {
-        "horse": "Shesakindofmagic",
-        "odds": "7/2",
-        "total": 21,
-        "race_time": "15:22",
-        "race_meeting": "Limerick",
-        "res": "NR",
-        "pos": null,
         "stake": 0.0,
         "returned": 0.0
       },
